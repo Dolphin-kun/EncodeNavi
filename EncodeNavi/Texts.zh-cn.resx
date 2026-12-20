@@ -1,0 +1,325 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+<data name="CurrentCulture" xml:space="preserve"><value>zh-cn</value></data>
+<data name="AllMatch" xml:space="preserve"><value>全部已按推荐设置</value></data>
+<data name="AllReadableMatch" xml:space="preserve"><value>可读取的设置全部符合推荐</value></data>
+<data name="AnalysisErrorFormat" xml:space="preserve"><value>无法分析：{0}</value></data>
+<data name="Analyze" xml:space="preserve"><value>分析</value></data>
+<data name="AnalyzeToolTip" xml:space="preserve"><value>分析时间轴（含场景内）的视频和音频素材。音频也会解码内容，素材多时会比较耗时</value></data>
+<data name="AnalyzedMaterials" xml:space="preserve"><value>已分析的素材</value></data>
+<data name="AndMore" xml:space="preserve"><value>等</value></data>
+<data name="AudioAllHighCutNote" xml:space="preserve"><value>（所有素材的高频都在中途被截断＝来自压缩音源或低采样率）</value></data>
+<data name="AudioOptions" xml:space="preserve"><value>音频命令</value></data>
+<data name="Auto" xml:space="preserve"><value>自动</value></data>
+<data name="AutoAnalyze" xml:space="preserve"><value>自动分析</value></data>
+<data name="AutoAnalyzeToolTip" xml:space="preserve"><value>打开输出窗口或此面板时，自动分析时间轴上的素材。关闭后请用“分析”按钮分析</value></data>
+<data name="Cancel" xml:space="preserve"><value>中止</value></data>
+<data name="CannotOpenFile" xml:space="preserve"><value>无法打开文件</value></data>
+<data name="CannotReadStreams" xml:space="preserve"><value>无法读取流信息</value></data>
+<data name="ChangeInProjectSettings" xml:space="preserve"><value>（在项目设置中更改）</value></data>
+<data name="ChangeNeeded" xml:space="preserve"><value>（需更改）</value></data>
+<data name="CompressedSourceNoteFormat" xml:space="preserve"><value>。视频素材已经高度压缩（{0:0.000} bit/像素），稍微调高外观差别也不明显</value></data>
+<data name="ConvertedByCommand" xml:space="preserve"><value>（由命令转换）</value></data>
+<data name="Copied" xml:space="preserve"><value>已复制</value></data>
+<data name="Copy" xml:space="preserve"><value>复制</value></data>
+<data name="CpuThreadsFormat" xml:space="preserve"><value>这台电脑的 CPU 有 {0} 个线程</value></data>
+<data name="CurrentLabel" xml:space="preserve"><value>当前：</value></data>
+<data name="DetailsToolTip" xml:space="preserve"><value>在详细窗口中显示推荐值的理由和 EncodeNavi 的设置</value></data>
+<data name="DetailsWindowTitle" xml:space="preserve"><value>EncodeNavi - 推荐设置详情</value></data>
+<data name="DoNotSpecify" xml:space="preserve"><value>不指定</value></data>
+<data name="FileNotFound" xml:space="preserve"><value>找不到文件</value></data>
+<data name="Goal" xml:space="preserve"><value>目的</value></data>
+<data name="GoalCustom" xml:space="preserve"><value>自定义</value></data>
+<data name="GoalCustomDescription" xml:space="preserve"><value>自行设定目标文件大小和分辨率上限</value></data>
+<data name="GoalPlatform" xml:space="preserve"><value>针对发布平台优化</value></data>
+<data name="GoalPlatformDescription" xml:space="preserve"><value>按照发布平台的推荐设置</value></data>
+<data name="GoalSize" xml:space="preserve"><value>容量优先</value></data>
+<data name="GoalSizeDescription" xml:space="preserve"><value>在几乎察觉不到画质下降的范围内尽量减小文件</value></data>
+<data name="GoalSpeed" xml:space="preserve"><value>速度优先</value></data>
+<data name="GoalSpeedDescription" xml:space="preserve"><value>尽量缩短输出所需的时间</value></data>
+<data name="GoalToolTip" xml:space="preserve"><value>EncodeNavi 决定推荐值时的目标。不会更改 YMM4 的输出设置</value></data>
+<data name="GpuAvailableFormat" xml:space="preserve"><value>这台电脑可以使用 {0}，但</value></data>
+<data name="GpuNotFound" xml:space="preserve"><value>没有找到这台电脑可用的 GPU 编码器。</value></data>
+<data name="GpuSpeedFormat" xml:space="preserve"><value>按在这台电脑上测量的速度，GPU 编码约快 {0:0.0} 倍{1}。不过</value></data>
+<data name="HardwareQualityFormat" xml:space="preserve"><value>{0}（相当于 GPU 质量值 {1}）</value></data>
+<data name="HintGroupMisconfiguredFormat" xml:space="preserve"><value>其中有 {0} 项设置与推荐不同</value></data>
+<data name="HintMisconfiguredFormat" xml:space="preserve"><value>EncodeNavi：有 {0} 项设置与推荐不同（{1}）{2}</value></data>
+<data name="HintMisconfiguredItemFormat" xml:space="preserve"><value>・{0}：{1} → {2}</value></data>
+<data name="HintNotAnalyzed" xml:space="preserve"><value>EncodeNavi：从“详细”进行分析后，这里会显示推荐设置</value></data>
+<data name="HintOkFormat" xml:space="preserve"><value>EncodeNavi：符合推荐（{0}）{1}</value></data>
+<data name="HintReanalyzing" xml:space="preserve"><value>（重新分析中…）</value></data>
+<data name="HintRecommendedFormat" xml:space="preserve"><value>推荐：{0}</value></data>
+<data name="HintStatusFormat" xml:space="preserve"><value>EncodeNavi：{0}</value></data>
+<data name="HintTheme" xml:space="preserve"><value>主题</value></data>
+<data name="HintThemeColor" xml:space="preserve"><value>彩色</value></data>
+<data name="HintThemeCyber" xml:space="preserve"><value>赛博</value></data>
+<data name="HintThemeDefault" xml:space="preserve"><value>默认</value></data>
+<data name="HintThemePop" xml:space="preserve"><value>波普</value></data>
+<data name="HintThemeSketch" xml:space="preserve"><value>手写</value></data>
+<data name="HintThemeToolTip" xml:space="preserve"><value>在 YMM4 视频输出窗口中标示与推荐不同栏位的外观</value></data>
+<data name="HintUseAudioOptions" xml:space="preserve"><value>改为推荐的音频命令</value></data>
+<data name="HintUseVideoOptions" xml:space="preserve"><value>改为推荐的视频命令</value></data>
+<data name="ItemAudioBitRate" xml:space="preserve"><value>音频码率</value></data>
+<data name="ItemAudioChannels" xml:space="preserve"><value>音频声道</value></data>
+<data name="ItemCompressor" xml:space="preserve"><value>压缩器</value></data>
+<data name="ItemEncodeSpeed" xml:space="preserve"><value>编码速度</value></data>
+<data name="ItemFrameRate" xml:space="preserve"><value>帧率</value></data>
+<data name="ItemHardwareEncoder" xml:space="preserve"><value>硬件编码</value></data>
+<data name="ItemLoudnessMode" xml:space="preserve"><value>音量调整</value></data>
+<data name="ItemLoudnessTarget" xml:space="preserve"><value>目标音量</value></data>
+<data name="ItemNoiseFix" xml:space="preserve"><value>防噪声</value></data>
+<data name="ItemPeakLimit" xml:space="preserve"><value>最大音量</value></data>
+<data name="ItemPreset" xml:space="preserve"><value>preset</value></data>
+<data name="ItemResolution" xml:space="preserve"><value>分辨率</value></data>
+<data name="ItemSampleRate" xml:space="preserve"><value>采样率</value></data>
+<data name="ItemVideoBitRate" xml:space="preserve"><value>视频码率</value></data>
+<data name="ItemVideoEncoder" xml:space="preserve"><value>视频编码器</value></data>
+<data name="ItemVideoQuality" xml:space="preserve"><value>视频质量</value></data>
+<data name="ItemYmm4VideoBitRate" xml:space="preserve"><value>YMM4 的视频码率设置</value></data>
+<data name="ListSeparator" xml:space="preserve"><value>、</value></data>
+<data name="LoudnessCheck" xml:space="preserve"><value>同时检查音量</value></data>
+<data name="LoudnessCheckToolTip" xml:space="preserve"><value>测量整个时间轴（语音、BGM、音效的混音）的响度，并给出音量调整和防爆音的设置建议。视频越长分析越久</value></data>
+<data name="LoudnessMeasuredFormat" xml:space="preserve"><value>当前混音为 {0:0.0} LUFS（峰值 {1:0.0} dBFS）</value></data>
+<data name="MFFpsNote" xml:space="preserve"><value>。※MediaFoundation 输出无法在输出时转换 fps，请在项目设置中更改。更改后请确认项目的时机没有错位</value></data>
+<data name="MFResolutionNote" xml:space="preserve"><value>。※MediaFoundation 输出无法在输出时转换分辨率，请在项目设置中更改。文字和立绘的位置、大小也会改变，更改后请确认外观</value></data>
+<data name="MFVideoBitRateAverageFormat" xml:space="preserve"><value>手动 / 平均码率 {0} kbps</value></data>
+<data name="MFVideoBitRateConstantFormat" xml:space="preserve"><value>手动 / 固定码率 {0} kbps</value></data>
+<data name="MFVideoBitRateQualityFormat" xml:space="preserve"><value>手动 / 视频质量 {0}</value></data>
+<data name="Manual" xml:space="preserve"><value>手动</value></data>
+<data name="MaterialAudioFormat" xml:space="preserve"><value>音频：{0} {1}Hz {2}{3}</value></data>
+<data name="MaterialAudioMuted" xml:space="preserve"><value>音频：音量为 0，不计入</value></data>
+<data name="MaterialBandwidthFormat" xml:space="preserve"><value>/ 带宽 {0}kHz{1}{2}</value></data>
+<data name="MaterialChannelsFormat" xml:space="preserve"><value>{0}ch</value></data>
+<data name="MaterialContentMono" xml:space="preserve"><value>/ 内容为单声道（左右相同）</value></data>
+<data name="MaterialContentUnknown" xml:space="preserve"><value>/ 无法分析内容</value></data>
+<data name="MaterialHighCut" xml:space="preserve"><value>（高频被截断）</value></data>
+<data name="MaterialLossless" xml:space="preserve"><value>无损</value></data>
+<data name="MaterialNoAudio" xml:space="preserve"><value>音频：无</value></data>
+<data name="MaterialNoVideo" xml:space="preserve"><value>视频：无</value></data>
+<data name="MaterialSilent" xml:space="preserve"><value>/ 无声</value></data>
+<data name="MaterialStillImageFormat" xml:space="preserve"><value>视频：{0} 静态图像 {1}x{2}</value></data>
+<data name="MaterialVideoFormat" xml:space="preserve"><value>视频：{0} {1}x{2} {3}fps {4}bit ({5}){6}</value></data>
+<data name="MisconfiguredSummaryFormat" xml:space="preserve"><value>有 {0} 项设置与推荐不同（已高亮显示）：{1}</value></data>
+<data name="Mono" xml:space="preserve"><value>单声道</value></data>
+<data name="MonoNote" xml:space="preserve"><value>（单声道）</value></data>
+<data name="NiconicoConditionLandscapeFormat" xml:space="preserve"><value>横向需要宽 {0}px 以上或高 {1}px 以上</value></data>
+<data name="NiconicoConditionPortraitFormat" xml:space="preserve"><value>竖向需要宽 {0}px 以上或高 {1}px 以上</value></data>
+<data name="NotSpecified" xml:space="preserve"><value>未指定</value></data>
+<data name="NoteAnalysisErrorsFormat" xml:space="preserve"><value>有 {0} 个素材无法分析（请参阅素材列表）。这些素材未计入推荐值的计算。</value></data>
+<data name="NoteAnalysisScope" xml:space="preserve"><value>分析对象是视频项目和音频项目（含场景内）的文件。不包括语音项目和图片项目。</value></data>
+<data name="NoteAudioBitRate" xml:space="preserve"><value>YMM4 的“音频码率”选哪个都可以（音频命令的 -b:a 优先，也可以指定选项中没有的值）。</value></data>
+<data name="NoteAv1Compatibility" xml:space="preserve"><value>AV1 的容量效率很高，但老旧设备、软件以及部分视频编辑软件可能无法播放或读取。如果更重视兼容性，请选择“针对发布平台优化”(H.264)。</value></data>
+<data name="NoteCommandMode" xml:space="preserve"><value>使用下方的视频/音频命令时，请在 YMM4 的 FFmpeg 输出设置中将“视频码率”设为“不指定”，并关闭“硬件编码”。否则 YMM4 会覆盖或删除 crf/preset/码率的指定。命令栏下方的“预览”显示的是删除前的内容，所以即使预览中有，硬件编码打开时实际输出中也会消失。</value></data>
+<data name="NoteCustomSizeFormat" xml:space="preserve"><value>预计文件大小：约 {0:0} MB（目标 {1}）</value></data>
+<data name="NoteDurationOverFormat" xml:space="preserve"><value>视频长度（{0}）超过了 {1} 普通账号的上限（{2}）。</value></data>
+<data name="NoteHardwareSettingsFormat" xml:space="preserve"><value>请在 YMM4 的 FFmpeg 输出设置中打开“硬件编码”，将“视频码率”设为“手动”、类型设为“视频质量”，值设为 {0}。即使在视频命令中写 crf 等，YMM4 也会删除。</value></data>
+<data name="NoteMFSizeTip" xml:space="preserve"><value>如果想进一步减小容量，把输出方式改为 FFmpeg 输出即可使用 AV1 和单声道音频，在相同画质下更小。</value></data>
+<data name="NoteMediaFoundation" xml:space="preserve"><value>MediaFoundation 输出固定为 H.264，没有视频/音频命令栏。请在 YMM4 的视频输出窗口（“编码设置”和“详细设置”）中设置上面的值。</value></data>
+<data name="NoteNoAnalyzableMaterials" xml:space="preserve"><value>没有可分析的视频或音频素材，因此根据项目设置和一般值给出推荐。</value></data>
+<data name="NoteNoMaterials" xml:space="preserve"><value>时间轴上没有视频或音频项目。根据项目设置和一般值给出推荐。</value></data>
+<data name="NoteSavePreset" xml:space="preserve"><value>设置完成后，用“预设”旁的保存按钮保存，下次只需选择即可使用。</value></data>
+<data name="NoteSizeOverFormat" xml:space="preserve"><value>{0}。超过了 {1} 的上限（{2} MB），请降低视频码率或缩短视频。</value></data>
+<data name="OutputMethod" xml:space="preserve"><value>输出方式</value></data>
+<data name="OutputMethodFFmpeg" xml:space="preserve"><value>FFmpeg 输出</value></data>
+<data name="OutputMethodMediaFoundation" xml:space="preserve"><value>MediaFoundation 输出</value></data>
+<data name="Platform" xml:space="preserve"><value>发布平台</value></data>
+<data name="PlatformHardwareNoteFormat" xml:space="preserve"><value>。赶时间的话，用“速度优先”使用 GPU（{0}），在此码率下也足够清晰</value></data>
+<data name="PlatformNiconico" xml:space="preserve"><value>Niconico 动画</value></data>
+<data name="PluginName" xml:space="preserve"><value>EncodeNavi</value></data>
+<data name="ProjectInfoFormat" xml:space="preserve"><value>{0}x{1} / {2} fps / {3} Hz / 长度 {4}</value></data>
+<data name="ProjectLabel" xml:space="preserve"><value>项目：</value></data>
+<data name="ReasonAudioBandwidthFormat" xml:space="preserve"><value>音频素材中实际包含的声音最高到 {0:0.0} kHz{1}</value></data>
+<data name="ReasonAudioCustomFormat" xml:space="preserve"><value>这样的内容用 AAC {0} kbps{1} 听感上几乎没有劣化，因此把剩余容量分给视频</value></data>
+<data name="ReasonAudioNiconicoFormat" xml:space="preserve"><value>即使考虑重新编码的劣化，比素材相当（{0} kbps）留出余量，{1} kbps 生成的 {2} kbps 播放也足够</value></data>
+<data name="ReasonAudioNiconicoMaxFormat" xml:space="preserve"><value>{0} kbps 即可获得最高的 {1} kbps 播放，再高播放音质也不会变</value></data>
+<data name="ReasonAudioPlatformFull" xml:space="preserve"><value>考虑到发布平台重新编码的劣化，用满推荐值</value></data>
+<data name="ReasonAudioPlatformHeadroomFormat" xml:space="preserve"><value>考虑到发布平台重新编码的劣化，比素材相当（{0} kbps）留了余量，但从素材音质来看不需要更高</value></data>
+<data name="ReasonAudioSizeFormat" xml:space="preserve"><value>这样的内容用 AAC {0} kbps{1} 听感上几乎没有劣化</value></data>
+<data name="ReasonAudioSnapFormat" xml:space="preserve"><value>{0}。在 YMM4 的选项中取不低于此值且最接近的 {1} kbps</value></data>
+<data name="ReasonAudioSourceCapFormat" xml:space="preserve"><value>素材是最高 {0} kbps 的压缩音频，再高也无法恢复音质</value></data>
+<data name="ReasonAudioSpeed" xml:space="preserve"><value>音频设置几乎不影响编码时间，因此与容量优先相同</value></data>
+<data name="ReasonAudioUnknown" xml:space="preserve"><value>无法分析音频内容，因此使用一般值</value></data>
+<data name="ReasonAv1GpuFormat" xml:space="preserve"><value>{0}，用软件 AV1 输出会相当耗时。这台电脑的 GPU 支持 AV1 编码，用 GPU 的 AV1 既快又比 H.264 小。把视频命令设为 -c:v libsvtav1 并打开硬件编码，YMM4 会换成 GPU 的 AV1 编码器</value></data>
+<data name="ReasonAv1GpuQualityFormat" xml:space="preserve"><value>YMM4 的“视频质量”{0} 相当于 AV1 GPU 编码器的质量值 {1}（AV1 为 0〜63 刻度）。在抑制外观劣化的同时减小容量的参考值</value></data>
+<data name="ReasonBitRatePresetFormat" xml:space="preserve"><value>越慢的 preset 在相同码率下画质越高。{0}，因此兼顾输出时间设为 {1}</value></data>
+<data name="ReasonChannelsMono" xml:space="preserve"><value>所有音频素材实际都是单声道（左右相同），也没有使用声像。改为单声道可在相同音质下把音频容量减半。※如果用语音项目或音频效果制造了左右差异，请保持立体声</value></data>
+<data name="ReasonChannelsNoAudio" xml:space="preserve"><value>没有可分析的音频素材，因此保持立体声</value></data>
+<data name="ReasonChannelsPanned" xml:space="preserve"><value>素材全部是单声道，但有项目使用了声像（左右定位）</value></data>
+<data name="ReasonChannelsStereoFormat" xml:space="preserve"><value>有左右声音不同的素材（{0}{1}）</value></data>
+<data name="ReasonCompressorClipFormat" xml:space="preserve"><value>对齐目标音量后最大会达到 {0:0.0} dBFS 而爆音，因此只自动压缩超过最大音量的部分</value></data>
+<data name="ReasonCompressorSafeFormat" xml:space="preserve"><value>即使对齐目标音量最大也只有 {0:0.0} dBFS 不会爆音，通常不会压缩，但为了以后添加素材设为自动</value></data>
+<data name="ReasonCustomAudioFitFormat" xml:space="preserve"><value>{0}。为了控制在目标容量内，音频最多占整体的 2 成，降为 {1} kbps</value></data>
+<data name="ReasonCustomBitRateFormat" xml:space="preserve"><value>将目标 {0} 除以视频长度（{1}），再减去音频的 {2} kbps 所得的值。码率指定的结果会有些偏差，因此留了 5% 余量</value></data>
+<data name="ReasonCustomLowBitRateFormat" xml:space="preserve"><value>。对 {0}x{1}・{2}fps 来说相当少，画质会大幅下降，建议降低“分辨率上限”</value></data>
+<data name="ReasonCustomOpenH264" xml:space="preserve"><value>这个 FFmpeg 中可指定码率的编码器只有 libopenh264，因此使用它</value></data>
+<data name="ReasonCustomSvtAv1" xml:space="preserve"><value>使用在固定容量内最能保留画质的 AV1。相同码率下比 H.264 更清晰</value></data>
+<data name="ReasonCustomSvtAv1PresetFormat" xml:space="preserve"><value>SVT-AV1 的 preset 为 0（最慢）〜13（最快），越小相同码率下画质越高但越耗时。{0}，因此兼顾输出时间设为 {1}</value></data>
+<data name="ReasonCustomTooSmall" xml:space="preserve"><value>。目标容量太小无法容纳，因此设为能构成视频的最低值。请提高目标容量或缩短视频</value></data>
+<data name="ReasonCustomVp9" xml:space="preserve"><value>这个 FFmpeg 没有 AV1/x264，因此使用可指定码率的 VP9</value></data>
+<data name="ReasonCustomX264" xml:space="preserve"><value>这个 FFmpeg 没有 AV1 编码器，因此使用可指定码率的 libx264</value></data>
+<data name="ReasonEncodeSpeedDefault" xml:space="preserve"><value>YMM4 的默认值。调大会更快但画质下降</value></data>
+<data name="ReasonEncodeSpeedMax" xml:space="preserve"><value>越大越快但画质下降（据 YMM4 说明）。以速度优先，设为最大</value></data>
+<data name="ReasonFpsNoVideo" xml:space="preserve"><value>没有视频素材，因此保持项目设置</value></data>
+<data name="ReasonFpsNoVideoHigh" xml:space="preserve"><value>没有视频素材，因此保持项目设置。动作少的视频降到 30fps 可以进一步减小容量</value></data>
+<data name="ReasonFpsPlatformCapFormat" xml:space="preserve"><value>{0} 最高只支持 {1}fps</value></data>
+<data name="ReasonFpsPlatformKeepFormat" xml:space="preserve"><value>在 {0} 的上限（{1}fps）内，因此保持项目设置</value></data>
+<data name="ReasonFpsSourceHigherFormat" xml:space="preserve"><value>视频素材（最大 {0:0.##} fps）不低于项目设置，因此保持不变</value></data>
+<data name="ReasonFpsSourceLowerFormat" xml:space="preserve"><value>视频素材最大为 {0:0.##} fps，再高也不会增加素材中没有的动作，只会增加容量。※立绘口型和动画等 YMM4 上的动作也会变成此 fps</value></data>
+<data name="ReasonFpsSpeed" xml:space="preserve"><value>降低 fps 会改变动作的流畅度，因此保持项目设置</value></data>
+<data name="ReasonGpuEncodeFormat" xml:space="preserve"><value>用 GPU（{0}）编码会快很多{1}</value></data>
+<data name="ReasonGpuFasterFormat" xml:space="preserve"><value>这台电脑可以使用 GPU 编码器（{0}），编码比 CPU 快很多{1}</value></data>
+<data name="ReasonHardwareCustom" xml:space="preserve"><value>打开后 YMM4 会删除视频命令中的码率指定，换成 GPU 用的设置，结果无法控制在目标容量内</value></data>
+<data name="ReasonHardwarePlatform" xml:space="preserve"><value>打开后 YMM4 会删除视频命令中的码率/preset 指定，换成 GPU 用的设置</value></data>
+<data name="ReasonHardwareSize" xml:space="preserve"><value>相同画质下 AV1 往往更小（以静态图像为主的视频差别小，GPU 也可能是差不多的容量）。打开后 YMM4 会删除视频命令中的 crf/preset 指定，如果更重视时间，请选择“速度优先”</value></data>
+<data name="ReasonHardwareSpeed" xml:space="preserve"><value>即使保持打开也会切换为软件编码，但此时视频命令中的 crf/码率指定会被删除</value></data>
+<data name="ReasonLoudnessDefaultTarget" xml:space="preserve"><value>对齐视频网站常用的 -14 LUFS，听起来就和其他视频差不多响</value></data>
+<data name="ReasonLoudnessLouderFormat" xml:space="preserve"><value>{0}，比目标大 {1:0.0} dB。用“调整为目标音量”降低到不易听累的大小</value></data>
+<data name="ReasonLoudnessOnTargetFormat" xml:space="preserve"><value>{0}，基本符合目标。为了替换素材后也能保持一致，设置为输出时对齐目标音量</value></data>
+<data name="ReasonLoudnessQuieterFormat" xml:space="preserve"><value>{0}，比目标小 {1:0.0} dB。YMM4 默认的“使最大音量不超过 0dB”不会把小声变大，因此用“调整为目标音量”来提升</value></data>
+<data name="ReasonMFGpuOffFormat" xml:space="preserve"><value>GPU 编码在某些环境下画质可能下降（据 YMM4 说明），为保持稳定画质设为 OFF。这台电脑可以使用 {0}，赶时间的话也可以设为 ON</value></data>
+<data name="ReasonMFMonoUnavailable" xml:space="preserve"><value>素材实际上是单声道，但 MediaFoundation 输出无法选择单声道。左右相同的声音 AAC 能高效压缩，只要压低码率，浪费的容量很小。想要单声道时请使用 FFmpeg 输出</value></data>
+<data name="ReasonMFPlatformBitRateFormat" xml:space="preserve"><value>{0}（{1}p・{2}fps）。发布平台会重新编码，因此设为能充分保留原画质的值。“自动”以最大 3GB 文件为目标，容易比需要的大</value></data>
+<data name="ReasonMFQualityCompressedNote" xml:space="preserve"><value>（视频素材已经高度压缩，因此稍微调低）</value></data>
+<data name="ReasonMFQualityFormat" xml:space="preserve"><value>“视频质量”会在动作少的场景自动降低码率，因此以立绘和静态图像为主的视频会更小。“自动”以最大 3GB 文件为目标，容易变大。YMM4 的默认值 70 在动作多的画面可能比素材还大，设为 {0} 外观差别也很小</value></data>
+<data name="ReasonNiconicoNextTierFormat" xml:space="preserve"><value>。要以 {0}p 播放需要{1}，建议提高项目设置的分辨率</value></data>
+<data name="ReasonNiconicoTierFormat" xml:space="preserve"><value>。Niconico 动画按上传的分辨率决定播放画质（官方），{0}x{1} 最高以 {2}p 播放</value></data>
+<data name="ReasonNoGpu" xml:space="preserve"><value>没有找到这台电脑可用的 GPU 编码器</value></data>
+<data name="ReasonNoiseFix" xml:space="preserve"><value>关闭时会使用 Windows 的 AAC 编码器，音频可能出现高频噪声（据 YMM4 说明）。关闭时只支持 96〜192kbps、44100/48000Hz</value></data>
+<data name="ReasonOpenH264NoPreset" xml:space="preserve"><value>libopenh264 没有 preset 设置</value></data>
+<data name="ReasonOpenH264Size" xml:space="preserve"><value>没有支持画质指定（CRF）的编码器，因此以码率指定使用 libopenh264</value></data>
+<data name="ReasonOpenH264SizeQualityFormat" xml:space="preserve"><value>{0}x{1}・{2}fps 下能保持画质的最低参考值</value></data>
+<data name="ReasonPeakLimit" xml:space="preserve"><value>压缩为 AAC 等格式时波形峰值会稍微变大，用到接近 0dB 时播放可能会爆音，因此留 1dB 余量</value></data>
+<data name="ReasonPlatformBitRateFormat" xml:space="preserve"><value>{0}（{1}p・{2}fps）。发布平台会重新编码，因此设为能充分保留原画质的值</value></data>
+<data name="ReasonPlatformOpenH264Format" xml:space="preserve"><value>{0} 推荐 H.264（兼容性最高）。这个 FFmpeg 的软件 H.264 编码器只有 libopenh264，因此用码率指定保证画质{1}</value></data>
+<data name="ReasonPlatformX264Format" xml:space="preserve"><value>{0} 推荐 H.264（兼容性最高，上传时转换问题最少）{1}</value></data>
+<data name="ReasonPresetGpu" xml:space="preserve"><value>YMM4 会自动选择 GPU 编码器，因此不指定各厂商格式不同的 preset</value></data>
+<data name="ReasonResolutionCustomLimitFormat" xml:space="preserve"><value>缩小到自定义的“分辨率上限”（{0}p）以内。降低分辨率后，相同容量下每个像素可用的数据更多，更容易保持画质</value></data>
+<data name="ReasonResolutionKeepProjectFormat" xml:space="preserve"><value>保持项目分辨率（{0}）</value></data>
+<data name="ReasonResolutionNiconicoDownscale" xml:space="preserve"><value>Niconico 动画最高以 1080p 播放（官方），上传更大的分辨率也不会改变播放画质，因此缩小（上传也更轻）</value></data>
+<data name="ReasonResolutionNoVideo" xml:space="preserve"><value>没有视频素材，因此保持项目分辨率（文字和图片按此分辨率渲染）</value></data>
+<data name="ReasonResolutionPlatformDownscaleFormat" xml:space="preserve"><value>缩小到 {0} 的上限（{1}x{2}）以内</value></data>
+<data name="ReasonResolutionPlatformKeepFormat" xml:space="preserve"><value>在 {0} 的上限内，因此保持项目分辨率（{1}）。发布平台会重新编码，上传较大的分辨率更容易保留画质</value></data>
+<data name="ReasonResolutionSourceLargerFormat" xml:space="preserve"><value>视频素材（最大 {0}x{1}）不低于项目分辨率，因此保持不变</value></data>
+<data name="ReasonResolutionSourceSmallerFormat" xml:space="preserve"><value>视频素材最大为 {0}x{1}，更高的分辨率也不会增加素材的信息量。不过文字、立绘等 YMM4 绘制的元素也会变成此分辨率，如果更重视文字清晰度，也可以保持项目分辨率（{2}）</value></data>
+<data name="ReasonResolutionSpeed" xml:space="preserve"><value>分辨率直接影响画质，因此不改变。仍然慢的话，降低项目设置的分辨率可以让 YMM4 的渲染和编码都变快</value></data>
+<data name="ReasonResolutionStandardIsProjectFormat" xml:space="preserve"><value>与视频素材（最大 {0}x{1}）最接近的标准分辨率就是项目分辨率，因此保持不变</value></data>
+<data name="ReasonSampleRateKeep" xml:space="preserve"><value>YMM4 以项目采样率合成音频，因此输出也保持不变（转换会多一次重采样）</value></data>
+<data name="ReasonSampleRatePlatformFormat" xml:space="preserve"><value>{0} 推荐 {1}Hz</value></data>
+<data name="ReasonSampleRateSourceHintFormat" xml:space="preserve"><value>。另外音频素材全部为 {0}Hz，把项目设置改为 {0}Hz 就能完全省去素材的重采样</value></data>
+<data name="ReasonSampleRateUnusualFormat" xml:space="preserve"><value>项目的 {0}Hz 在视频中不常见，因此转换为标准的 48000Hz</value></data>
+<data name="ReasonSpeedGpuFormat" xml:space="preserve"><value>这台电脑可以使用 GPU 编码器（{0}），编码比 CPU 快很多{1}。视频命令保持 -c:v h264，YMM4 会自动换成 GPU 编码器</value></data>
+<data name="ReasonSpeedGpuQualityFormat" xml:space="preserve"><value>YMM4 的“视频质量”{0} 相当于 GPU 编码器的质量值（cq/QP）24。GPU 编码在相同画质下容量容易变大，因此画质设得稍高一些</value></data>
+<data name="ReasonSpeedOpenH264" xml:space="preserve"><value>没有找到 GPU 编码器，因此使用软件 H.264 中较轻的 libopenh264</value></data>
+<data name="ReasonSpeedOpenH264QualityFormat" xml:space="preserve"><value>libopenh264 无法指定画质，因此指定在 {0}x{1}・{2}fps 下能保持画质的码率</value></data>
+<data name="ReasonSpeedSvtAv1" xml:space="preserve"><value>没有找到 GPU 编码器和 H.264 软件编码器，因此使用高速 preset 的 SVT-AV1</value></data>
+<data name="ReasonSpeedSvtAv1Crf" xml:space="preserve"><value>即使用高速 preset 也能有足够画质的值</value></data>
+<data name="ReasonSpeedSvtAv1Preset" xml:space="preserve"><value>SVT-AV1 的 preset 为 0（最慢）〜13（最快）。10 侧重速度</value></data>
+<data name="ReasonSpeedX264" xml:space="preserve"><value>没有找到 GPU 编码器，因此使用软件中较快的 libx264</value></data>
+<data name="ReasonSpeedX264Crf" xml:space="preserve"><value>快的 preset 在相同 CRF 下容量也会增加，因此 CRF 设为标准值</value></data>
+<data name="ReasonSpeedX264Preset" xml:space="preserve"><value>比 slow 快好几倍。画质相同，文件稍大</value></data>
+<data name="ReasonSvtAv1CrfFormat" xml:space="preserve"><value>SVT-AV1 的 CRF 越小画质越高、容量越大。{0}p 时 {1} 左右是几乎察觉不到劣化又能控制容量的参考值{2}</value></data>
+<data name="ReasonSvtAv1PresetFormat" xml:space="preserve"><value>SVT-AV1 的 preset 为 0（最慢）〜13（最快），越小相同画质下文件越小但越耗时。{0}，因此兼顾输出时间设为 {1}</value></data>
+<data name="ReasonSvtAv1Size" xml:space="preserve"><value>使用相同画质下比 H.264 小很多的 AV1。在 YMM4 的 FFmpeg 中可指定画质（CRF）的软件编码器里压缩效率最高</value></data>
+<data name="ReasonVp9CpuUsedFormat" xml:space="preserve"><value>VP9 的 -cpu-used 越小效率越高、越慢。{0}，因此兼顾输出时间设为 {1}</value></data>
+<data name="ReasonVp9CrfFormat" xml:space="preserve"><value>Google 推荐的按分辨率的 VP9 CRF 值{0}</value></data>
+<data name="ReasonVp9Size" xml:space="preserve"><value>这个 FFmpeg 没有 AV1/x264，因此使用可用 CRF 指定画质的 VP9</value></data>
+<data name="ReasonX264CrfFormat" xml:space="preserve"><value>x264 的 CRF 越小画质越高、容量越大。{0} 左右几乎察觉不到劣化{1}</value></data>
+<data name="ReasonX264PresetFormat" xml:space="preserve"><value>越慢的 preset 在相同画质下文件越小（画质不变，只是时间改变）。{0}，因此兼顾输出时间设为 {1}</value></data>
+<data name="ReasonX264Size" xml:space="preserve"><value>这个 FFmpeg 没有 AV1 编码器，因此使用可用 CRF 指定画质的 libx264</value></data>
+<data name="ReasonYmm4BitRateCommand" xml:space="preserve"><value>为了让视频命令的指定原样生效（选择“不指定”以外的选项时，YMM4 会追加或覆盖码率指定）</value></data>
+<data name="ReasonYmm4BitRateHardware" xml:space="preserve"><value>使用硬件编码时，YMM4 会根据此设置构建 GPU 编码器的码率控制</value></data>
+<data name="Recommendations" xml:space="preserve"><value>推荐设置</value></data>
+<data name="RecommendationsToolTip" xml:space="preserve"><value>“当前”栏会在更改 YMM4 的视频输出设置后自动更新</value></data>
+<data name="RenderBoundNote" xml:space="preserve"><value>（对于特效繁重、渲染耗时的视频，整体输出的差别会变小）</value></data>
+<data name="RenderPreview" xml:space="preserve"><value>输出时显示画面</value></data>
+<data name="RenderPreviewToolTip" xml:space="preserve"><value>在输出窗口中约每秒显示一次当前正在输出的画面。由于另外渲染用于显示，输出可能会稍慢</value></data>
+<data name="ResolutionLimit" xml:space="preserve"><value>分辨率上限</value></data>
+<data name="ResolutionLimitProject" xml:space="preserve"><value>与项目相同</value></data>
+<data name="ResolutionLimitToolTip" xml:space="preserve"><value>大于此分辨率时，会缩小到短边等于此值</value></data>
+<data name="SampleRateSizeNote" xml:space="preserve"><value>（AAC 的文件大小由码率决定，降低采样率也不会变小）</value></data>
+<data name="SentenceSeparator" xml:space="preserve"><value>。</value></data>
+<data name="SizeEstimateFormat" xml:space="preserve"><value>预计文件大小：约 {0:0} MB</value></data>
+<data name="SpecNiconicoAudioNote" xml:space="preserve"><value>Niconico 动画按上传音频的码率决定播放音质（官方）。128kbps 以上生成 128kbps，192kbps 以上生成 192kbps，256kbps 以上生成 320kbps 的音频</value></data>
+<data name="SpecNiconicoBitRateSource" xml:space="preserve"><value>Niconico 动画没有官方推荐码率，因此这是上传 1080p 以下时能保持画质的参考值</value></data>
+<data name="SpecNiconicoLoudnessReason" xml:space="preserve"><value>Niconico 动画以 -15 LUFS（ITU-R BS.1770-3）为基准统一音量播放（官方），对齐 -15 LUFS 上传后音量就不会被改变</value></data>
+<data name="SpecXAudioNote" xml:space="preserve"><value>X 推荐 AAC-LC 128kbps 以上</value></data>
+<data name="SpecXBitRateSource" xml:space="preserve"><value>X 的推荐（视频 5,000kbps 以上）</value></data>
+<data name="SpecXLoudnessReason" xml:space="preserve"><value>X 没有官方标准，因此对齐视频网站常用的 -14 LUFS，听起来就和其他视频差不多响</value></data>
+<data name="SpecYouTubeAudioNote" xml:space="preserve"><value>YouTube 官方推荐立体声 384kbps、单声道 128kbps</value></data>
+<data name="SpecYouTubeBitRateSource" xml:space="preserve"><value>YouTube 官方推荐码率</value></data>
+<data name="SpecYouTubeLoudnessReason" xml:space="preserve"><value>YouTube 会把高于约 -14 LUFS 的视频降低音量播放，因此对齐 -14 LUFS 听起来就和其他视频差不多响</value></data>
+<data name="StatusAnalyzedFormat" xml:space="preserve"><value>已分析 {0} 个素材（{1}）</value></data>
+<data name="StatusAnalyzingLoudness" xml:space="preserve"><value>正在分析时间轴音量…</value></data>
+<data name="StatusAnalyzingLoudnessPercentFormat" xml:space="preserve"><value>正在分析时间轴音量… {0}%</value></data>
+<data name="StatusAnalyzingMaterialsFormat" xml:space="preserve"><value>正在分析素材… {0}/{1}</value></data>
+<data name="StatusCanceled" xml:space="preserve"><value>已中止分析</value></data>
+<data name="StatusCheckingEncoders" xml:space="preserve"><value>正在确认可用的编码器…</value></data>
+<data name="StatusFailedFormat" xml:space="preserve"><value>分析失败：{0}</value></data>
+<data name="StatusInitial" xml:space="preserve"><value>按“分析”会检查时间轴上的素材并给出输出设置建议。</value></data>
+<data name="StatusMeasuringSpeed" xml:space="preserve"><value>正在测量这台电脑的编码速度…</value></data>
+<data name="Stereo" xml:space="preserve"><value>立体声</value></data>
+<data name="SvtAv1MeasuredFormat" xml:space="preserve"><value>在这台电脑上测量编码速度，preset {0} 约每秒 {1:0} 帧</value></data>
+<data name="TargetSize" xml:space="preserve"><value>目标大小</value></data>
+<data name="TargetSizeToolTip" xml:space="preserve"><value>输出文件大小的目标。会根据视频长度决定视频和音频的码率</value></data>
+<data name="VideoBitRateConstantFormat" xml:space="preserve"><value>{0} / 固定码率</value></data>
+<data name="VideoBitRateQualityFormat" xml:space="preserve"><value>{0} / 视频质量 {1}</value></data>
+<data name="VideoOptions" xml:space="preserve"><value>视频命令</value></data>
+</root>

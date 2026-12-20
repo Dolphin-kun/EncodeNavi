@@ -1,0 +1,15 @@
+<UserControl x:Class="EncodeNavi.View.TargetSizeControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ctrl="clr-namespace:YukkuriMovieMaker.Controls;assembly=YukkuriMovieMaker.Plugin"
+             xmlns:recommendation="clr-namespace:EncodeNavi.Recommendation">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+        </Grid.ColumnDefinitions>
+        <ctrl:TextBoxSlider Value="{Binding Value}" Min="0.01" Max="104857600" DefaultMin="{Binding DefaultMin}" DefaultMax="{Binding DefaultMax}"
+                            Delta="{Binding Delta, Mode=OneWay}" StringFormat="{Binding StringFormat, Mode=OneWay}" Unit=""/>
+        <ctrl:EnumComboBox Grid.Column="1" MinWidth="60" Margin="4,0,0,0" EnumType="{x:Type recommendation:SizeUnit}" Value="{Binding Unit}"/>
+    </Grid>
+</UserControl>

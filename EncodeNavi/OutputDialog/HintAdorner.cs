@@ -38,10 +38,10 @@ namespace EncodeNavi.OutputDialog
             });
             if (hint.CopyText is { } copyText)
             {
-                content.Children.Add(CreateButton("コピー", copyText, button =>
+                content.Children.Add(CreateButton(Texts.Copy, copyText, button =>
                 {
                     Clipboard.SetText(copyText);
-                    button.Content = "✓ コピーしました";
+                    button.Content = "✓ " + Texts.Copied;
                 }));
             }
 

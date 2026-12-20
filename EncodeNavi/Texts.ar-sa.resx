@@ -1,0 +1,325 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+<data name="CurrentCulture" xml:space="preserve"><value>ar-sa</value></data>
+<data name="AllMatch" xml:space="preserve"><value>كل شيء مضبوط كما هو موصى به</value></data>
+<data name="AllReadableMatch" xml:space="preserve"><value>كل الإعدادات التي أمكن قراءتها مطابقة للتوصية</value></data>
+<data name="AnalysisErrorFormat" xml:space="preserve"><value>تعذّر التحليل: {0}</value></data>
+<data name="Analyze" xml:space="preserve"><value>تحليل</value></data>
+<data name="AnalyzeToolTip" xml:space="preserve"><value>يحلل ملفات الفيديو والصوت في الخط الزمني بما فيها داخل المشاهد. يُفك ترميز الصوت أيضًا لذا يستغرق وقتًا أطول مع كثرة الملفات</value></data>
+<data name="AnalyzedMaterials" xml:space="preserve"><value>الملفات التي تم تحليلها</value></data>
+<data name="AndMore" xml:space="preserve"><value>وغيرها</value></data>
+<data name="AudioAllHighCutNote" xml:space="preserve"><value>(كل الملفات مقطوعة الترددات العالية بسبب مصادر مضغوطة أو معدلات عينات منخفضة)</value></data>
+<data name="AudioOptions" xml:space="preserve"><value>خيارات الصوت</value></data>
+<data name="Auto" xml:space="preserve"><value>تلقائي</value></data>
+<data name="AutoAnalyze" xml:space="preserve"><value>التحليل تلقائيًا</value></data>
+<data name="AutoAnalyzeToolTip" xml:space="preserve"><value>يحلل ملفات الخط الزمني تلقائيًا عند فتح نافذة التصدير أو هذه اللوحة. عند إيقافه استخدم زر «تحليل».</value></data>
+<data name="Cancel" xml:space="preserve"><value>إلغاء</value></data>
+<data name="CannotOpenFile" xml:space="preserve"><value>تعذّر فتح الملف</value></data>
+<data name="CannotReadStreams" xml:space="preserve"><value>تعذّرت قراءة معلومات المسارات</value></data>
+<data name="ChangeInProjectSettings" xml:space="preserve"><value>(غيّره في إعدادات المشروع)</value></data>
+<data name="ChangeNeeded" xml:space="preserve"><value>(يلزم التغيير)</value></data>
+<data name="CompressedSourceNoteFormat" xml:space="preserve"><value>. مصادر الفيديو مضغوطة بشدة أصلًا ({0:0.000} bit/بكسل)، لذا لا يكاد يظهر فرق عند رفعها قليلًا</value></data>
+<data name="ConvertedByCommand" xml:space="preserve"><value>(تحوله الخيارات)</value></data>
+<data name="Copied" xml:space="preserve"><value>تم النسخ</value></data>
+<data name="Copy" xml:space="preserve"><value>نسخ</value></data>
+<data name="CpuThreadsFormat" xml:space="preserve"><value>معالج هذا الحاسوب فيه {0} خيوط</value></data>
+<data name="CurrentLabel" xml:space="preserve"><value>الحالي:</value></data>
+<data name="DetailsToolTip" xml:space="preserve"><value>يفتح نافذة تعرض أسباب كل توصية وإعدادات EncodeNavi</value></data>
+<data name="DetailsWindowTitle" xml:space="preserve"><value>EncodeNavi - تفاصيل التوصيات</value></data>
+<data name="DoNotSpecify" xml:space="preserve"><value>عدم التحديد</value></data>
+<data name="FileNotFound" xml:space="preserve"><value>الملف غير موجود</value></data>
+<data name="Goal" xml:space="preserve"><value>الهدف</value></data>
+<data name="GoalCustom" xml:space="preserve"><value>مخصص</value></data>
+<data name="GoalCustomDescription" xml:space="preserve"><value>حدد بنفسك حجم الملف المستهدف والحد الأقصى للدقة</value></data>
+<data name="GoalPlatform" xml:space="preserve"><value>التحسين لمنصة النشر</value></data>
+<data name="GoalPlatformDescription" xml:space="preserve"><value>اتباع توصيات الموقع الذي ستنشر عليه</value></data>
+<data name="GoalSize" xml:space="preserve"><value>أولوية الحجم</value></data>
+<data name="GoalSizeDescription" xml:space="preserve"><value>تصغير الملف قدر الإمكان مع الحفاظ على جودة لا يُلاحظ تراجعها تقريبًا</value></data>
+<data name="GoalSpeed" xml:space="preserve"><value>أولوية السرعة</value></data>
+<data name="GoalSpeedDescription" xml:space="preserve"><value>تقليل وقت الإخراج قدر الإمكان</value></data>
+<data name="GoalToolTip" xml:space="preserve"><value>ما يهدف إليه EncodeNavi عند اختيار القيم الموصى بها. لا تتغير إعدادات الإخراج في YMM4</value></data>
+<data name="GpuAvailableFormat" xml:space="preserve"><value>يمكن لهذا الحاسوب استخدام {0}.</value></data>
+<data name="GpuNotFound" xml:space="preserve"><value>لم يُعثر على مرمِّز GPU صالح في هذا الحاسوب.</value></data>
+<data name="GpuSpeedFormat" xml:space="preserve"><value>بحسب القياس على هذا الحاسوب يرمّز GPU أسرع بنحو {0:0.0} مرة{1}.</value></data>
+<data name="HardwareQualityFormat" xml:space="preserve"><value>{0} (يعادل جودة GPU {1})</value></data>
+<data name="HintGroupMisconfiguredFormat" xml:space="preserve"><value>{0} إعدادات هنا تختلف عن التوصية</value></data>
+<data name="HintMisconfiguredFormat" xml:space="preserve"><value>EncodeNavi: {0} إعدادات تختلف عن التوصية ({1}){2}</value></data>
+<data name="HintMisconfiguredItemFormat" xml:space="preserve"><value>• {0}: {1} → {2}</value></data>
+<data name="HintNotAnalyzed" xml:space="preserve"><value>EncodeNavi: حلّل من «التفاصيل» لعرض الإعدادات الموصى بها هنا</value></data>
+<data name="HintOkFormat" xml:space="preserve"><value>EncodeNavi: مطابق للتوصية ({0}){1}</value></data>
+<data name="HintReanalyzing" xml:space="preserve"><value>(جارٍ إعادة التحليل…)</value></data>
+<data name="HintRecommendedFormat" xml:space="preserve"><value>الموصى به: {0}</value></data>
+<data name="HintStatusFormat" xml:space="preserve"><value>EncodeNavi: {0}</value></data>
+<data name="HintTheme" xml:space="preserve"><value>السمة</value></data>
+<data name="HintThemeColor" xml:space="preserve"><value>ملون</value></data>
+<data name="HintThemeCyber" xml:space="preserve"><value>سايبر</value></data>
+<data name="HintThemeDefault" xml:space="preserve"><value>افتراضي</value></data>
+<data name="HintThemePop" xml:space="preserve"><value>بوب</value></data>
+<data name="HintThemeSketch" xml:space="preserve"><value>خط يدوي</value></data>
+<data name="HintThemeToolTip" xml:space="preserve"><value>شكل تمييز الحقول المختلفة عن التوصية في نافذة إخراج YMM4</value></data>
+<data name="HintUseAudioOptions" xml:space="preserve"><value>التغيير إلى خيارات الصوت الموصى بها</value></data>
+<data name="HintUseVideoOptions" xml:space="preserve"><value>التغيير إلى خيارات الفيديو الموصى بها</value></data>
+<data name="ItemAudioBitRate" xml:space="preserve"><value>معدل بت الصوت</value></data>
+<data name="ItemAudioChannels" xml:space="preserve"><value>قنوات الصوت</value></data>
+<data name="ItemCompressor" xml:space="preserve"><value>الضاغط</value></data>
+<data name="ItemEncodeSpeed" xml:space="preserve"><value>سرعة الترميز</value></data>
+<data name="ItemFrameRate" xml:space="preserve"><value>معدل الإطارات</value></data>
+<data name="ItemHardwareEncoder" xml:space="preserve"><value>الترميز بالعتاد</value></data>
+<data name="ItemLoudnessMode" xml:space="preserve"><value>ضبط مستوى الصوت</value></data>
+<data name="ItemLoudnessTarget" xml:space="preserve"><value>مستوى الصوت المستهدف</value></data>
+<data name="ItemNoiseFix" xml:space="preserve"><value>معالجة الضوضاء</value></data>
+<data name="ItemPeakLimit" xml:space="preserve"><value>حد الذروة</value></data>
+<data name="ItemPreset" xml:space="preserve"><value>Preset</value></data>
+<data name="ItemResolution" xml:space="preserve"><value>الدقة</value></data>
+<data name="ItemSampleRate" xml:space="preserve"><value>معدل العينات</value></data>
+<data name="ItemVideoBitRate" xml:space="preserve"><value>معدل بت الفيديو</value></data>
+<data name="ItemVideoEncoder" xml:space="preserve"><value>مرمِّز الفيديو</value></data>
+<data name="ItemVideoQuality" xml:space="preserve"><value>جودة الفيديو</value></data>
+<data name="ItemYmm4VideoBitRate" xml:space="preserve"><value>إعداد معدل بت الفيديو في YMM4</value></data>
+<data name="ListSeparator" xml:space="preserve"><value>،</value></data>
+<data name="LoudnessCheck" xml:space="preserve"><value>التحقق من مستوى الصوت أيضًا</value></data>
+<data name="LoudnessCheckToolTip" xml:space="preserve"><value>يقيس شدة صوت مزيج الخط الزمني بالكامل (الأصوات والموسيقى والمؤثرات) ويقترح أيضًا إعدادات ضبط الصوت ومنع التشويه. يستغرق وقتًا أطول للفيديوهات الأطول</value></data>
+<data name="LoudnessMeasuredFormat" xml:space="preserve"><value>المزيج الحالي {0:0.0} LUFS (الذروة {1:0.0} dBFS)</value></data>
+<data name="MFFpsNote" xml:space="preserve"><value>. ملاحظة: لا يستطيع إخراج MediaFoundation تغيير fps أثناء الإخراج، لذا غيّره من إعدادات المشروع. تحقق بعد ذلك من عدم انزياح توقيت العناصر</value></data>
+<data name="MFResolutionNote" xml:space="preserve"><value>. ملاحظة: لا يستطيع إخراج MediaFoundation تغيير الدقة أثناء الإخراج، لذا غيّرها من إعدادات المشروع. يتغير أيضًا موضع النصوص والشخصيات وحجمها فتحقق من الشكل بعد التغيير</value></data>
+<data name="MFVideoBitRateAverageFormat" xml:space="preserve"><value>يدوي / متوسط معدل البت {0} kbps</value></data>
+<data name="MFVideoBitRateConstantFormat" xml:space="preserve"><value>يدوي / معدل بت ثابت {0} kbps</value></data>
+<data name="MFVideoBitRateQualityFormat" xml:space="preserve"><value>يدوي / جودة الفيديو {0}</value></data>
+<data name="Manual" xml:space="preserve"><value>يدوي</value></data>
+<data name="MaterialAudioFormat" xml:space="preserve"><value>الصوت: {0} {1}Hz {2}{3}</value></data>
+<data name="MaterialAudioMuted" xml:space="preserve"><value>الصوت: مستبعد لأن مستوى الصوت 0</value></data>
+<data name="MaterialBandwidthFormat" xml:space="preserve"><value>/ عرض النطاق {0}kHz{1}{2}</value></data>
+<data name="MaterialChannelsFormat" xml:space="preserve"><value>{0} قنوات</value></data>
+<data name="MaterialContentMono" xml:space="preserve"><value>/ أحادي فعليًا (اليسار واليمين متطابقان)</value></data>
+<data name="MaterialContentUnknown" xml:space="preserve"><value>/ تعذّر تحليل المحتوى</value></data>
+<data name="MaterialHighCut" xml:space="preserve"><value>(الترددات العالية مقطوعة)</value></data>
+<data name="MaterialLossless" xml:space="preserve"><value>بلا فقد</value></data>
+<data name="MaterialNoAudio" xml:space="preserve"><value>الصوت: لا يوجد</value></data>
+<data name="MaterialNoVideo" xml:space="preserve"><value>الفيديو: لا يوجد</value></data>
+<data name="MaterialSilent" xml:space="preserve"><value>/ صامت</value></data>
+<data name="MaterialStillImageFormat" xml:space="preserve"><value>الفيديو: {0} صورة ثابتة {1}x{2}</value></data>
+<data name="MaterialVideoFormat" xml:space="preserve"><value>الفيديو: {0} {1}x{2} {3}fps {4}bit ({5}){6}</value></data>
+<data name="MisconfiguredSummaryFormat" xml:space="preserve"><value>{0} إعدادات تختلف عن التوصية (مميزة): {1}</value></data>
+<data name="Mono" xml:space="preserve"><value>أحادي</value></data>
+<data name="MonoNote" xml:space="preserve"><value>(أحادي)</value></data>
+<data name="NiconicoConditionLandscapeFormat" xml:space="preserve"><value>عرض {0}px على الأقل أو ارتفاع {1}px على الأقل للوضع الأفقي</value></data>
+<data name="NiconicoConditionPortraitFormat" xml:space="preserve"><value>عرض {0}px على الأقل أو ارتفاع {1}px على الأقل للوضع العمودي</value></data>
+<data name="NotSpecified" xml:space="preserve"><value>غير محدد</value></data>
+<data name="NoteAnalysisErrorsFormat" xml:space="preserve"><value>تعذّر تحليل {0} ملفات (راجع قائمة الملفات). لا تُحتسب عند حساب التوصيات.</value></data>
+<data name="NoteAnalysisScope" xml:space="preserve"><value>تُحلَّل فقط ملفات عناصر الفيديو والصوت (بما فيها داخل المشاهد). لا تُشمل عناصر الأصوات ولا عناصر الصور.</value></data>
+<data name="NoteAudioBitRate" xml:space="preserve"><value>أي اختيار لـ«معدل بت الصوت» في YMM4 مقبول (للخيار -b:a في خيارات الصوت الأولوية، ويمكن استخدام قيم غير موجودة في القائمة).</value></data>
+<data name="NoteAv1Compatibility" xml:space="preserve"><value>يوفّر AV1 الحجم كثيرًا، لكن الأجهزة والبرامج القديمة وبعض برامج تحرير الفيديو قد لا تشغّله أو تفتحه. إذا كان التوافق أهم فاختر «التحسين لمنصة النشر» (H.264).</value></data>
+<data name="NoteCommandMode" xml:space="preserve"><value>عند استخدام خيارات الفيديو/الصوت أدناه اضبط «معدل بت الفيديو» على «عدم التحديد» وأوقف «الترميز بالعتاد» في إعدادات إخراج FFmpeg في YMM4. وإلا فسيستبدل YMM4 قيم crf وpreset ومعدل البت أو يحذفها. تعرض «المعاينة» أسفل حقل الخيارات المحتوى قبل هذا الحذف، لذا تختفي من الإخراج الفعلي عند تفعيل الترميز بالعتاد حتى لو ظهرت في المعاينة.</value></data>
+<data name="NoteCustomSizeFormat" xml:space="preserve"><value>الحجم المتوقع: نحو {0:0} MB (الهدف {1})</value></data>
+<data name="NoteDurationOverFormat" xml:space="preserve"><value>طول الفيديو ({0}) يتجاوز حد {1} للحسابات العادية ({2}).</value></data>
+<data name="NoteHardwareSettingsFormat" xml:space="preserve"><value>في إعدادات إخراج FFmpeg في YMM4 فعّل «الترميز بالعتاد» واضبط «معدل بت الفيديو» على «يدوي» والنوع على «جودة الفيديو» والقيمة على {0}. يحذف YMM4 crf وما شابهه من خيارات الفيديو.</value></data>
+<data name="NoteMFSizeTip" xml:space="preserve"><value>لتصغيره أكثر غيّر طريقة الإخراج إلى إخراج FFmpeg لتستخدم AV1 والصوت الأحادي، فتحصل على ملف أصغر بالجودة نفسها.</value></data>
+<data name="NoteMediaFoundation" xml:space="preserve"><value>إخراج MediaFoundation دائمًا H.264 وليس فيه حقول لخيارات الفيديو/الصوت. اضبط القيم أعلاه في نافذة الإخراج في YMM4 («إعدادات الترميز» و«الإعدادات المتقدمة»).</value></data>
+<data name="NoteNoAnalyzableMaterials" xml:space="preserve"><value>لم يُحلَّل أي ملف فيديو أو صوت، لذا تعتمد التوصيات على إعدادات المشروع وقيم معتادة.</value></data>
+<data name="NoteNoMaterials" xml:space="preserve"><value>لا توجد عناصر فيديو أو صوت في الخط الزمني. تعتمد التوصيات على إعدادات المشروع وقيم معتادة.</value></data>
+<data name="NoteSavePreset" xml:space="preserve"><value>بعد الانتهاء احفظه بالزر المجاور لـ«الإعداد المسبق» لتختاره فقط في المرة القادمة.</value></data>
+<data name="NoteSizeOverFormat" xml:space="preserve"><value>{0}. يتجاوز حد {1} ({2} MB)، لذا اخفض معدل بت الفيديو أو قصّر الفيديو.</value></data>
+<data name="OutputMethod" xml:space="preserve"><value>طريقة الإخراج</value></data>
+<data name="OutputMethodFFmpeg" xml:space="preserve"><value>إخراج FFmpeg</value></data>
+<data name="OutputMethodMediaFoundation" xml:space="preserve"><value>إخراج MediaFoundation</value></data>
+<data name="Platform" xml:space="preserve"><value>منصة النشر</value></data>
+<data name="PlatformHardwareNoteFormat" xml:space="preserve"><value>. إن كنت مستعجلًا فاستخدام GPU ({0}) مع «أولوية السرعة» يبقى جيدًا بهذا المعدل</value></data>
+<data name="PlatformNiconico" xml:space="preserve"><value>نيكونيكو</value></data>
+<data name="PluginName" xml:space="preserve"><value>EncodeNavi</value></data>
+<data name="ProjectInfoFormat" xml:space="preserve"><value>{0}x{1} / {2} fps / {3} Hz / المدة {4}</value></data>
+<data name="ProjectLabel" xml:space="preserve"><value>المشروع:</value></data>
+<data name="ReasonAudioBandwidthFormat" xml:space="preserve"><value>تحتوي ملفات الصوت فعليًا على أصوات حتى {0:0.0} kHz{1}</value></data>
+<data name="ReasonAudioCustomFormat" xml:space="preserve"><value>لهذا المحتوى لا يكاد يُسمع تراجع مع AAC بمعدل {0} kbps{1}، لذا يذهب باقي الحجم إلى الفيديو</value></data>
+<data name="ReasonAudioNiconicoFormat" xml:space="preserve"><value>حتى مع ترك هامش فوق المصدر ({0} kbps) لخسارة إعادة الترميز، يكفي بث {2} kbps الناتج عن {1} kbps</value></data>
+<data name="ReasonAudioNiconicoMaxFormat" xml:space="preserve"><value>بمعدل {0} kbps تحصل على أفضل بث {1} kbps، والزيادة لا تغير جودة البث</value></data>
+<data name="ReasonAudioPlatformFull" xml:space="preserve"><value>تُستخدم القيمة الموصى بها كاملة لتعويض خسارة إعادة الترميز في الموقع</value></data>
+<data name="ReasonAudioPlatformHeadroomFormat" xml:space="preserve"><value>تُرك هامش فوق المصدر ({0} kbps) لخسارة إعادة الترميز في الموقع، لكن جودة المصدر لا تحتاج أكثر</value></data>
+<data name="ReasonAudioSizeFormat" xml:space="preserve"><value>لهذا المحتوى لا يكاد يُسمع أي تراجع مع AAC بمعدل {0} kbps{1}</value></data>
+<data name="ReasonAudioSnapFormat" xml:space="preserve"><value>{0}. تُستخدم {1} kbps، أقرب قيمة مساوية أو أعلى بين خيارات YMM4</value></data>
+<data name="ReasonAudioSourceCapFormat" xml:space="preserve"><value>المصادر صوت مضغوط بحد أقصى {0} kbps، والزيادة لا تعيد الجودة</value></data>
+<data name="ReasonAudioSpeed" xml:space="preserve"><value>إعدادات الصوت لا تكاد تؤثر في وقت الترميز، لذا تُستخدم قيمة «أولوية الحجم» نفسها</value></data>
+<data name="ReasonAudioUnknown" xml:space="preserve"><value>تعذّر تحليل محتوى الصوت، لذا تُستخدم قيمة معتادة</value></data>
+<data name="ReasonAv1GpuFormat" xml:space="preserve"><value>{0}، لذا سيستغرق AV1 البرمجي وقتًا طويلًا في الإخراج. يدعم GPU هذا الحاسوب ترميز AV1، وهو سريع وأصغر من H.264. مع -c:v libsvtav1 في خيارات الفيديو وتفعيل الترميز بالعتاد يستبدل YMM4 به مرمِّز AV1 في GPU</value></data>
+<data name="ReasonAv1GpuQualityFormat" xml:space="preserve"><value>«جودة الفيديو» {0} في YMM4 تعادل {1} على مقياس مرمِّز AV1 في GPU (من 0 إلى 63 في AV1). قيمة إرشادية توفر الحجم مع تراجع مرئي قليل</value></data>
+<data name="ReasonBitRatePresetFormat" xml:space="preserve"><value>الإعدادات المسبقة الأبطأ تعطي جودة أفضل بمعدل البت نفسه. {0}، لذا {1} يوازن وقت الإخراج</value></data>
+<data name="ReasonChannelsMono" xml:space="preserve"><value>كل ملفات الصوت أحادية فعليًا (اليسار واليمين متطابقان) ولا يُستخدم التوزيع. الأحادي يقلل حجم الصوت إلى النصف تقريبًا بالجودة نفسها. ملاحظة: أبقِ ستيريو إن كانت عناصر الصوت أو المؤثرات تصنع فرقًا بين اليسار واليمين</value></data>
+<data name="ReasonChannelsNoAudio" xml:space="preserve"><value>لم يُحلَّل أي ملف صوتي، لذا يبقى ستيريو</value></data>
+<data name="ReasonChannelsPanned" xml:space="preserve"><value>كل الملفات أحادية، لكن بعض العناصر تستخدم التوزيع بين اليسار واليمين</value></data>
+<data name="ReasonChannelsStereoFormat" xml:space="preserve"><value>بعض الملفات صوتها مختلف بين اليسار واليمين ({0}{1})</value></data>
+<data name="ReasonCompressorClipFormat" xml:space="preserve"><value>مطابقة مستوى الصوت المستهدف ستجعل الذروة {0:0.0} dBFS فيحدث تشويه، لذا تُضغط تلقائيًا الأجزاء التي تتجاوز حد الذروة فقط</value></data>
+<data name="ReasonCompressorSafeFormat" xml:space="preserve"><value>حتى عند مستوى الصوت المستهدف تكون الذروة {0:0.0} dBFS بلا تشويه، لذا لا يُضغط شيء عادةً، لكن اتركه على «تلقائي» تحسبًا لإضافة صوت آخر</value></data>
+<data name="ReasonCustomAudioFitFormat" xml:space="preserve"><value>{0}. لتوافق الحجم المستهدف يُحدّ الصوت بـ 20% من الإجمالي ويُخفض إلى {1} kbps</value></data>
+<data name="ReasonCustomBitRateFormat" xml:space="preserve"><value>الهدف {0} مقسومًا على طول الفيديو ({1}) مطروحًا منه {2} kbps للصوت. تتفاوت النتيجة قليلًا عند تحديد معدل البت، لذا يُترك هامش 5%</value></data>
+<data name="ReasonCustomLowBitRateFormat" xml:space="preserve"><value>. هذا قليل جدًا لـ {0}x{1} و{2}fps وستنخفض الجودة كثيرًا، لذا يُستحسن خفض «الحد الأقصى للدقة»</value></data>
+<data name="ReasonCustomOpenH264" xml:space="preserve"><value>libopenh264 هو المرمِّز الوحيد في FFmpeg هذا الذي يقبل تحديد معدل البت، لذا يُستخدم</value></data>
+<data name="ReasonCustomSvtAv1" xml:space="preserve"><value>يُستخدم AV1 لأنه يحفظ أكبر قدر من الجودة ضمن حجم ثابت، ويبدو أفضل من H.264 بمعدل البت نفسه</value></data>
+<data name="ReasonCustomSvtAv1PresetFormat" xml:space="preserve"><value>يتراوح preset في SVT-AV1 بين 0 (الأبطأ) و13 (الأسرع)؛ الأقل يعطي جودة أفضل بمعدل البت نفسه لكنه أبطأ. {0}، لذا {1} يوازن وقت الإخراج</value></data>
+<data name="ReasonCustomTooSmall" xml:space="preserve"><value>. الحجم المستهدف صغير جدًا، لذا يُستخدم أدنى معدل يبقى معه الفيديو صالحًا. ارفع الحجم المستهدف أو قصّر الفيديو</value></data>
+<data name="ReasonCustomVp9" xml:space="preserve"><value>لا يحتوي FFmpeg هذا على AV1 ولا x264، لذا يُستخدم VP9 الذي يقبل تحديد معدل البت</value></data>
+<data name="ReasonCustomX264" xml:space="preserve"><value>لا يحتوي FFmpeg هذا على مرمِّز AV1، لذا يُستخدم libx264 الذي يقبل تحديد معدل البت</value></data>
+<data name="ReasonEncodeSpeedDefault" xml:space="preserve"><value>القيمة الافتراضية في YMM4. رفعها يزيد السرعة ويخفض الجودة</value></data>
+<data name="ReasonEncodeSpeedMax" xml:space="preserve"><value>كلما زادت القيمة زادت السرعة وانخفضت الجودة (بحسب وصف YMM4). تُضبط على الأقصى لإعطاء الأولوية للسرعة</value></data>
+<data name="ReasonFpsNoVideo" xml:space="preserve"><value>لا توجد ملفات فيديو، لذا يُبقى إعداد المشروع</value></data>
+<data name="ReasonFpsNoVideoHigh" xml:space="preserve"><value>لا توجد ملفات فيديو، لذا يُبقى إعداد المشروع. في الفيديوهات قليلة الحركة يوفّر الخفض إلى 30fps مساحة أكبر</value></data>
+<data name="ReasonFpsPlatformCapFormat" xml:space="preserve"><value>يدعم {0} حتى {1}fps</value></data>
+<data name="ReasonFpsPlatformKeepFormat" xml:space="preserve"><value>ضمن حد {0} ({1}fps) لذا يُبقى إعداد المشروع</value></data>
+<data name="ReasonFpsSourceHigherFormat" xml:space="preserve"><value>ملفات الفيديو (حتى {0:0.##} fps) بمستوى المشروع أو أعلى، لذا يُبقى</value></data>
+<data name="ReasonFpsSourceLowerFormat" xml:space="preserve"><value>أقصى معدل لملفات الفيديو {0:0.##} fps، والزيادة لا تضيف حركة غير موجودة فيها بل تزيد الحجم فقط. ملاحظة: الحركة المصنوعة في YMM4 مثل تحريك الفم والرسوم المتحركة تستخدم هذا المعدل أيضًا</value></data>
+<data name="ReasonFpsSpeed" xml:space="preserve"><value>خفض fps يغيّر سلاسة الحركة، لذا يُبقى إعداد المشروع</value></data>
+<data name="ReasonGpuEncodeFormat" xml:space="preserve"><value>الترميز على GPU ({0}) أسرع بكثير{1}</value></data>
+<data name="ReasonGpuFasterFormat" xml:space="preserve"><value>يمكن لهذا الحاسوب استخدام مرمِّز GPU ({0}) وهو أسرع بكثير من المعالج في الترميز{1}</value></data>
+<data name="ReasonHardwareCustom" xml:space="preserve"><value>تفعيله يجعل YMM4 يحذف معدل البت من خيارات الفيديو ويستبدله بإعدادات GPU، فلن يتوافق الملف مع الحجم المستهدف</value></data>
+<data name="ReasonHardwarePlatform" xml:space="preserve"><value>تفعيله يجعل YMM4 يحذف معدل البت وpreset من خيارات الفيديو ويستبدلها بإعدادات GPU</value></data>
+<data name="ReasonHardwareSize" xml:space="preserve"><value>بالجودة نفسها يكون AV1 أصغر غالبًا (الفرق صغير في الفيديوهات المعتمدة على الصور الثابتة وقد يعطي GPU حجمًا مقاربًا). تفعيله يجعل YMM4 يحذف crf/preset من خيارات الفيديو، لذا اختر «أولوية السرعة» إن كان الوقت أهم</value></data>
+<data name="ReasonHardwareSpeed" xml:space="preserve"><value>حتى لو بقي مفعّلًا يتحول إلى البرمجي، لكن يُحذف حينها crf ومعدل البت من خيارات الفيديو</value></data>
+<data name="ReasonLoudnessDefaultTarget" xml:space="preserve"><value>مطابقة -14 LUFS، وهي قيمة شائعة في مواقع الفيديو، تجعله يُسمع بمستوى مقارب للفيديوهات الأخرى</value></data>
+<data name="ReasonLoudnessLouderFormat" xml:space="preserve"><value>{0}، أي أعلى من الهدف بـ {1:0.0} dB. استخدم وضع مستوى الصوت المستهدف لخفضه إلى مستوى أقل إرهاقًا للسمع</value></data>
+<data name="ReasonLoudnessOnTargetFormat" xml:space="preserve"><value>{0}، وهو قريب من الهدف. اضبطه ليطابق مستوى الصوت المستهدف عند الإخراج ليبقى متسقًا حتى لو استبدلت الملفات</value></data>
+<data name="ReasonLoudnessQuieterFormat" xml:space="preserve"><value>{0}، أي أقل من الهدف بـ {1:0.0} dB. الإعداد الافتراضي في YMM4 (إبقاء الذروة عند 0dB أو أقل) لا يرفع الصوت المنخفض، لذا استخدم وضع مستوى الصوت المستهدف لرفعه</value></data>
+<data name="ReasonMFGpuOffFormat" xml:space="preserve"><value>قد يخفض ترميز GPU الجودة حسب الجهاز (بحسب وصف YMM4)، لذا يكون OFF لجودة ثابتة. يمكن لهذا الحاسوب استخدام {0}، فشغّله إن كنت مستعجلًا</value></data>
+<data name="ReasonMFMonoUnavailable" xml:space="preserve"><value>المصادر أحادية فعليًا، لكن إخراج MediaFoundation لا يتيح اختيار الأحادي. يضغط AAC الصوت المتطابق يسارًا ويمينًا بكفاءة، لذا يكون الهدر قليلًا مع معدل بت معتدل. استخدم إخراج FFmpeg إن أردت أحاديًا</value></data>
+<data name="ReasonMFPlatformBitRateFormat" xml:space="preserve"><value>{0} ({1}p، {2}fps). يعيد الموقع ترميز الفيديو، لذا استخدم قيمة تحافظ على قدر كافٍ من الجودة الأصلية. يستهدف «تلقائي» ملفات حتى 3GB لذا يميل إلى أن يكون أكبر من اللازم</value></data>
+<data name="ReasonMFQualityCompressedNote" xml:space="preserve"><value>(خُفّضت قليلًا لأن مصادر الفيديو مضغوطة بشدة بالفعل)</value></data>
+<data name="ReasonMFQualityFormat" xml:space="preserve"><value>تخفض «جودة الفيديو» معدل البت تلقائيًا في المشاهد قليلة الحركة، لذا تصغر الفيديوهات المبنية أساسًا على رسوم الشخصيات والصور الثابتة. يستهدف «تلقائي» ملفات حتى 3GB لذا يميل إلى الكبر. قد تتجاوز القيمة الافتراضية 70 في YMM4 حجم المصدر مع اللقطات كثيرة الحركة، والفرق المرئي عند {0} صغير</value></data>
+<data name="ReasonNiconicoNextTierFormat" xml:space="preserve"><value>. للبث أيضًا بدقة {0}p يلزم {1}، لذا يُستحسن رفع الدقة في إعدادات المشروع</value></data>
+<data name="ReasonNiconicoTierFormat" xml:space="preserve"><value>. تعتمد جودة البث في نيكونيكو على الدقة المرفوعة (رسميًا)؛ تُبث {0}x{1} حتى {2}p</value></data>
+<data name="ReasonNoGpu" xml:space="preserve"><value>لم يُعثر على مرمِّز GPU صالح للاستخدام في هذا الحاسوب</value></data>
+<data name="ReasonNoiseFix" xml:space="preserve"><value>عند الإيقاف يُستخدم مرمِّز AAC في Windows وقد تظهر ضوضاء عالية التردد في الصوت (بحسب وصف YMM4). في وضع الإيقاف لا يُدعم إلا 96–192kbps و44100/48000Hz</value></data>
+<data name="ReasonOpenH264NoPreset" xml:space="preserve"><value>لا يحتوي libopenh264 على إعداد preset</value></data>
+<data name="ReasonOpenH264Size" xml:space="preserve"><value>لا يتوفر مرمِّز يقبل ضبط الجودة (CRF)، لذا يُستخدم libopenh264 مع معدل بت</value></data>
+<data name="ReasonOpenH264SizeQualityFormat" xml:space="preserve"><value>الحد الأدنى الذي يحافظ على الجودة عند {0}x{1} و{2}fps</value></data>
+<data name="ReasonPeakLimit" xml:space="preserve"><value>الضغط إلى AAC وما شابه يرفع ذرى الموجة قليلًا، واستخدام ما يقارب 0dB قد يسبب تشويهًا عند التشغيل، لذا يُترك هامش 1dB</value></data>
+<data name="ReasonPlatformBitRateFormat" xml:space="preserve"><value>{0} ({1}p، {2}fps). يعيد الموقع ترميز الفيديو، لذا استخدم قيمة تحافظ على قدر كافٍ من الجودة الأصلية</value></data>
+<data name="ReasonPlatformOpenH264Format" xml:space="preserve"><value>يوصي {0} بـ H.264 (الأكثر توافقًا). المرمِّز البرمجي الوحيد لـ H.264 في FFmpeg هذا هو libopenh264، لذا تُضمن الجودة بمعدل البت{1}</value></data>
+<data name="ReasonPlatformX264Format" xml:space="preserve"><value>يوصي {0} بـ H.264 (الأكثر توافقًا والأقل مشكلات تحويل عند الرفع){1}</value></data>
+<data name="ReasonPresetGpu" xml:space="preserve"><value>يختار YMM4 مرمِّز GPU تلقائيًا، لذا لا يُحدَّد preset لأن صيغته تختلف حسب الشركة المصنعة</value></data>
+<data name="ReasonResolutionCustomLimitFormat" xml:space="preserve"><value>صُغّر ليتوافق مع «الحد الأقصى للدقة» المخصص ({0}p). الدقة الأقل تترك بيانات أكثر لكل بكسل بالحجم نفسه فتسهل المحافظة على الجودة</value></data>
+<data name="ReasonResolutionKeepProjectFormat" xml:space="preserve"><value>تُبقى دقة المشروع ({0})</value></data>
+<data name="ReasonResolutionNiconicoDownscale" xml:space="preserve"><value>يبث نيكونيكو بدقة 1080p كحد أقصى (رسميًا)، والرفع بدقة أكبر لا يغيّر جودة البث، لذا يُصغَّر (ويخف الرفع أيضًا)</value></data>
+<data name="ReasonResolutionNoVideo" xml:space="preserve"><value>لا توجد ملفات فيديو، لذا تُبقى دقة المشروع (تُرسم النصوص والصور بهذه الدقة)</value></data>
+<data name="ReasonResolutionPlatformDownscaleFormat" xml:space="preserve"><value>صُغّر ليتوافق مع حد {0} ({1}x{2})</value></data>
+<data name="ReasonResolutionPlatformKeepFormat" xml:space="preserve"><value>ضمن حد {0} لذا تُبقى دقة المشروع ({1}). يعيد الموقع الترميز، لذا الرفع بدقة أكبر يحفظ جودة أكثر</value></data>
+<data name="ReasonResolutionSourceLargerFormat" xml:space="preserve"><value>ملفات الفيديو (حتى {0}x{1}) بدقة المشروع أو أعلى، لذا تُبقى كما هي</value></data>
+<data name="ReasonResolutionSourceSmallerFormat" xml:space="preserve"><value>أقصى دقة لملفات الفيديو {0}x{1}، والدقة الأعلى لا تضيف لها تفاصيل. لكن النصوص ورسوم الشخصيات وكل ما يرسمه YMM4 يستخدم هذه الدقة أيضًا، لذا أبقِ دقة المشروع ({2}) إن كانت حدة النص أهم</value></data>
+<data name="ReasonResolutionSpeed" xml:space="preserve"><value>الدقة تؤثر مباشرة في الجودة لذا لا تُغيَّر. إن بقي بطيئًا فخفض الدقة في إعدادات المشروع يسرّع رسم YMM4 والترميز معًا</value></data>
+<data name="ReasonResolutionStandardIsProjectFormat" xml:space="preserve"><value>أقرب دقة قياسية لملفات الفيديو (حتى {0}x{1}) هي دقة المشروع، لذا تُبقى</value></data>
+<data name="ReasonSampleRateKeep" xml:space="preserve"><value>يمزج YMM4 الصوت بمعدل عينات المشروع، لذا يبقى الإخراج كما هو (التحويل يضيف إعادة أخذ عينات مرة أخرى)</value></data>
+<data name="ReasonSampleRatePlatformFormat" xml:space="preserve"><value>يوصي {0} بـ {1}Hz</value></data>
+<data name="ReasonSampleRateSourceHintFormat" xml:space="preserve"><value>. كل ملفات الصوت بمعدل {0}Hz، لذا ضبط المشروع على {0}Hz يلغي إعادة أخذ عينات الملفات تمامًا</value></data>
+<data name="ReasonSampleRateUnusualFormat" xml:space="preserve"><value>معدل المشروع {0}Hz غير شائع في الفيديو، لذا يُحوَّل إلى 48000Hz القياسي</value></data>
+<data name="ReasonSpeedGpuFormat" xml:space="preserve"><value>يمكن لهذا الحاسوب استخدام مرمِّز GPU ({0}) وهو أسرع بكثير من المعالج{1}. اترك -c:v h264 في خيارات الفيديو وسيبدّل YMM4 تلقائيًا إلى مرمِّز GPU</value></data>
+<data name="ReasonSpeedGpuQualityFormat" xml:space="preserve"><value>«جودة الفيديو» {0} في YMM4 تعادل 24 على مقياس جودة مرمِّز GPU (cq/QP). يميل ترميز GPU إلى ملفات أكبر بالجودة نفسها، لذا تُضبط الجودة أعلى قليلًا</value></data>
+<data name="ReasonSpeedOpenH264" xml:space="preserve"><value>لم يُعثر على مرمِّز GPU، لذا يُستخدم libopenh264 وهو أخف مرمِّز H.264 برمجي</value></data>
+<data name="ReasonSpeedOpenH264QualityFormat" xml:space="preserve"><value>لا يقبل libopenh264 ضبط الجودة، لذا يُحدد معدل بت يحافظ على الجودة عند {0}x{1} و{2}fps</value></data>
+<data name="ReasonSpeedSvtAv1" xml:space="preserve"><value>لم يُعثر على مرمِّز GPU ولا مرمِّز H.264 برمجي، لذا يُستخدم SVT-AV1 بإعداد مسبق سريع</value></data>
+<data name="ReasonSpeedSvtAv1Crf" xml:space="preserve"><value>قيمة تعطي جودة كافية حتى مع إعداد مسبق سريع</value></data>
+<data name="ReasonSpeedSvtAv1Preset" xml:space="preserve"><value>يتراوح preset في SVT-AV1 بين 0 (الأبطأ) و13 (الأسرع). القيمة 10 تفضّل السرعة</value></data>
+<data name="ReasonSpeedX264" xml:space="preserve"><value>لم يُعثر على مرمِّز GPU، لذا يُستخدم libx264 وهو مرمِّز برمجي سريع</value></data>
+<data name="ReasonSpeedX264Crf" xml:space="preserve"><value>الإعدادات المسبقة السريعة تعطي ملفات أكبر بـ CRF نفسه، لذا يُبقى CRF عند قيمة قياسية</value></data>
+<data name="ReasonSpeedX264Preset" xml:space="preserve"><value>أسرع من slow بعدة مرات. الجودة نفسها والملف أكبر قليلًا</value></data>
+<data name="ReasonSvtAv1CrfFormat" xml:space="preserve"><value>كلما قل CRF في SVT-AV1 زادت الجودة والحجم. عند {0}p تحافظ قيمة حول {1} على حجم منخفض دون تراجع مرئي يُذكر{2}</value></data>
+<data name="ReasonSvtAv1PresetFormat" xml:space="preserve"><value>يتراوح preset في SVT-AV1 بين 0 (الأبطأ) و13 (الأسرع)؛ الأقل يعطي ملفًا أصغر بالجودة نفسها لكنه أبطأ. {0}، لذا {1} يوازن وقت الإخراج</value></data>
+<data name="ReasonSvtAv1Size" xml:space="preserve"><value>يُستخدم AV1 لأنه أصغر بكثير من H.264 بالجودة نفسها، وهو أكفأ مرمِّز برمجي في FFmpeg الخاص بـ YMM4 يقبل ضبط الجودة (CRF)</value></data>
+<data name="ReasonVp9CpuUsedFormat" xml:space="preserve"><value>في VP9 كلما قل -cpu-used زادت الكفاءة وقلت السرعة. {0}، لذا {1} يوازن وقت الإخراج</value></data>
+<data name="ReasonVp9CrfFormat" xml:space="preserve"><value>قيمة CRF لـ VP9 التي توصي بها Google لهذه الدقة{0}</value></data>
+<data name="ReasonVp9Size" xml:space="preserve"><value>لا يحتوي FFmpeg هذا على AV1 ولا x264، لذا يُستخدم VP9 الذي يقبل ضبط الجودة بـ CRF</value></data>
+<data name="ReasonX264CrfFormat" xml:space="preserve"><value>كلما قل CRF في x264 زادت الجودة والحجم. حول {0} لا يكاد يُلاحظ التراجع{1}</value></data>
+<data name="ReasonX264PresetFormat" xml:space="preserve"><value>الإعدادات المسبقة الأبطأ تعطي ملفات أصغر بالجودة نفسها (يتغير الوقت فقط لا الجودة). {0}، لذا {1} يوازن وقت الإخراج</value></data>
+<data name="ReasonX264Size" xml:space="preserve"><value>لا يحتوي FFmpeg هذا على مرمِّز AV1، لذا يُستخدم libx264 الذي يقبل ضبط الجودة بـ CRF</value></data>
+<data name="ReasonYmm4BitRateCommand" xml:space="preserve"><value>لكي تُستخدم خيارات الفيديو كما هي (مع أي قيمة غير «عدم التحديد» يضيف YMM4 معدل البت أو يستبدله)</value></data>
+<data name="ReasonYmm4BitRateHardware" xml:space="preserve"><value>مع الترميز بالعتاد يبني YMM4 التحكم في المعدل لمرمِّز GPU من هذا الإعداد</value></data>
+<data name="Recommendations" xml:space="preserve"><value>الإعدادات الموصى بها</value></data>
+<data name="RecommendationsToolTip" xml:space="preserve"><value>تتحدث قيم «الحالي» تلقائيًا عند تغيير إعدادات الإخراج في YMM4</value></data>
+<data name="RenderBoundNote" xml:space="preserve"><value>(في الفيديوهات ذات المؤثرات الثقيلة التي يطول رسمها يقل الفرق الإجمالي)</value></data>
+<data name="RenderPreview" xml:space="preserve"><value>عرض الفيديو أثناء الإخراج</value></data>
+<data name="RenderPreviewToolTip" xml:space="preserve"><value>يعرض في نافذة التقدم الجزء الذي يُخرج حاليًا كل ثانية تقريبًا. يُرسم بشكل منفصل للعرض لذا قد يصبح الإخراج أبطأ قليلًا</value></data>
+<data name="ResolutionLimit" xml:space="preserve"><value>الحد الأقصى للدقة</value></data>
+<data name="ResolutionLimitProject" xml:space="preserve"><value>كما في المشروع</value></data>
+<data name="ResolutionLimitToolTip" xml:space="preserve"><value>تُصغَّر الدقات الأكبر بحيث يساوي الضلع الأقصر هذه القيمة</value></data>
+<data name="SampleRateSizeNote" xml:space="preserve"><value>(حجم ملف AAC يحدده معدل البت، لذا خفض معدل العينات لا يصغّره)</value></data>
+<data name="SentenceSeparator" xml:space="preserve"><value>.</value></data>
+<data name="SizeEstimateFormat" xml:space="preserve"><value>الحجم المتوقع: نحو {0:0} MB</value></data>
+<data name="SpecNiconicoAudioNote" xml:space="preserve"><value>في نيكونيكو تعتمد جودة الصوت المبثوث على معدل بت الصوت المرفوع (رسميًا): من 128kbps فأكثر يُنشأ صوت 128kbps، ومن 192kbps فأكثر 192kbps، ومن 256kbps فأكثر 320kbps</value></data>
+<data name="SpecNiconicoBitRateSource" xml:space="preserve"><value>لا يوجد لنيكونيكو معدل بت موصى به رسميًا، لذا هذه قيمة إرشادية تحفظ الجودة للرفع حتى 1080p</value></data>
+<data name="SpecNiconicoLoudnessReason" xml:space="preserve"><value>يوحّد نيكونيكو مستوى الصوت عند -15 LUFS (ITU-R BS.1770-3) عند البث (رسميًا)، لذا مطابقة -15 LUFS تمنع تغيير الصوت بعد الرفع</value></data>
+<data name="SpecXAudioNote" xml:space="preserve"><value>يوصي X بـ AAC-LC بمعدل 128kbps أو أكثر</value></data>
+<data name="SpecXBitRateSource" xml:space="preserve"><value>توصية X (فيديو 5,000kbps أو أكثر)</value></data>
+<data name="SpecXLoudnessReason" xml:space="preserve"><value>لا يوجد لدى X معيار رسمي، لذا مطابقة -14 LUFS الشائعة في مواقع الفيديو تجعله يُسمع بمستوى مقارب للفيديوهات الأخرى</value></data>
+<data name="SpecYouTubeAudioNote" xml:space="preserve"><value>يوصي YouTube رسميًا بـ 384kbps للستيريو و128kbps للأحادي</value></data>
+<data name="SpecYouTubeBitRateSource" xml:space="preserve"><value>معدل البت الموصى به رسميًا من YouTube</value></data>
+<data name="SpecYouTubeLoudnessReason" xml:space="preserve"><value>يخفض YouTube صوت الفيديوهات الأعلى من نحو -14 LUFS عند التشغيل، لذا مطابقة -14 LUFS تجعله يُسمع بمستوى مقارب للفيديوهات الأخرى</value></data>
+<data name="StatusAnalyzedFormat" xml:space="preserve"><value>تم تحليل {0} ملفات ({1})</value></data>
+<data name="StatusAnalyzingLoudness" xml:space="preserve"><value>جارٍ تحليل مستوى صوت الخط الزمني…</value></data>
+<data name="StatusAnalyzingLoudnessPercentFormat" xml:space="preserve"><value>جارٍ تحليل مستوى صوت الخط الزمني… {0}%</value></data>
+<data name="StatusAnalyzingMaterialsFormat" xml:space="preserve"><value>جارٍ تحليل الملفات… {0}/{1}</value></data>
+<data name="StatusCanceled" xml:space="preserve"><value>تم إلغاء التحليل</value></data>
+<data name="StatusCheckingEncoders" xml:space="preserve"><value>جارٍ التحقق من المرمِّزات المتاحة…</value></data>
+<data name="StatusFailedFormat" xml:space="preserve"><value>فشل التحليل: {0}</value></data>
+<data name="StatusInitial" xml:space="preserve"><value>اضغط «تحليل» لفحص ملفات الخط الزمني والحصول على إعدادات إخراج مقترحة.</value></data>
+<data name="StatusMeasuringSpeed" xml:space="preserve"><value>جارٍ قياس سرعة الترميز في هذا الحاسوب…</value></data>
+<data name="Stereo" xml:space="preserve"><value>ستيريو</value></data>
+<data name="SvtAv1MeasuredFormat" xml:space="preserve"><value>بالقياس على هذا الحاسوب، يرمّز preset {0} نحو {1:0} إطارًا في الثانية</value></data>
+<data name="TargetSize" xml:space="preserve"><value>الحجم المستهدف</value></data>
+<data name="TargetSizeToolTip" xml:space="preserve"><value>حجم الملف المراد الوصول إليه. تُحسب معدلات بت الفيديو والصوت من طول الفيديو</value></data>
+<data name="VideoBitRateConstantFormat" xml:space="preserve"><value>{0} / معدل بت ثابت</value></data>
+<data name="VideoBitRateQualityFormat" xml:space="preserve"><value>{0} / جودة الفيديو {1}</value></data>
+<data name="VideoOptions" xml:space="preserve"><value>خيارات الفيديو</value></data>
+</root>

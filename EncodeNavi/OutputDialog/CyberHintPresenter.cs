@@ -45,7 +45,7 @@ namespace EncodeNavi.OutputDialog
             pulseTimer.Tick += (_, _) => Pulse();
         }
 
-        protected override string ThemeName => "サイバー";
+        protected override string ThemeName => Texts.HintThemeCyber;
 
         protected override string PrepareStyle()
         {
@@ -82,7 +82,7 @@ namespace EncodeNavi.OutputDialog
             };
             var outline = new Polygon { Stroke = brush, StrokeThickness = 1 };
             outline.SetResourceReference(Shape.FillProperty, SystemColors.WindowBrushKey);
-            var plate = new Grid { ToolTip = hint.ToolTip };
+            var plate = new Grid();
             plate.Children.Add(new Canvas { Children = { outline } });
             plate.Children.Add(new Border { Padding = new Thickness(8, 3, 10, 3), Child = text });
             plate.SizeChanged += (_, e) => outline.Points = GetPlatePoints(e.NewSize);
@@ -92,7 +92,7 @@ namespace EncodeNavi.OutputDialog
             panel.Children.Add(plate);
             if (hint.CopyText is { } copyText)
             {
-                panel.Children.Add(CreateButton("COPY", brush, copyText, button =>
+                panel.Children.Add(CreateButton("COPY", brush, button =>
                 {
                     Clipboard.SetText(copyText);
                     ((TextBlock)button.Child).Text = "COPIED";
@@ -214,7 +214,7 @@ namespace EncodeNavi.OutputDialog
             ];
         }
 
-        private static Border CreateButton(string text, Brush brush, string toolTip, Action<Border> onClick)
+        private static Border CreateButton(string text, Brush brush, Action<Border> onClick)
         {
             var button = new Border
             {
@@ -224,7 +224,6 @@ namespace EncodeNavi.OutputDialog
                 Margin = new Thickness(6, 0, 0, 0),
                 VerticalAlignment = VerticalAlignment.Bottom,
                 Cursor = Cursors.Hand,
-                ToolTip = toolTip,
                 Child = new TextBlock { Text = text, Foreground = brush, FontFamily = HudFont, FontSize = 11, FontWeight = FontWeights.Bold },
             };
             button.SetResourceReference(Border.BackgroundProperty, SystemColors.WindowBrushKey);

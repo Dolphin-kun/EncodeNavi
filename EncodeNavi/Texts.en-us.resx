@@ -1,0 +1,325 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+<data name="CurrentCulture" xml:space="preserve"><value>en-us</value></data>
+<data name="AllMatch" xml:space="preserve"><value>Everything is set as recommended</value></data>
+<data name="AllReadableMatch" xml:space="preserve"><value>All settings that could be read match the recommendation</value></data>
+<data name="AnalysisErrorFormat" xml:space="preserve"><value>Could not analyze: {0}</value></data>
+<data name="Analyze" xml:space="preserve"><value>Analyze</value></data>
+<data name="AnalyzeToolTip" xml:space="preserve"><value>Analyzes the video and audio files on the timeline, including inside scenes. Audio is also decoded, so many files take longer</value></data>
+<data name="AnalyzedMaterials" xml:space="preserve"><value>Analyzed files</value></data>
+<data name="AndMore" xml:space="preserve"><value>and others</value></data>
+<data name="AudioAllHighCutNote" xml:space="preserve"><value> (every file has its high frequencies cut off, which comes from compressed sources or low sample rates)</value></data>
+<data name="AudioOptions" xml:space="preserve"><value>Audio options</value></data>
+<data name="Auto" xml:space="preserve"><value>Auto</value></data>
+<data name="AutoAnalyze" xml:space="preserve"><value>Analyze automatically</value></data>
+<data name="AutoAnalyzeToolTip" xml:space="preserve"><value>Automatically analyzes the timeline's files when the export window or this panel opens. When off, use the Analyze button.</value></data>
+<data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+<data name="CannotOpenFile" xml:space="preserve"><value>Could not open the file</value></data>
+<data name="CannotReadStreams" xml:space="preserve"><value>Could not read the stream information</value></data>
+<data name="ChangeInProjectSettings" xml:space="preserve"><value>(change in project settings)</value></data>
+<data name="ChangeNeeded" xml:space="preserve"><value>(change needed)</value></data>
+<data name="CompressedSourceNoteFormat" xml:space="preserve"><value>. The video sources are already heavily compressed ({0:0.000} bit/pixel), so raising it a little hardly shows</value></data>
+<data name="ConvertedByCommand" xml:space="preserve"><value>(converted by the options)</value></data>
+<data name="Copied" xml:space="preserve"><value>Copied</value></data>
+<data name="Copy" xml:space="preserve"><value>Copy</value></data>
+<data name="CpuThreadsFormat" xml:space="preserve"><value>This PC's CPU has {0} threads</value></data>
+<data name="CurrentLabel" xml:space="preserve"><value>Current:</value></data>
+<data name="DetailsToolTip" xml:space="preserve"><value>Opens a window with the reasons for each recommendation and EncodeNavi's settings</value></data>
+<data name="DetailsWindowTitle" xml:space="preserve"><value>EncodeNavi - Recommendation details</value></data>
+<data name="DoNotSpecify" xml:space="preserve"><value>Do not specify</value></data>
+<data name="FileNotFound" xml:space="preserve"><value>File not found</value></data>
+<data name="Goal" xml:space="preserve"><value>Goal</value></data>
+<data name="GoalCustom" xml:space="preserve"><value>Custom</value></data>
+<data name="GoalCustomDescription" xml:space="preserve"><value>Choose the target file size and maximum resolution yourself</value></data>
+<data name="GoalPlatform" xml:space="preserve"><value>Optimize for platform</value></data>
+<data name="GoalPlatformDescription" xml:space="preserve"><value>Follow the recommendations of the site you upload to</value></data>
+<data name="GoalSize" xml:space="preserve"><value>Smallest file</value></data>
+<data name="GoalSizeDescription" xml:space="preserve"><value>Make the file as small as possible while keeping visible quality loss negligible</value></data>
+<data name="GoalSpeed" xml:space="preserve"><value>Fastest output</value></data>
+<data name="GoalSpeedDescription" xml:space="preserve"><value>Make exporting take as little time as possible</value></data>
+<data name="GoalToolTip" xml:space="preserve"><value>What EncodeNavi aims for when choosing recommended values. YMM4's output settings are not changed</value></data>
+<data name="GpuAvailableFormat" xml:space="preserve"><value>This PC can use {0}.</value></data>
+<data name="GpuNotFound" xml:space="preserve"><value>No GPU encoder usable on this PC was found.</value></data>
+<data name="GpuSpeedFormat" xml:space="preserve"><value>Measured on this PC, the GPU encodes about {0:0.0} times faster{1}. </value></data>
+<data name="HardwareQualityFormat" xml:space="preserve"><value>{0} (about GPU quality {1})</value></data>
+<data name="HintGroupMisconfiguredFormat" xml:space="preserve"><value>{0} settings in here differ from the recommendation</value></data>
+<data name="HintMisconfiguredFormat" xml:space="preserve"><value>EncodeNavi: {0} settings differ from the recommendation ({1}){2}</value></data>
+<data name="HintMisconfiguredItemFormat" xml:space="preserve"><value>• {0}: {1} → {2}</value></data>
+<data name="HintNotAnalyzed" xml:space="preserve"><value>EncodeNavi: Analyze from Details to show recommended settings here</value></data>
+<data name="HintOkFormat" xml:space="preserve"><value>EncodeNavi: Matches the recommendation ({0}){1}</value></data>
+<data name="HintReanalyzing" xml:space="preserve"><value>(re-analyzing…)</value></data>
+<data name="HintRecommendedFormat" xml:space="preserve"><value>Recommended: {0}</value></data>
+<data name="HintStatusFormat" xml:space="preserve"><value>EncodeNavi: {0}</value></data>
+<data name="HintTheme" xml:space="preserve"><value>Theme</value></data>
+<data name="HintThemeColor" xml:space="preserve"><value>Color</value></data>
+<data name="HintThemeCyber" xml:space="preserve"><value>Cyber</value></data>
+<data name="HintThemeDefault" xml:space="preserve"><value>Default</value></data>
+<data name="HintThemePop" xml:space="preserve"><value>Pop</value></data>
+<data name="HintThemeSketch" xml:space="preserve"><value>Handwritten</value></data>
+<data name="HintThemeToolTip" xml:space="preserve"><value>How fields that differ from the recommendation are marked in YMM4's export window</value></data>
+<data name="HintUseAudioOptions" xml:space="preserve"><value>Change to the recommended audio options</value></data>
+<data name="HintUseVideoOptions" xml:space="preserve"><value>Change to the recommended video options</value></data>
+<data name="ItemAudioBitRate" xml:space="preserve"><value>Audio bitrate</value></data>
+<data name="ItemAudioChannels" xml:space="preserve"><value>Audio channels</value></data>
+<data name="ItemCompressor" xml:space="preserve"><value>Compressor</value></data>
+<data name="ItemEncodeSpeed" xml:space="preserve"><value>Encoding speed</value></data>
+<data name="ItemFrameRate" xml:space="preserve"><value>Frame rate</value></data>
+<data name="ItemHardwareEncoder" xml:space="preserve"><value>Hardware encoding</value></data>
+<data name="ItemLoudnessMode" xml:space="preserve"><value>Loudness adjustment</value></data>
+<data name="ItemLoudnessTarget" xml:space="preserve"><value>Target loudness</value></data>
+<data name="ItemNoiseFix" xml:space="preserve"><value>Noise fix</value></data>
+<data name="ItemPeakLimit" xml:space="preserve"><value>Peak limit</value></data>
+<data name="ItemPreset" xml:space="preserve"><value>Preset</value></data>
+<data name="ItemResolution" xml:space="preserve"><value>Resolution</value></data>
+<data name="ItemSampleRate" xml:space="preserve"><value>Sample rate</value></data>
+<data name="ItemVideoBitRate" xml:space="preserve"><value>Video bitrate</value></data>
+<data name="ItemVideoEncoder" xml:space="preserve"><value>Video encoder</value></data>
+<data name="ItemVideoQuality" xml:space="preserve"><value>Video quality</value></data>
+<data name="ItemYmm4VideoBitRate" xml:space="preserve"><value>YMM4 video bitrate setting</value></data>
+<data name="ListSeparator" xml:space="preserve"><value>, </value></data>
+<data name="LoudnessCheck" xml:space="preserve"><value>Also check loudness</value></data>
+<data name="LoudnessCheckToolTip" xml:space="preserve"><value>Measures the loudness of the whole timeline mix (voices, music and sound effects) and also suggests volume and clipping settings. Takes longer for longer videos</value></data>
+<data name="LoudnessMeasuredFormat" xml:space="preserve"><value>The current mix is {0:0.0} LUFS (peak {1:0.0} dBFS)</value></data>
+<data name="MFFpsNote" xml:space="preserve"><value>. Note: MediaFoundation output can't change the fps when exporting, so change it in the project settings. Afterwards, check that item timing hasn't shifted</value></data>
+<data name="MFResolutionNote" xml:space="preserve"><value>. Note: MediaFoundation output can't change the resolution when exporting, so change it in the project settings. Text and character positions and sizes change too, so check how it looks afterwards</value></data>
+<data name="MFVideoBitRateAverageFormat" xml:space="preserve"><value>Manual / Average bitrate {0} kbps</value></data>
+<data name="MFVideoBitRateConstantFormat" xml:space="preserve"><value>Manual / Constant bitrate {0} kbps</value></data>
+<data name="MFVideoBitRateQualityFormat" xml:space="preserve"><value>Manual / Video quality {0}</value></data>
+<data name="Manual" xml:space="preserve"><value>Manual</value></data>
+<data name="MaterialAudioFormat" xml:space="preserve"><value>Audio: {0} {1}Hz {2}{3}</value></data>
+<data name="MaterialAudioMuted" xml:space="preserve"><value>Audio: skipped because the volume is 0</value></data>
+<data name="MaterialBandwidthFormat" xml:space="preserve"><value>/ bandwidth {0}kHz{1}{2}</value></data>
+<data name="MaterialChannelsFormat" xml:space="preserve"><value>{0}ch</value></data>
+<data name="MaterialContentMono" xml:space="preserve"><value>/ actually mono (left and right are the same)</value></data>
+<data name="MaterialContentUnknown" xml:space="preserve"><value>/ content could not be analyzed</value></data>
+<data name="MaterialHighCut" xml:space="preserve"><value>(high frequencies cut)</value></data>
+<data name="MaterialLossless" xml:space="preserve"><value>lossless</value></data>
+<data name="MaterialNoAudio" xml:space="preserve"><value>Audio: none</value></data>
+<data name="MaterialNoVideo" xml:space="preserve"><value>Video: none</value></data>
+<data name="MaterialSilent" xml:space="preserve"><value>/ silent</value></data>
+<data name="MaterialStillImageFormat" xml:space="preserve"><value>Video: {0} still image {1}x{2}</value></data>
+<data name="MaterialVideoFormat" xml:space="preserve"><value>Video: {0} {1}x{2} {3}fps {4}-bit ({5}){6}</value></data>
+<data name="MisconfiguredSummaryFormat" xml:space="preserve"><value>{0} settings differ from the recommendation (highlighted): {1}</value></data>
+<data name="Mono" xml:space="preserve"><value>Mono</value></data>
+<data name="MonoNote" xml:space="preserve"><value>(mono)</value></data>
+<data name="NiconicoConditionLandscapeFormat" xml:space="preserve"><value>a width of at least {0}px or a height of at least {1}px for landscape</value></data>
+<data name="NiconicoConditionPortraitFormat" xml:space="preserve"><value>a width of at least {0}px or a height of at least {1}px for portrait</value></data>
+<data name="NotSpecified" xml:space="preserve"><value>Not set</value></data>
+<data name="NoteAnalysisErrorsFormat" xml:space="preserve"><value>{0} files could not be analyzed (see the file list). They are not included when calculating the recommendations.</value></data>
+<data name="NoteAnalysisScope" xml:space="preserve"><value>Only files of video and audio items (including inside scenes) are analyzed. Voice items and image items are not included.</value></data>
+<data name="NoteAudioBitRate" xml:space="preserve"><value>Any choice for YMM4's Audio bitrate is fine (-b:a in the audio options takes priority, and values not in the list can be used).</value></data>
+<data name="NoteAv1Compatibility" xml:space="preserve"><value>AV1 is very space-efficient, but old devices and software, and some video editors, may not play or open it. If compatibility matters more, choose Optimize for platform (H.264).</value></data>
+<data name="NoteCommandMode" xml:space="preserve"><value>When using the video/audio options below, set Video bitrate to Do not specify and turn Hardware encoding OFF in YMM4's FFmpeg output settings. Otherwise YMM4 overwrites or removes crf, preset and bitrate. The Preview under the options field shows the content before this removal, so with hardware encoding ON they disappear from the actual output even if the preview shows them.</value></data>
+<data name="NoteCustomSizeFormat" xml:space="preserve"><value>Estimated file size: about {0:0} MB (target {1})</value></data>
+<data name="NoteDurationOverFormat" xml:space="preserve"><value>The video length ({0}) exceeds {1}'s limit for regular accounts ({2}).</value></data>
+<data name="NoteHardwareSettingsFormat" xml:space="preserve"><value>In YMM4's FFmpeg output settings, turn Hardware encoding ON, set Video bitrate to Manual, the type to Video quality, and the value to {0}. YMM4 removes crf and similar from the video options.</value></data>
+<data name="NoteMFSizeTip" xml:space="preserve"><value>To make it even smaller, switch the output method to FFmpeg output to use AV1 and mono audio, which give a smaller file at the same quality.</value></data>
+<data name="NoteMediaFoundation" xml:space="preserve"><value>MediaFoundation output is always H.264 and has no video/audio options fields. Set the values above in YMM4's export window (Encode settings and Advanced settings).</value></data>
+<data name="NoteNoAnalyzableMaterials" xml:space="preserve"><value>No video or audio files could be analyzed, so recommendations are based on the project settings and typical values.</value></data>
+<data name="NoteNoMaterials" xml:space="preserve"><value>There are no video or audio items on the timeline. Recommendations are based on the project settings and typical values.</value></data>
+<data name="NoteSavePreset" xml:space="preserve"><value>Once set, save it with the button next to Preset so next time you only need to pick it.</value></data>
+<data name="NoteSizeOverFormat" xml:space="preserve"><value>{0}. It exceeds {1}'s limit ({2} MB), so lower the video bitrate or shorten the video.</value></data>
+<data name="OutputMethod" xml:space="preserve"><value>Output method</value></data>
+<data name="OutputMethodFFmpeg" xml:space="preserve"><value>FFmpeg output</value></data>
+<data name="OutputMethodMediaFoundation" xml:space="preserve"><value>MediaFoundation output</value></data>
+<data name="Platform" xml:space="preserve"><value>Upload to</value></data>
+<data name="PlatformHardwareNoteFormat" xml:space="preserve"><value>. If you're in a hurry, using the GPU ({0}) with Fastest output still looks good at this bitrate</value></data>
+<data name="PlatformNiconico" xml:space="preserve"><value>Niconico</value></data>
+<data name="PluginName" xml:space="preserve"><value>EncodeNavi</value></data>
+<data name="ProjectInfoFormat" xml:space="preserve"><value>{0}x{1} / {2} fps / {3} Hz / length {4}</value></data>
+<data name="ProjectLabel" xml:space="preserve"><value>Project:</value></data>
+<data name="ReasonAudioBandwidthFormat" xml:space="preserve"><value>The audio files actually contain sound up to {0:0.0} kHz{1}</value></data>
+<data name="ReasonAudioCustomFormat" xml:space="preserve"><value>For this content, AAC at {0} kbps{1} sounds practically no worse, so the rest of the size goes to video</value></data>
+<data name="ReasonAudioNiconicoFormat" xml:space="preserve"><value>Even allowing headroom over the source ({0} kbps) for re-encoding loss, the {2} kbps stream made from {1} kbps is enough</value></data>
+<data name="ReasonAudioNiconicoMaxFormat" xml:space="preserve"><value>{0} kbps gets the best {1} kbps stream, and going higher doesn't change the streamed quality</value></data>
+<data name="ReasonAudioPlatformFull" xml:space="preserve"><value>Use the full recommended value to allow for the site's re-encoding loss</value></data>
+<data name="ReasonAudioPlatformHeadroomFormat" xml:space="preserve"><value>Headroom over the source ({0} kbps) allows for the site's re-encoding loss, but the source quality doesn't need more</value></data>
+<data name="ReasonAudioSizeFormat" xml:space="preserve"><value>For this content, AAC at {0} kbps{1} sounds practically no worse</value></data>
+<data name="ReasonAudioSnapFormat" xml:space="preserve"><value>{0}. Use {1} kbps, the closest value at or above it among YMM4's choices</value></data>
+<data name="ReasonAudioSourceCapFormat" xml:space="preserve"><value>The sources are compressed audio of at most {0} kbps, and going higher won't bring back quality</value></data>
+<data name="ReasonAudioSpeed" xml:space="preserve"><value>Audio settings barely affect encoding time, so use the same value as Smallest file</value></data>
+<data name="ReasonAudioUnknown" xml:space="preserve"><value>The audio content couldn't be analyzed, so a typical value is used</value></data>
+<data name="ReasonAv1GpuFormat" xml:space="preserve"><value>{0}, so software AV1 would take quite long to export. This PC's GPU can encode AV1, which is fast and smaller than H.264. With -c:v libsvtav1 in the video options and hardware encoding ON, YMM4 switches to the GPU's AV1 encoder</value></data>
+<data name="ReasonAv1GpuQualityFormat" xml:space="preserve"><value>YMM4's Video quality {0} is about {1} on the AV1 GPU encoder's scale (0–63 for AV1). A guideline that saves space while keeping visible loss low</value></data>
+<data name="ReasonBitRatePresetFormat" xml:space="preserve"><value>Slower presets give better quality at the same bitrate. {0}, so {1} balances export time</value></data>
+<data name="ReasonChannelsMono" xml:space="preserve"><value>All audio files are effectively mono (same left and right) and no panning is used. Mono halves the audio size at the same quality. Note: keep stereo if voice items or audio effects create left/right differences</value></data>
+<data name="ReasonChannelsNoAudio" xml:space="preserve"><value>No audio files could be analyzed, so keep stereo</value></data>
+<data name="ReasonChannelsPanned" xml:space="preserve"><value>All files are mono, but some items use panning</value></data>
+<data name="ReasonChannelsStereoFormat" xml:space="preserve"><value>Some files have different left and right audio ({0}{1})</value></data>
+<data name="ReasonCompressorClipFormat" xml:space="preserve"><value>Matching the target loudness would peak at {0:0.0} dBFS and clip, so only the parts above the peak limit are compressed automatically</value></data>
+<data name="ReasonCompressorSafeFormat" xml:space="preserve"><value>Even at the target loudness the peak is {0:0.0} dBFS with no clipping, so normally nothing is compressed, but keep it on Auto in case you add more audio</value></data>
+<data name="ReasonCustomAudioFitFormat" xml:space="preserve"><value>{0}. To fit the target size, audio is limited to 20% of the total and lowered to {1} kbps</value></data>
+<data name="ReasonCustomBitRateFormat" xml:space="preserve"><value>The target {0} divided by the video length ({1}), minus {2} kbps for audio. Bitrate targets vary a little in practice, so 5% is held back</value></data>
+<data name="ReasonCustomLowBitRateFormat" xml:space="preserve"><value>. That's quite low for {0}x{1}, {2}fps and quality will drop a lot, so consider lowering Max resolution</value></data>
+<data name="ReasonCustomOpenH264" xml:space="preserve"><value>libopenh264 is the only encoder in this FFmpeg that accepts a bitrate, so it's used</value></data>
+<data name="ReasonCustomSvtAv1" xml:space="preserve"><value>Use AV1, which keeps the most quality within a fixed size. At the same bitrate it looks better than H.264</value></data>
+<data name="ReasonCustomSvtAv1PresetFormat" xml:space="preserve"><value>SVT-AV1 presets range from 0 (slowest) to 13 (fastest); lower gives better quality at the same bitrate but takes longer. {0}, so {1} balances export time</value></data>
+<data name="ReasonCustomTooSmall" xml:space="preserve"><value>. The target size is too small to fit, so the minimum usable video bitrate is used. Raise the target size or shorten the video</value></data>
+<data name="ReasonCustomVp9" xml:space="preserve"><value>This FFmpeg has neither AV1 nor x264, so use VP9, which accepts a bitrate</value></data>
+<data name="ReasonCustomX264" xml:space="preserve"><value>This FFmpeg has no AV1 encoder, so use libx264, which accepts a bitrate</value></data>
+<data name="ReasonEncodeSpeedDefault" xml:space="preserve"><value>YMM4's default. Raising it is faster but lowers quality</value></data>
+<data name="ReasonEncodeSpeedMax" xml:space="preserve"><value>Higher is faster but lowers quality (from YMM4's description). Set to maximum to prioritize speed</value></data>
+<data name="ReasonFpsNoVideo" xml:space="preserve"><value>There are no video files, so keep the project setting</value></data>
+<data name="ReasonFpsNoVideoHigh" xml:space="preserve"><value>There are no video files, so keep the project setting. For videos with little motion, lowering it to 30fps saves even more space</value></data>
+<data name="ReasonFpsPlatformCapFormat" xml:space="preserve"><value>{0} supports up to {1}fps</value></data>
+<data name="ReasonFpsPlatformKeepFormat" xml:space="preserve"><value>Within {0}'s limit ({1}fps), so keep the project setting</value></data>
+<data name="ReasonFpsSourceHigherFormat" xml:space="preserve"><value>The video files (up to {0:0.##} fps) are at least the project fps, so keep it</value></data>
+<data name="ReasonFpsSourceLowerFormat" xml:space="preserve"><value>The video files are at most {0:0.##} fps; going higher adds no motion they don't have and only increases size. Note: motion made in YMM4, such as lip sync and animations, also uses this fps</value></data>
+<data name="ReasonFpsSpeed" xml:space="preserve"><value>Lowering the fps changes how smooth motion looks, so keep the project setting</value></data>
+<data name="ReasonGpuEncodeFormat" xml:space="preserve"><value>Encoding on the GPU ({0}) is much faster{1}</value></data>
+<data name="ReasonGpuFasterFormat" xml:space="preserve"><value>This PC can use a GPU encoder ({0}), which encodes much faster than the CPU{1}</value></data>
+<data name="ReasonHardwareCustom" xml:space="preserve"><value>Turning it ON makes YMM4 remove the bitrate from the video options and replace it with GPU settings, so the file won't fit the target size</value></data>
+<data name="ReasonHardwarePlatform" xml:space="preserve"><value>Turning it ON makes YMM4 remove the bitrate/preset from the video options and replace them with GPU settings</value></data>
+<data name="ReasonHardwareSize" xml:space="preserve"><value>At the same quality AV1 is often smaller (the difference is small for videos made mostly of still images, where the GPU may give about the same size). Turning it ON makes YMM4 remove crf/preset from the video options, so choose Fastest output if time matters more</value></data>
+<data name="ReasonHardwareSpeed" xml:space="preserve"><value>Even if left ON it falls back to software, but crf/bitrate in the video options are removed when it does</value></data>
+<data name="ReasonLoudnessDefaultTarget" xml:space="preserve"><value>Matching -14 LUFS, which video sites commonly use, makes it sound about as loud as other videos</value></data>
+<data name="ReasonLoudnessLouderFormat" xml:space="preserve"><value>{0}, which is {1:0.0} dB above the target. Use the target-loudness mode to bring it down to a level that's less tiring to listen to</value></data>
+<data name="ReasonLoudnessOnTargetFormat" xml:space="preserve"><value>{0}, which is about on target. Set it to match the target loudness on export so it stays consistent even if you swap files</value></data>
+<data name="ReasonLoudnessQuieterFormat" xml:space="preserve"><value>{0}, which is {1:0.0} dB below the target. YMM4's default (keep the peak at or below 0dB) doesn't make quiet audio louder, so use the target-loudness mode to raise it</value></data>
+<data name="ReasonMFGpuOffFormat" xml:space="preserve"><value>GPU encoding can lower quality depending on the system (from YMM4's description), so it's OFF for consistent quality. This PC can use {0}, so turn it ON if you're in a hurry</value></data>
+<data name="ReasonMFMonoUnavailable" xml:space="preserve"><value>The sources are effectively mono, but MediaFoundation output can't choose mono. AAC compresses identical left/right audio efficiently, so with a modest bitrate little space is wasted. Use FFmpeg output if you want mono</value></data>
+<data name="ReasonMFPlatformBitRateFormat" xml:space="preserve"><value>{0} ({1}p, {2}fps). The site re-encodes the upload, so use a value that keeps enough of the original quality. Auto aims for files up to 3GB, so it tends to be larger than needed</value></data>
+<data name="ReasonMFQualityCompressedNote" xml:space="preserve"><value>(lowered a little because the video sources are already heavily compressed)</value></data>
+<data name="ReasonMFQualityFormat" xml:space="preserve"><value>Video quality lowers the bitrate automatically in scenes with little motion, so videos built mostly from character art and still images get smaller. Auto aims for files up to 3GB, so it tends to be large. YMM4's default 70 can end up larger than the source for high-motion footage, and {0} looks only slightly different</value></data>
+<data name="ReasonNiconicoNextTierFormat" xml:space="preserve"><value>. To also stream at {0}p, it needs {1}, so consider raising the resolution in the project settings</value></data>
+<data name="ReasonNiconicoTierFormat" xml:space="preserve"><value>. Niconico's streaming quality depends on the uploaded resolution (official); {0}x{1} streams at up to {2}p</value></data>
+<data name="ReasonNoGpu" xml:space="preserve"><value>No GPU encoder usable on this PC was found</value></data>
+<data name="ReasonNoiseFix" xml:space="preserve"><value>When OFF, Windows' AAC encoder is used and high-frequency noise may appear in the audio (from YMM4's description). OFF only supports 96–192kbps and 44100/48000Hz</value></data>
+<data name="ReasonOpenH264NoPreset" xml:space="preserve"><value>libopenh264 has no preset setting</value></data>
+<data name="ReasonOpenH264Size" xml:space="preserve"><value>No encoder that accepts a quality (CRF) setting is available, so use libopenh264 with a bitrate</value></data>
+<data name="ReasonOpenH264SizeQualityFormat" xml:space="preserve"><value>The minimum that keeps quality at {0}x{1}, {2}fps</value></data>
+<data name="ReasonPeakLimit" xml:space="preserve"><value>Compressing to AAC and similar formats makes waveform peaks slightly higher, and using up to near 0dB can clip on playback, so leave 1dB of headroom</value></data>
+<data name="ReasonPlatformBitRateFormat" xml:space="preserve"><value>{0} ({1}p, {2}fps). The site re-encodes the upload, so use a value that keeps enough of the original quality</value></data>
+<data name="ReasonPlatformOpenH264Format" xml:space="preserve"><value>{0} recommends H.264 (the most compatible). This FFmpeg's only software H.264 encoder is libopenh264, so quality is secured with a bitrate{1}</value></data>
+<data name="ReasonPlatformX264Format" xml:space="preserve"><value>{0} recommends H.264 (the most compatible, with the fewest conversion problems on upload){1}</value></data>
+<data name="ReasonPresetGpu" xml:space="preserve"><value>YMM4 picks the GPU encoder automatically, so no preset is set, since its format differs by vendor</value></data>
+<data name="ReasonResolutionCustomLimitFormat" xml:space="preserve"><value>Scaled down to fit the custom Max resolution ({0}p). A lower resolution leaves more data per pixel at the same size, which helps keep quality</value></data>
+<data name="ReasonResolutionKeepProjectFormat" xml:space="preserve"><value>Keep the project resolution ({0})</value></data>
+<data name="ReasonResolutionNiconicoDownscale" xml:space="preserve"><value>Niconico streams at most 1080p (official), and uploading larger doesn't change the streaming quality, so it's scaled down (the upload gets lighter too)</value></data>
+<data name="ReasonResolutionNoVideo" xml:space="preserve"><value>There are no video files, so keep the project resolution (text and images are rendered at this resolution)</value></data>
+<data name="ReasonResolutionPlatformDownscaleFormat" xml:space="preserve"><value>Scaled down to fit {0}'s limit ({1}x{2})</value></data>
+<data name="ReasonResolutionPlatformKeepFormat" xml:space="preserve"><value>Within {0}'s limit, so keep the project resolution ({1}). The site re-encodes uploads, so uploading larger keeps more quality</value></data>
+<data name="ReasonResolutionSourceLargerFormat" xml:space="preserve"><value>The video files (up to {0}x{1}) are at least the project resolution, so keep it</value></data>
+<data name="ReasonResolutionSourceSmallerFormat" xml:space="preserve"><value>The video files are at most {0}x{1}, and a higher resolution adds no detail to them. However, text, character art and anything else YMM4 draws also uses this resolution, so keep the project resolution ({2}) if sharp text matters more</value></data>
+<data name="ReasonResolutionSpeed" xml:space="preserve"><value>Resolution directly affects quality, so it's left unchanged. If it's still slow, lowering the resolution in the project settings speeds up both YMM4's rendering and encoding</value></data>
+<data name="ReasonResolutionStandardIsProjectFormat" xml:space="preserve"><value>The standard resolution closest to the video files (up to {0}x{1}) is the project resolution, so keep it</value></data>
+<data name="ReasonSampleRateKeep" xml:space="preserve"><value>YMM4 mixes audio at the project's sample rate, so the output keeps it too (converting adds one more resampling step)</value></data>
+<data name="ReasonSampleRatePlatformFormat" xml:space="preserve"><value>{0} recommends {1}Hz</value></data>
+<data name="ReasonSampleRateSourceHintFormat" xml:space="preserve"><value>. All audio files are {0}Hz, so setting the project to {0}Hz removes resampling of the files altogether</value></data>
+<data name="ReasonSampleRateUnusualFormat" xml:space="preserve"><value>The project's {0}Hz is unusual for video, so convert to the standard 48000Hz</value></data>
+<data name="ReasonSpeedGpuFormat" xml:space="preserve"><value>This PC can use a GPU encoder ({0}), which encodes much faster than the CPU{1}. Leave -c:v h264 in the video options and YMM4 switches to the GPU encoder automatically</value></data>
+<data name="ReasonSpeedGpuQualityFormat" xml:space="preserve"><value>YMM4's Video quality {0} is about 24 on the GPU encoder's quality scale (cq/QP). GPU encoding tends to make larger files at the same quality, so the quality is set slightly high</value></data>
+<data name="ReasonSpeedOpenH264" xml:space="preserve"><value>No GPU encoder was found, so use libopenh264, the lightest software H.264 encoder</value></data>
+<data name="ReasonSpeedOpenH264QualityFormat" xml:space="preserve"><value>libopenh264 can't take a quality setting, so set a bitrate that keeps quality at {0}x{1}, {2}fps</value></data>
+<data name="ReasonSpeedSvtAv1" xml:space="preserve"><value>No GPU encoder or software H.264 encoder was found, so use SVT-AV1 with a fast preset</value></data>
+<data name="ReasonSpeedSvtAv1Crf" xml:space="preserve"><value>A value that gives enough quality even with a fast preset</value></data>
+<data name="ReasonSpeedSvtAv1Preset" xml:space="preserve"><value>SVT-AV1 presets range from 0 (slowest) to 13 (fastest). 10 favors speed</value></data>
+<data name="ReasonSpeedX264" xml:space="preserve"><value>No GPU encoder was found, so use libx264, a fast software encoder</value></data>
+<data name="ReasonSpeedX264Crf" xml:space="preserve"><value>Fast presets make larger files at the same CRF, so CRF is kept at a standard value</value></data>
+<data name="ReasonSpeedX264Preset" xml:space="preserve"><value>Several times faster than slow. Same quality, slightly larger file</value></data>
+<data name="ReasonSvtAv1CrfFormat" xml:space="preserve"><value>A lower SVT-AV1 CRF means higher quality and a larger file. At {0}p, around {1} keeps the size down with hardly any visible loss{2}</value></data>
+<data name="ReasonSvtAv1PresetFormat" xml:space="preserve"><value>SVT-AV1 presets range from 0 (slowest) to 13 (fastest); lower gives a smaller file at the same quality but takes longer. {0}, so {1} balances export time</value></data>
+<data name="ReasonSvtAv1Size" xml:space="preserve"><value>Use AV1, which is much smaller than H.264 at the same quality. It's the most efficient software encoder in YMM4's FFmpeg that accepts a quality (CRF) setting</value></data>
+<data name="ReasonVp9CpuUsedFormat" xml:space="preserve"><value>For VP9, a lower -cpu-used is more efficient but slower. {0}, so {1} balances export time</value></data>
+<data name="ReasonVp9CrfFormat" xml:space="preserve"><value>Google's recommended VP9 CRF value for this resolution{0}</value></data>
+<data name="ReasonVp9Size" xml:space="preserve"><value>This FFmpeg has neither AV1 nor x264, so use VP9, which accepts a CRF quality setting</value></data>
+<data name="ReasonX264CrfFormat" xml:space="preserve"><value>A lower x264 CRF means higher quality and a larger file. Around {0}, loss is hardly noticeable{1}</value></data>
+<data name="ReasonX264PresetFormat" xml:space="preserve"><value>Slower presets give smaller files at the same quality (only the time changes, not the quality). {0}, so {1} balances export time</value></data>
+<data name="ReasonX264Size" xml:space="preserve"><value>This FFmpeg has no AV1 encoder, so use libx264, which accepts a CRF quality setting</value></data>
+<data name="ReasonYmm4BitRateCommand" xml:space="preserve"><value>So the video options are used as written (with anything other than Do not specify, YMM4 adds or overwrites the bitrate)</value></data>
+<data name="ReasonYmm4BitRateHardware" xml:space="preserve"><value>With hardware encoding, YMM4 builds the GPU encoder's rate control from this setting</value></data>
+<data name="Recommendations" xml:space="preserve"><value>Recommended settings</value></data>
+<data name="RecommendationsToolTip" xml:space="preserve"><value>The Current values update automatically when you change YMM4's export settings</value></data>
+<data name="RenderBoundNote" xml:space="preserve"><value> (for videos with heavy effects that take long to render, the overall difference is smaller)</value></data>
+<data name="RenderPreview" xml:space="preserve"><value>Show video while exporting</value></data>
+<data name="RenderPreviewToolTip" xml:space="preserve"><value>Shows the part currently being exported in the progress window about once a second. It is rendered separately for display, so exporting may get a little slower</value></data>
+<data name="ResolutionLimit" xml:space="preserve"><value>Max resolution</value></data>
+<data name="ResolutionLimitProject" xml:space="preserve"><value>Same as project</value></data>
+<data name="ResolutionLimitToolTip" xml:space="preserve"><value>Larger resolutions are scaled down so that the short side matches this value</value></data>
+<data name="SampleRateSizeNote" xml:space="preserve"><value> (AAC file size depends on the bitrate, so lowering the sample rate doesn't make it smaller)</value></data>
+<data name="SentenceSeparator" xml:space="preserve"><value>.</value></data>
+<data name="SizeEstimateFormat" xml:space="preserve"><value>Estimated file size: about {0:0} MB</value></data>
+<data name="SpecNiconicoAudioNote" xml:space="preserve"><value>On Niconico the streamed audio quality depends on the uploaded audio bitrate (official): 128kbps or more gives 128kbps, 192kbps or more gives 192kbps, and 256kbps or more gives 320kbps audio</value></data>
+<data name="SpecNiconicoBitRateSource" xml:space="preserve"><value>Niconico has no official recommended bitrate, so this is a guideline that keeps quality for uploads up to 1080p</value></data>
+<data name="SpecNiconicoLoudnessReason" xml:space="preserve"><value>Niconico normalizes loudness to -15 LUFS (ITU-R BS.1770-3) when streaming (official), so matching -15 LUFS keeps the volume from being changed after upload</value></data>
+<data name="SpecXAudioNote" xml:space="preserve"><value>X recommends AAC-LC at 128kbps or more</value></data>
+<data name="SpecXBitRateSource" xml:space="preserve"><value>X's recommendation (video 5,000kbps or more)</value></data>
+<data name="SpecXLoudnessReason" xml:space="preserve"><value>X has no official standard, so matching -14 LUFS, which video sites commonly use, makes it sound about as loud as other videos</value></data>
+<data name="SpecYouTubeAudioNote" xml:space="preserve"><value>YouTube officially recommends 384kbps for stereo and 128kbps for mono</value></data>
+<data name="SpecYouTubeBitRateSource" xml:space="preserve"><value>YouTube's official recommended bitrate</value></data>
+<data name="SpecYouTubeLoudnessReason" xml:space="preserve"><value>YouTube turns down videos louder than about -14 LUFS on playback, so matching -14 LUFS makes it sound about as loud as other videos</value></data>
+<data name="StatusAnalyzedFormat" xml:space="preserve"><value>Analyzed {0} files ({1})</value></data>
+<data name="StatusAnalyzingLoudness" xml:space="preserve"><value>Analyzing timeline loudness…</value></data>
+<data name="StatusAnalyzingLoudnessPercentFormat" xml:space="preserve"><value>Analyzing timeline loudness… {0}%</value></data>
+<data name="StatusAnalyzingMaterialsFormat" xml:space="preserve"><value>Analyzing files… {0}/{1}</value></data>
+<data name="StatusCanceled" xml:space="preserve"><value>Analysis canceled</value></data>
+<data name="StatusCheckingEncoders" xml:space="preserve"><value>Checking available encoders…</value></data>
+<data name="StatusFailedFormat" xml:space="preserve"><value>Analysis failed: {0}</value></data>
+<data name="StatusInitial" xml:space="preserve"><value>Press Analyze to check the files on the timeline and get suggested export settings.</value></data>
+<data name="StatusMeasuringSpeed" xml:space="preserve"><value>Measuring this PC's encoding speed…</value></data>
+<data name="Stereo" xml:space="preserve"><value>Stereo</value></data>
+<data name="SvtAv1MeasuredFormat" xml:space="preserve"><value>Measured on this PC, preset {0} encodes about {1:0} frames per second</value></data>
+<data name="TargetSize" xml:space="preserve"><value>Target size</value></data>
+<data name="TargetSizeToolTip" xml:space="preserve"><value>The file size to aim for. Video and audio bitrates are worked out from the video length</value></data>
+<data name="VideoBitRateConstantFormat" xml:space="preserve"><value>{0} / Constant bitrate</value></data>
+<data name="VideoBitRateQualityFormat" xml:space="preserve"><value>{0} / Video quality {1}</value></data>
+<data name="VideoOptions" xml:space="preserve"><value>Video options</value></data>
+</root>

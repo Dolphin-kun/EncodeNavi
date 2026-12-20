@@ -1,6 +1,7 @@
 using EncodeNavi.Analysis;
 using EncodeNavi.Recommendation;
 using EncodeNavi.Settings;
+using YukkuriMovieMaker.Commons;
 
 namespace EncodeNavi.OutputDialog
 {
@@ -24,18 +25,18 @@ namespace EncodeNavi.OutputDialog
             if (AnalysisStore.Result is not { } analysis || AnalysisStore.Project is not { } project)
             {
                 var text = AnalysisStore.IsAnalyzing
-                    ? $"EncodeNavi: {AnalysisStore.StatusText}"
-                    : "EncodeNavi: 「詳細」から解析すると、ここに推奨設定を表示します";
+                    ? string.Format(Texts.HintStatusFormat, AnalysisStore.StatusText)
+                    : Texts.HintNotAnalyzed;
                 return [new(OutputSettingTargets.General, OutputHintKind.Info, text)];
             }
 
-            var plan = Recommender.Recommend(settings.Goal, settings.Platform, method, project, analysis, CurrentOutputSettings.Read(method));
+            var plan = Recommender.Recommend(settings.Goal, settings.Platform, settings.CustomGoal, method, project, analysis, CurrentOutputSettings.Read(method));
             var misconfigured = plan.Items.Where(x => x.IsMisconfigured && x.Target != null).ToList();
-            var goalName = EnumText.Get(settings.Goal);
-            var analyzingText = AnalysisStore.IsAnalyzing ? "（再解析中…）" : "";
+            var goalName = EnumEx.GetDisplayName(settings.Goal);
+            var analyzingText = AnalysisStore.IsAnalyzing ? Texts.HintReanalyzing : "";
 
             if (misconfigured.Count == 0)
-                return [new(OutputSettingTargets.General, OutputHintKind.Ok, $"EncodeNavi: 推奨どおりです（{goalName}）{analyzingText}")];
+                return [new(OutputSettingTargets.General, OutputHintKind.Ok, string.Format(Texts.HintOkFormat, goalName, analyzingText))];
 
             var hints = new List<OutputHint>();
             foreach (var group in misconfigured.GroupBy(x => x.Target!))
@@ -43,19 +44,19 @@ namespace EncodeNavi.OutputDialog
                 var toolTip = string.Join("\n\n", group.Select(x => $"{x.Name}: {x.Current} → {x.Value}\n{x.Reason}"));
                 var hint = group.Key switch
                 {
-                    OutputSettingTargets.VideoOptions => new OutputHint(group.Key, OutputHintKind.Warning, "推奨の映像コマンドに変更", toolTip, plan.VideoOptions),
-                    OutputSettingTargets.AudioOptions => new OutputHint(group.Key, OutputHintKind.Warning, "推奨の音声コマンドに変更", toolTip, plan.AudioOptions),
+                    OutputSettingTargets.VideoOptions => new OutputHint(group.Key, OutputHintKind.Warning, Texts.HintUseVideoOptions, toolTip, plan.VideoOptions),
+                    OutputSettingTargets.AudioOptions => new OutputHint(group.Key, OutputHintKind.Warning, Texts.HintUseAudioOptions, toolTip, plan.AudioOptions),
                     OutputSettingTargets.General => null,
-                    _ => new OutputHint(group.Key, OutputHintKind.Warning, "推奨: " + string.Join(" / ", group.Select(x => x.Value)), toolTip),
+                    _ => new OutputHint(group.Key, OutputHintKind.Warning, string.Format(Texts.HintRecommendedFormat, string.Join(" / ", group.Select(x => x.Value))), toolTip),
                 };
                 if (hint != null)
                     hints.Add(hint);
             }
 
             var general = misconfigured.Where(x => x.Target == OutputSettingTargets.General).ToList();
-            var generalText = $"EncodeNavi: 推奨と違う設定が {misconfigured.Count} 件（{goalName}）{analyzingText}"
+            var generalText = string.Format(Texts.HintMisconfiguredFormat, misconfigured.Count, goalName, analyzingText)
                 + string.Concat(general.Select(x => $" / {x.Name}: {x.Value}{x.ChangeHint}"));
-            var generalToolTip = string.Join("\n", misconfigured.Select(x => $"・{x.Name}: {x.Current} → {x.Value}"));
+            var generalToolTip = string.Join("\n", misconfigured.Select(x => string.Format(Texts.HintMisconfiguredItemFormat, x.Name, x.Current, x.Value)));
             hints.Add(new(OutputSettingTargets.General, OutputHintKind.Warning, generalText, generalToolTip));
 
             return hints;

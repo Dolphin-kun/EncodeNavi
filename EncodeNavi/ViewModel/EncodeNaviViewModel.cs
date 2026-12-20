@@ -3,7 +3,6 @@ using System.Windows;
 using System.Windows.Input;
 using System.Windows.Threading;
 using EncodeNavi.Analysis;
-using EncodeNavi.Commons;
 using EncodeNavi.OutputDialog;
 using EncodeNavi.Recommendation;
 using EncodeNavi.Settings;
@@ -43,7 +42,15 @@ namespace EncodeNavi.ViewModel
             set => SaveSetting(Settings.Platform != value, () => Settings.Platform = value);
         }
 
+        public ResolutionLimit ResolutionLimit
+        {
+            get => Settings.ResolutionLimit;
+            set => SaveSetting(Settings.ResolutionLimit != value, () => Settings.ResolutionLimit = value);
+        }
+
         public bool IsPlatformSelectable => Goal == EncodeGoal.Platform;
+
+        public bool IsCustomSelectable => Goal == EncodeGoal.Custom;
 
         public bool IsAutoAnalyzeEnabled
         {
@@ -82,8 +89,6 @@ namespace EncodeNavi.ViewModel
                     _ = AnalysisStore.AnalyzeAsync(target.Timeline, target.Scenes);
             }
         }
-
-        public UpdateChecker Update { get; } = UpdateChecker.Instance;
 
         public bool IsManualAnalyzeVisible => !IsAutoAnalyzeEnabled;
 
@@ -127,10 +132,10 @@ namespace EncodeNavi.ViewModel
             {
                 var misconfigured = Recommendations.Where(x => x.IsMisconfigured).Select(x => x.Name).ToList();
                 if (misconfigured.Count > 0)
-                    return $"推奨と違う設定が {misconfigured.Count} 件あります（強調表示した項目）: {string.Join("、", misconfigured)}";
+                    return string.Format(Texts.MisconfiguredSummaryFormat, misconfigured.Count, string.Join(Texts.ListSeparator, misconfigured));
                 return Recommendations.Any(x => x.Current == CurrentOutputSettings.Unknown)
-                    ? "読み取れた設定はすべて推奨どおりです"
-                    : "すべて推奨どおりに設定されています";
+                    ? Texts.AllReadableMatch
+                    : Texts.AllMatch;
             }
         }
 
@@ -163,7 +168,6 @@ namespace EncodeNavi.ViewModel
         {
             OutputDialogHook.Register();
             ProgressPreviewHook.Register();
-            UpdateChecker.Instance.EnsureChecked();
 
             AnalyzeCommand = new ActionCommand(
                 _ => !AnalysisStore.IsAnalyzing && GetTargetProject() != null,
@@ -231,6 +235,8 @@ namespace EncodeNavi.ViewModel
             OnPropertyChanged(nameof(Goal));
             OnPropertyChanged(nameof(Platform));
             OnPropertyChanged(nameof(IsPlatformSelectable));
+            OnPropertyChanged(nameof(ResolutionLimit));
+            OnPropertyChanged(nameof(IsCustomSelectable));
             OnPropertyChanged(nameof(IsAutoAnalyzeEnabled));
             OnPropertyChanged(nameof(IsManualAnalyzeVisible));
             OnPropertyChanged(nameof(HintTheme));
@@ -269,7 +275,7 @@ namespace EncodeNavi.ViewModel
             var project = target is null ? null : AnalysisStore.GetProject(target);
             ProjectText = project is null
                 ? "-"
-                : $"{project.Width}x{project.Height} / {project.Fps} fps / {project.Hz} Hz / 長さ {project.Duration:hh\\:mm\\:ss}";
+                : string.Format(Texts.ProjectInfoFormat, project.Width, project.Height, project.Fps, project.Hz, project.Duration.ToString(@"hh\:mm\:ss"));
 
             var analysis = AnalysisStore.Result;
             if (analysis != shownAnalysis)
@@ -286,7 +292,7 @@ namespace EncodeNavi.ViewModel
                 return;
             }
 
-            var plan = Recommender.Recommend(Goal, Platform, OutputMethod, project, analysis, CurrentOutputSettings.Read(OutputMethod));
+            var plan = Recommender.Recommend(Goal, Platform, Settings.CustomGoal, OutputMethod, project, analysis, CurrentOutputSettings.Read(OutputMethod));
             Recommendations = plan.Items;
             VideoOptions = plan.VideoOptions;
             AudioOptions = plan.AudioOptions;

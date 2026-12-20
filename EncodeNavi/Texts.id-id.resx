@@ -1,0 +1,325 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+<data name="CurrentCulture" xml:space="preserve"><value>id-id</value></data>
+<data name="AllMatch" xml:space="preserve"><value>Semua sudah diatur sesuai rekomendasi</value></data>
+<data name="AllReadableMatch" xml:space="preserve"><value>Semua pengaturan yang terbaca sesuai rekomendasi</value></data>
+<data name="AnalysisErrorFormat" xml:space="preserve"><value>Tidak dapat dianalisis: {0}</value></data>
+<data name="Analyze" xml:space="preserve"><value>Analisis</value></data>
+<data name="AnalyzeToolTip" xml:space="preserve"><value>Menganalisis file video dan audio di timeline, termasuk di dalam scene. Audio juga didekode, jadi banyak file butuh waktu lebih lama</value></data>
+<data name="AnalyzedMaterials" xml:space="preserve"><value>File yang dianalisis</value></data>
+<data name="AndMore" xml:space="preserve"><value>dan lainnya</value></data>
+<data name="AudioAllHighCutNote" xml:space="preserve"><value> (semua file frekuensi tingginya terpotong, berasal dari sumber terkompresi atau sample rate rendah)</value></data>
+<data name="AudioOptions" xml:space="preserve"><value>Opsi audio</value></data>
+<data name="Auto" xml:space="preserve"><value>Otomatis</value></data>
+<data name="AutoAnalyze" xml:space="preserve"><value>Analisis otomatis</value></data>
+<data name="AutoAnalyzeToolTip" xml:space="preserve"><value>Menganalisis file di timeline secara otomatis saat jendela ekspor atau panel ini dibuka. Jika mati, gunakan tombol Analisis.</value></data>
+<data name="Cancel" xml:space="preserve"><value>Batal</value></data>
+<data name="CannotOpenFile" xml:space="preserve"><value>Tidak dapat membuka file</value></data>
+<data name="CannotReadStreams" xml:space="preserve"><value>Tidak dapat membaca informasi stream</value></data>
+<data name="ChangeInProjectSettings" xml:space="preserve"><value>(ubah di pengaturan proyek)</value></data>
+<data name="ChangeNeeded" xml:space="preserve"><value>(perlu diubah)</value></data>
+<data name="CompressedSourceNoteFormat" xml:space="preserve"><value>. Sumber video sudah sangat terkompresi ({0:0.000} bit/piksel), jadi menaikkannya sedikit hampir tidak terlihat</value></data>
+<data name="ConvertedByCommand" xml:space="preserve"><value>(dikonversi oleh opsi)</value></data>
+<data name="Copied" xml:space="preserve"><value>Disalin</value></data>
+<data name="Copy" xml:space="preserve"><value>Salin</value></data>
+<data name="CpuThreadsFormat" xml:space="preserve"><value>CPU PC ini punya {0} thread</value></data>
+<data name="CurrentLabel" xml:space="preserve"><value>Saat ini:</value></data>
+<data name="DetailsToolTip" xml:space="preserve"><value>Membuka jendela berisi alasan tiap rekomendasi dan pengaturan EncodeNavi</value></data>
+<data name="DetailsWindowTitle" xml:space="preserve"><value>EncodeNavi - Detail rekomendasi</value></data>
+<data name="DoNotSpecify" xml:space="preserve"><value>Jangan tentukan</value></data>
+<data name="FileNotFound" xml:space="preserve"><value>File tidak ditemukan</value></data>
+<data name="Goal" xml:space="preserve"><value>Tujuan</value></data>
+<data name="GoalCustom" xml:space="preserve"><value>Kustom</value></data>
+<data name="GoalCustomDescription" xml:space="preserve"><value>Tentukan sendiri ukuran target dan batas resolusi</value></data>
+<data name="GoalPlatform" xml:space="preserve"><value>Optimalkan untuk platform</value></data>
+<data name="GoalPlatformDescription" xml:space="preserve"><value>Mengikuti rekomendasi situs tujuan unggah</value></data>
+<data name="GoalSize" xml:space="preserve"><value>Prioritaskan ukuran</value></data>
+<data name="GoalSizeDescription" xml:space="preserve"><value>Membuat file sekecil mungkin tanpa penurunan kualitas yang terlihat</value></data>
+<data name="GoalSpeed" xml:space="preserve"><value>Prioritaskan kecepatan</value></data>
+<data name="GoalSpeedDescription" xml:space="preserve"><value>Membuat proses ekspor secepat mungkin</value></data>
+<data name="GoalToolTip" xml:space="preserve"><value>Tujuan EncodeNavi saat menentukan nilai yang disarankan. Pengaturan output YMM4 tidak diubah</value></data>
+<data name="GpuAvailableFormat" xml:space="preserve"><value>PC ini bisa memakai {0}.</value></data>
+<data name="GpuNotFound" xml:space="preserve"><value>Tidak ditemukan encoder GPU yang bisa dipakai di PC ini.</value></data>
+<data name="GpuSpeedFormat" xml:space="preserve"><value>Menurut pengukuran di PC ini, GPU meng-encode sekitar {0:0.0} kali lebih cepat{1}. </value></data>
+<data name="HardwareQualityFormat" xml:space="preserve"><value>{0} (setara kualitas GPU {1})</value></data>
+<data name="HintGroupMisconfiguredFormat" xml:space="preserve"><value>{0} pengaturan di sini berbeda dari rekomendasi</value></data>
+<data name="HintMisconfiguredFormat" xml:space="preserve"><value>EncodeNavi: {0} pengaturan berbeda dari rekomendasi ({1}){2}</value></data>
+<data name="HintMisconfiguredItemFormat" xml:space="preserve"><value>• {0}: {1} → {2}</value></data>
+<data name="HintNotAnalyzed" xml:space="preserve"><value>EncodeNavi: Analisis dari Detail untuk menampilkan pengaturan yang disarankan di sini</value></data>
+<data name="HintOkFormat" xml:space="preserve"><value>EncodeNavi: Sesuai rekomendasi ({0}){1}</value></data>
+<data name="HintReanalyzing" xml:space="preserve"><value>(menganalisis ulang…)</value></data>
+<data name="HintRecommendedFormat" xml:space="preserve"><value>Disarankan: {0}</value></data>
+<data name="HintStatusFormat" xml:space="preserve"><value>EncodeNavi: {0}</value></data>
+<data name="HintTheme" xml:space="preserve"><value>Tema</value></data>
+<data name="HintThemeColor" xml:space="preserve"><value>Warna</value></data>
+<data name="HintThemeCyber" xml:space="preserve"><value>Siber</value></data>
+<data name="HintThemeDefault" xml:space="preserve"><value>Bawaan</value></data>
+<data name="HintThemePop" xml:space="preserve"><value>Pop</value></data>
+<data name="HintThemeSketch" xml:space="preserve"><value>Tulisan tangan</value></data>
+<data name="HintThemeToolTip" xml:space="preserve"><value>Tampilan penanda kolom yang berbeda dari rekomendasi di jendela ekspor YMM4</value></data>
+<data name="HintUseAudioOptions" xml:space="preserve"><value>Ganti ke opsi audio yang disarankan</value></data>
+<data name="HintUseVideoOptions" xml:space="preserve"><value>Ganti ke opsi video yang disarankan</value></data>
+<data name="ItemAudioBitRate" xml:space="preserve"><value>Bitrate audio</value></data>
+<data name="ItemAudioChannels" xml:space="preserve"><value>Kanal audio</value></data>
+<data name="ItemCompressor" xml:space="preserve"><value>Kompresor</value></data>
+<data name="ItemEncodeSpeed" xml:space="preserve"><value>Kecepatan encoding</value></data>
+<data name="ItemFrameRate" xml:space="preserve"><value>Frame rate</value></data>
+<data name="ItemHardwareEncoder" xml:space="preserve"><value>Encoding hardware</value></data>
+<data name="ItemLoudnessMode" xml:space="preserve"><value>Penyesuaian kenyaringan</value></data>
+<data name="ItemLoudnessTarget" xml:space="preserve"><value>Kenyaringan target</value></data>
+<data name="ItemNoiseFix" xml:space="preserve"><value>Perbaikan derau</value></data>
+<data name="ItemPeakLimit" xml:space="preserve"><value>Batas puncak</value></data>
+<data name="ItemPreset" xml:space="preserve"><value>Preset</value></data>
+<data name="ItemResolution" xml:space="preserve"><value>Resolusi</value></data>
+<data name="ItemSampleRate" xml:space="preserve"><value>Sample rate</value></data>
+<data name="ItemVideoBitRate" xml:space="preserve"><value>Bitrate video</value></data>
+<data name="ItemVideoEncoder" xml:space="preserve"><value>Encoder video</value></data>
+<data name="ItemVideoQuality" xml:space="preserve"><value>Kualitas video</value></data>
+<data name="ItemYmm4VideoBitRate" xml:space="preserve"><value>Pengaturan bitrate video YMM4</value></data>
+<data name="ListSeparator" xml:space="preserve"><value>, </value></data>
+<data name="LoudnessCheck" xml:space="preserve"><value>Periksa juga kenyaringan</value></data>
+<data name="LoudnessCheckToolTip" xml:space="preserve"><value>Mengukur kenyaringan seluruh campuran timeline (suara, musik, efek) dan juga menyarankan pengaturan volume serta pencegahan clipping. Makin panjang video, makin lama analisisnya</value></data>
+<data name="LoudnessMeasuredFormat" xml:space="preserve"><value>Campuran saat ini {0:0.0} LUFS (puncak {1:0.0} dBFS)</value></data>
+<data name="MFFpsNote" xml:space="preserve"><value>. Catatan: output MediaFoundation tidak bisa mengubah fps saat ekspor, jadi ubah di pengaturan proyek. Setelahnya, periksa agar waktu item tidak bergeser</value></data>
+<data name="MFResolutionNote" xml:space="preserve"><value>. Catatan: output MediaFoundation tidak bisa mengubah resolusi saat ekspor, jadi ubah di pengaturan proyek. Posisi dan ukuran teks serta karakter juga berubah, jadi periksa tampilannya setelahnya</value></data>
+<data name="MFVideoBitRateAverageFormat" xml:space="preserve"><value>Manual / Bitrate rata-rata {0} kbps</value></data>
+<data name="MFVideoBitRateConstantFormat" xml:space="preserve"><value>Manual / Bitrate konstan {0} kbps</value></data>
+<data name="MFVideoBitRateQualityFormat" xml:space="preserve"><value>Manual / Kualitas video {0}</value></data>
+<data name="Manual" xml:space="preserve"><value>Manual</value></data>
+<data name="MaterialAudioFormat" xml:space="preserve"><value>Audio: {0} {1}Hz {2}{3}</value></data>
+<data name="MaterialAudioMuted" xml:space="preserve"><value>Audio: dilewati karena volume 0</value></data>
+<data name="MaterialBandwidthFormat" xml:space="preserve"><value>/ bandwidth {0}kHz{1}{2}</value></data>
+<data name="MaterialChannelsFormat" xml:space="preserve"><value>{0}ch</value></data>
+<data name="MaterialContentMono" xml:space="preserve"><value>/ sebenarnya mono (kiri dan kanan sama)</value></data>
+<data name="MaterialContentUnknown" xml:space="preserve"><value>/ isi tidak dapat dianalisis</value></data>
+<data name="MaterialHighCut" xml:space="preserve"><value>(frekuensi tinggi terpotong)</value></data>
+<data name="MaterialLossless" xml:space="preserve"><value>lossless</value></data>
+<data name="MaterialNoAudio" xml:space="preserve"><value>Audio: tidak ada</value></data>
+<data name="MaterialNoVideo" xml:space="preserve"><value>Video: tidak ada</value></data>
+<data name="MaterialSilent" xml:space="preserve"><value>/ hening</value></data>
+<data name="MaterialStillImageFormat" xml:space="preserve"><value>Video: {0} gambar diam {1}x{2}</value></data>
+<data name="MaterialVideoFormat" xml:space="preserve"><value>Video: {0} {1}x{2} {3}fps {4}-bit ({5}){6}</value></data>
+<data name="MisconfiguredSummaryFormat" xml:space="preserve"><value>{0} pengaturan berbeda dari rekomendasi (disorot): {1}</value></data>
+<data name="Mono" xml:space="preserve"><value>Mono</value></data>
+<data name="MonoNote" xml:space="preserve"><value>(mono)</value></data>
+<data name="NiconicoConditionLandscapeFormat" xml:space="preserve"><value>lebar minimal {0}px atau tinggi minimal {1}px untuk lanskap</value></data>
+<data name="NiconicoConditionPortraitFormat" xml:space="preserve"><value>lebar minimal {0}px atau tinggi minimal {1}px untuk potret</value></data>
+<data name="NotSpecified" xml:space="preserve"><value>Tidak diatur</value></data>
+<data name="NoteAnalysisErrorsFormat" xml:space="preserve"><value>{0} file tidak dapat dianalisis (lihat daftar file). File itu tidak diikutkan dalam perhitungan rekomendasi.</value></data>
+<data name="NoteAnalysisScope" xml:space="preserve"><value>Hanya file item video dan audio (termasuk di dalam scene) yang dianalisis. Item suara dan item gambar tidak termasuk.</value></data>
+<data name="NoteAudioBitRate" xml:space="preserve"><value>Pilihan apa pun untuk Bitrate audio YMM4 tidak masalah (-b:a di opsi audio diutamakan, dan nilai yang tidak ada di daftar juga bisa dipakai).</value></data>
+<data name="NoteAv1Compatibility" xml:space="preserve"><value>AV1 sangat hemat ukuran, tetapi perangkat dan perangkat lunak lama serta sebagian editor video mungkin tidak bisa memutar atau membukanya. Jika kompatibilitas lebih penting, pilih Optimalkan untuk platform (H.264).</value></data>
+<data name="NoteCommandMode" xml:space="preserve"><value>Saat memakai opsi video/audio di bawah, atur Bitrate video ke Jangan tentukan dan matikan Encoding hardware di pengaturan output FFmpeg YMM4. Jika tidak, YMM4 menimpa atau menghapus crf, preset, dan bitrate. Pratinjau di bawah kolom opsi menampilkan isi sebelum penghapusan ini, jadi saat encoding hardware ON opsi itu hilang dari output sebenarnya meski tampil di pratinjau.</value></data>
+<data name="NoteCustomSizeFormat" xml:space="preserve"><value>Perkiraan ukuran file: sekitar {0:0} MB (target {1})</value></data>
+<data name="NoteDurationOverFormat" xml:space="preserve"><value>Durasi video ({0}) melebihi batas {1} untuk akun biasa ({2}).</value></data>
+<data name="NoteHardwareSettingsFormat" xml:space="preserve"><value>Di pengaturan output FFmpeg YMM4, nyalakan Encoding hardware, atur Bitrate video ke Manual, jenisnya ke Kualitas video, dan nilainya ke {0}. YMM4 menghapus crf dan sejenisnya dari opsi video.</value></data>
+<data name="NoteMFSizeTip" xml:space="preserve"><value>Untuk memperkecil lagi, ubah metode output ke Output FFmpeg agar bisa memakai AV1 dan audio mono, yang menghasilkan file lebih kecil dengan kualitas sama.</value></data>
+<data name="NoteMediaFoundation" xml:space="preserve"><value>Output MediaFoundation selalu H.264 dan tidak punya kolom opsi video/audio. Atur nilai di atas di jendela ekspor YMM4 (Pengaturan encode dan Pengaturan lanjutan).</value></data>
+<data name="NoteNoAnalyzableMaterials" xml:space="preserve"><value>Tidak ada file video atau audio yang bisa dianalisis, jadi rekomendasi didasarkan pada pengaturan proyek dan nilai umum.</value></data>
+<data name="NoteNoMaterials" xml:space="preserve"><value>Tidak ada item video atau audio di timeline. Rekomendasi didasarkan pada pengaturan proyek dan nilai umum.</value></data>
+<data name="NoteSavePreset" xml:space="preserve"><value>Setelah selesai, simpan dengan tombol di samping Preset agar lain kali cukup dipilih.</value></data>
+<data name="NoteSizeOverFormat" xml:space="preserve"><value>{0}. Melebihi batas {1} ({2} MB), jadi turunkan bitrate video atau persingkat video.</value></data>
+<data name="OutputMethod" xml:space="preserve"><value>Metode output</value></data>
+<data name="OutputMethodFFmpeg" xml:space="preserve"><value>Output FFmpeg</value></data>
+<data name="OutputMethodMediaFoundation" xml:space="preserve"><value>Output MediaFoundation</value></data>
+<data name="Platform" xml:space="preserve"><value>Platform</value></data>
+<data name="PlatformHardwareNoteFormat" xml:space="preserve"><value>. Jika terburu-buru, memakai GPU ({0}) dengan Prioritaskan kecepatan tetap bagus pada bitrate ini</value></data>
+<data name="PlatformNiconico" xml:space="preserve"><value>Niconico</value></data>
+<data name="PluginName" xml:space="preserve"><value>EncodeNavi</value></data>
+<data name="ProjectInfoFormat" xml:space="preserve"><value>{0}x{1} / {2} fps / {3} Hz / durasi {4}</value></data>
+<data name="ProjectLabel" xml:space="preserve"><value>Proyek:</value></data>
+<data name="ReasonAudioBandwidthFormat" xml:space="preserve"><value>File audio sebenarnya berisi suara hingga {0:0.0} kHz{1}</value></data>
+<data name="ReasonAudioCustomFormat" xml:space="preserve"><value>Untuk isi ini, AAC {0} kbps{1} hampir tidak terdengar menurun, jadi sisa ukuran dipakai untuk video</value></data>
+<data name="ReasonAudioNiconicoFormat" xml:space="preserve"><value>Meski diberi ruang di atas sumber ({0} kbps) untuk penurunan akibat encode ulang, tayangan {2} kbps dari {1} kbps sudah cukup</value></data>
+<data name="ReasonAudioNiconicoMaxFormat" xml:space="preserve"><value>{0} kbps sudah mendapat tayangan terbaik {1} kbps, dan menaikkannya tidak mengubah kualitas tayangan</value></data>
+<data name="ReasonAudioPlatformFull" xml:space="preserve"><value>Pakai nilai rekomendasi penuh untuk mengimbangi penurunan encode ulang di situs</value></data>
+<data name="ReasonAudioPlatformHeadroomFormat" xml:space="preserve"><value>Diberi ruang di atas sumber ({0} kbps) untuk penurunan encode ulang di situs, tetapi kualitas sumber tidak butuh lebih</value></data>
+<data name="ReasonAudioSizeFormat" xml:space="preserve"><value>Untuk isi ini, AAC {0} kbps{1} hampir tidak terdengar menurun</value></data>
+<data name="ReasonAudioSnapFormat" xml:space="preserve"><value>{0}. Gunakan {1} kbps, nilai terdekat yang sama atau lebih tinggi di antara pilihan YMM4</value></data>
+<data name="ReasonAudioSourceCapFormat" xml:space="preserve"><value>Sumbernya audio terkompresi maksimal {0} kbps, dan menaikkannya tidak mengembalikan kualitas</value></data>
+<data name="ReasonAudioSpeed" xml:space="preserve"><value>Pengaturan audio hampir tidak memengaruhi waktu encoding, jadi sama dengan Prioritaskan ukuran</value></data>
+<data name="ReasonAudioUnknown" xml:space="preserve"><value>Isi audio tidak bisa dianalisis, jadi dipakai nilai umum</value></data>
+<data name="ReasonAv1GpuFormat" xml:space="preserve"><value>{0}, jadi AV1 software akan cukup lama untuk ekspor. GPU PC ini mendukung encoding AV1 yang cepat dan lebih kecil dari H.264. Dengan -c:v libsvtav1 di opsi video dan encoding hardware ON, YMM4 beralih ke encoder AV1 GPU</value></data>
+<data name="ReasonAv1GpuQualityFormat" xml:space="preserve"><value>Kualitas video {0} di YMM4 setara {1} pada skala encoder AV1 GPU (0–63 untuk AV1). Patokan yang menghemat ukuran dengan penurunan visual kecil</value></data>
+<data name="ReasonBitRatePresetFormat" xml:space="preserve"><value>Preset yang lebih lambat memberi kualitas lebih baik pada bitrate sama. {0}, jadi {1} menyeimbangkan waktu ekspor</value></data>
+<data name="ReasonChannelsMono" xml:space="preserve"><value>Semua file audio praktis mono (kiri dan kanan sama) dan tidak ada panning. Mono memangkas ukuran audio sekitar separuh dengan kualitas sama. Catatan: tetap stereo jika item suara atau efek audio membuat perbedaan kiri-kanan</value></data>
+<data name="ReasonChannelsNoAudio" xml:space="preserve"><value>Tidak ada file audio yang bisa dianalisis, jadi tetap stereo</value></data>
+<data name="ReasonChannelsPanned" xml:space="preserve"><value>Semua file mono, tetapi ada item yang memakai panning</value></data>
+<data name="ReasonChannelsStereoFormat" xml:space="preserve"><value>Ada file dengan audio kiri dan kanan berbeda ({0}{1})</value></data>
+<data name="ReasonCompressorClipFormat" xml:space="preserve"><value>Menyamakan ke kenyaringan target akan memuncak di {0:0.0} dBFS dan clipping, jadi hanya bagian di atas batas puncak yang dikompresi otomatis</value></data>
+<data name="ReasonCompressorSafeFormat" xml:space="preserve"><value>Bahkan pada kenyaringan target puncaknya {0:0.0} dBFS tanpa clipping, jadi biasanya tidak ada yang dikompresi, tetapi biarkan Otomatis jika nanti menambah audio</value></data>
+<data name="ReasonCustomAudioFitFormat" xml:space="preserve"><value>{0}. Agar muat ukuran target, audio dibatasi 20% dari total dan diturunkan ke {1} kbps</value></data>
+<data name="ReasonCustomBitRateFormat" xml:space="preserve"><value>Target {0} dibagi durasi video ({1}), dikurangi {2} kbps untuk audio. Hasil bitrate sedikit bervariasi, jadi disisakan 5%</value></data>
+<data name="ReasonCustomLowBitRateFormat" xml:space="preserve"><value>. Itu cukup rendah untuk {0}x{1}, {2}fps dan kualitas akan turun banyak, jadi sebaiknya turunkan Resolusi maksimum</value></data>
+<data name="ReasonCustomOpenH264" xml:space="preserve"><value>libopenh264 satu-satunya encoder di FFmpeg ini yang menerima bitrate, jadi itu yang dipakai</value></data>
+<data name="ReasonCustomSvtAv1" xml:space="preserve"><value>Gunakan AV1 yang mempertahankan kualitas terbanyak dalam ukuran tetap. Pada bitrate sama hasilnya lebih bagus dari H.264</value></data>
+<data name="ReasonCustomSvtAv1PresetFormat" xml:space="preserve"><value>Preset SVT-AV1 berkisar 0 (paling lambat) sampai 13 (paling cepat); makin kecil, kualitas makin baik pada bitrate sama tetapi lebih lama. {0}, jadi {1} menyeimbangkan waktu ekspor</value></data>
+<data name="ReasonCustomTooSmall" xml:space="preserve"><value>. Ukuran target terlalu kecil, jadi dipakai bitrate minimum yang masih layak untuk video. Naikkan ukuran target atau persingkat video</value></data>
+<data name="ReasonCustomVp9" xml:space="preserve"><value>FFmpeg ini tidak punya AV1 maupun x264, jadi gunakan VP9 yang menerima bitrate</value></data>
+<data name="ReasonCustomX264" xml:space="preserve"><value>FFmpeg ini tidak punya encoder AV1, jadi gunakan libx264 yang menerima bitrate</value></data>
+<data name="ReasonEncodeSpeedDefault" xml:space="preserve"><value>Nilai bawaan YMM4. Menaikkannya lebih cepat tetapi kualitas turun</value></data>
+<data name="ReasonEncodeSpeedMax" xml:space="preserve"><value>Makin tinggi makin cepat tetapi kualitas turun (menurut deskripsi YMM4). Diatur maksimum untuk memprioritaskan kecepatan</value></data>
+<data name="ReasonFpsNoVideo" xml:space="preserve"><value>Tidak ada file video, jadi tetap pengaturan proyek</value></data>
+<data name="ReasonFpsNoVideoHigh" xml:space="preserve"><value>Tidak ada file video, jadi tetap pengaturan proyek. Untuk video yang sedikit geraknya, menurunkan ke 30fps menghemat ukuran lebih banyak</value></data>
+<data name="ReasonFpsPlatformCapFormat" xml:space="preserve"><value>{0} mendukung hingga {1}fps</value></data>
+<data name="ReasonFpsPlatformKeepFormat" xml:space="preserve"><value>Masih dalam batas {0} ({1}fps), jadi tetap pengaturan proyek</value></data>
+<data name="ReasonFpsSourceHigherFormat" xml:space="preserve"><value>File video (hingga {0:0.##} fps) setidaknya setara proyek, jadi dipertahankan</value></data>
+<data name="ReasonFpsSourceLowerFormat" xml:space="preserve"><value>File video paling tinggi {0:0.##} fps; menaikkannya tidak menambah gerak yang tidak ada dan hanya menambah ukuran. Catatan: gerak yang dibuat di YMM4, seperti gerak mulut dan animasi, juga memakai fps ini</value></data>
+<data name="ReasonFpsSpeed" xml:space="preserve"><value>Menurunkan fps mengubah kehalusan gerak, jadi tetap pengaturan proyek</value></data>
+<data name="ReasonGpuEncodeFormat" xml:space="preserve"><value>Encoding dengan GPU ({0}) jauh lebih cepat{1}</value></data>
+<data name="ReasonGpuFasterFormat" xml:space="preserve"><value>PC ini bisa memakai encoder GPU ({0}) yang jauh lebih cepat daripada CPU{1}</value></data>
+<data name="ReasonHardwareCustom" xml:space="preserve"><value>Jika ON, YMM4 menghapus bitrate dari opsi video dan menggantinya dengan pengaturan GPU, sehingga file tidak akan muat ukuran target</value></data>
+<data name="ReasonHardwarePlatform" xml:space="preserve"><value>Jika ON, YMM4 menghapus bitrate/preset dari opsi video dan menggantinya dengan pengaturan GPU</value></data>
+<data name="ReasonHardwareSize" xml:space="preserve"><value>Pada kualitas sama AV1 sering lebih kecil (perbedaannya kecil untuk video berisi gambar diam, di mana GPU bisa menghasilkan ukuran serupa). Jika ON, YMM4 menghapus crf/preset dari opsi video, jadi pilih Prioritaskan kecepatan jika waktu lebih penting</value></data>
+<data name="ReasonHardwareSpeed" xml:space="preserve"><value>Meski dibiarkan ON akan beralih ke software, tetapi crf/bitrate di opsi video dihapus saat itu</value></data>
+<data name="ReasonLoudnessDefaultTarget" xml:space="preserve"><value>Menyamakan ke -14 LUFS, yang umum dipakai situs video, membuatnya terdengar sekeras video lain</value></data>
+<data name="ReasonLoudnessLouderFormat" xml:space="preserve"><value>{0}, {1:0.0} dB di atas target. Gunakan mode kenyaringan target untuk menurunkannya ke tingkat yang tidak melelahkan didengar</value></data>
+<data name="ReasonLoudnessOnTargetFormat" xml:space="preserve"><value>{0}, hampir sesuai target. Atur agar disesuaikan ke kenyaringan target saat ekspor supaya tetap konsisten meski file diganti</value></data>
+<data name="ReasonLoudnessQuieterFormat" xml:space="preserve"><value>{0}, {1:0.0} dB di bawah target. Bawaan YMM4 (puncak di 0dB atau lebih rendah) tidak mengeraskan audio yang pelan, jadi gunakan mode kenyaringan target untuk menaikkannya</value></data>
+<data name="ReasonMFGpuOffFormat" xml:space="preserve"><value>Encoding GPU bisa menurunkan kualitas tergantung sistem (menurut deskripsi YMM4), jadi OFF agar kualitas stabil. PC ini bisa memakai {0}, jadi nyalakan jika sedang terburu-buru</value></data>
+<data name="ReasonMFMonoUnavailable" xml:space="preserve"><value>Sumbernya praktis mono, tetapi output MediaFoundation tidak bisa memilih mono. AAC mengompresi audio kiri-kanan yang sama dengan efisien, jadi dengan bitrate sedang pemborosan ukurannya kecil. Gunakan output FFmpeg jika ingin mono</value></data>
+<data name="ReasonMFPlatformBitRateFormat" xml:space="preserve"><value>{0} ({1}p, {2}fps). Situs akan meng-encode ulang, jadi gunakan nilai yang cukup mempertahankan kualitas asli. Otomatis menargetkan file hingga 3GB sehingga cenderung lebih besar dari perlu</value></data>
+<data name="ReasonMFQualityCompressedNote" xml:space="preserve"><value>(sedikit diturunkan karena sumber video sudah sangat terkompresi)</value></data>
+<data name="ReasonMFQualityFormat" xml:space="preserve"><value>Kualitas video menurunkan bitrate otomatis di adegan yang sedikit gerakannya, jadi video yang sebagian besar berisi gambar karakter dan gambar diam menjadi lebih kecil. Otomatis menargetkan file hingga 3GB sehingga cenderung besar. Nilai bawaan YMM4, 70, bisa lebih besar dari sumber untuk video banyak gerak, dan pada {0} perbedaan visualnya kecil</value></data>
+<data name="ReasonNiconicoNextTierFormat" xml:space="preserve"><value>. Agar juga ditayangkan di {0}p diperlukan {1}, jadi sebaiknya naikkan resolusi di pengaturan proyek</value></data>
+<data name="ReasonNiconicoTierFormat" xml:space="preserve"><value>. Kualitas tayangan Niconico ditentukan resolusi unggahan (resmi); {0}x{1} ditayangkan hingga {2}p</value></data>
+<data name="ReasonNoGpu" xml:space="preserve"><value>Tidak ditemukan encoder GPU yang bisa dipakai di PC ini</value></data>
+<data name="ReasonNoiseFix" xml:space="preserve"><value>Saat OFF, encoder AAC Windows dipakai dan derau frekuensi tinggi bisa muncul di audio (menurut deskripsi YMM4). OFF hanya mendukung 96–192kbps dan 44100/48000Hz</value></data>
+<data name="ReasonOpenH264NoPreset" xml:space="preserve"><value>libopenh264 tidak punya pengaturan preset</value></data>
+<data name="ReasonOpenH264Size" xml:space="preserve"><value>Tidak ada encoder yang menerima pengaturan kualitas (CRF), jadi gunakan libopenh264 dengan bitrate</value></data>
+<data name="ReasonOpenH264SizeQualityFormat" xml:space="preserve"><value>Batas minimum yang menjaga kualitas pada {0}x{1}, {2}fps</value></data>
+<data name="ReasonPeakLimit" xml:space="preserve"><value>Mengompresi ke AAC dan format serupa membuat puncak gelombang sedikit lebih tinggi, dan memakai hingga mendekati 0dB bisa clipping saat diputar, jadi sisakan ruang 1dB</value></data>
+<data name="ReasonPlatformBitRateFormat" xml:space="preserve"><value>{0} ({1}p, {2}fps). Situs akan meng-encode ulang, jadi gunakan nilai yang cukup mempertahankan kualitas asli</value></data>
+<data name="ReasonPlatformOpenH264Format" xml:space="preserve"><value>{0} merekomendasikan H.264 (paling kompatibel). Encoder H.264 software satu-satunya di FFmpeg ini adalah libopenh264, jadi kualitas dijamin lewat bitrate{1}</value></data>
+<data name="ReasonPlatformX264Format" xml:space="preserve"><value>{0} merekomendasikan H.264 (paling kompatibel dan paling jarang bermasalah saat konversi unggahan){1}</value></data>
+<data name="ReasonPresetGpu" xml:space="preserve"><value>YMM4 memilih encoder GPU otomatis, jadi preset tidak diatur karena formatnya berbeda tiap vendor</value></data>
+<data name="ReasonResolutionCustomLimitFormat" xml:space="preserve"><value>Diperkecil agar muat Resolusi maksimum kustom ({0}p). Resolusi lebih rendah memberi data lebih banyak per piksel pada ukuran yang sama sehingga kualitas lebih terjaga</value></data>
+<data name="ReasonResolutionKeepProjectFormat" xml:space="preserve"><value>Tetap resolusi proyek ({0})</value></data>
+<data name="ReasonResolutionNiconicoDownscale" xml:space="preserve"><value>Niconico menayangkan paling tinggi 1080p (resmi), dan mengunggah lebih besar tidak mengubah kualitas tayangan, jadi diperkecil (unggahan juga lebih ringan)</value></data>
+<data name="ReasonResolutionNoVideo" xml:space="preserve"><value>Tidak ada file video, jadi tetap resolusi proyek (teks dan gambar dirender pada resolusi ini)</value></data>
+<data name="ReasonResolutionPlatformDownscaleFormat" xml:space="preserve"><value>Diperkecil agar muat batas {0} ({1}x{2})</value></data>
+<data name="ReasonResolutionPlatformKeepFormat" xml:space="preserve"><value>Masih dalam batas {0}, jadi tetap resolusi proyek ({1}). Situs meng-encode ulang, jadi mengunggah lebih besar mempertahankan kualitas lebih baik</value></data>
+<data name="ReasonResolutionSourceLargerFormat" xml:space="preserve"><value>File video (hingga {0}x{1}) setidaknya setara resolusi proyek, jadi dipertahankan</value></data>
+<data name="ReasonResolutionSourceSmallerFormat" xml:space="preserve"><value>File video paling besar {0}x{1}, dan resolusi lebih tinggi tidak menambah detail. Namun teks, gambar karakter, dan apa pun yang digambar YMM4 juga memakai resolusi ini, jadi pertahankan resolusi proyek ({2}) jika ketajaman teks lebih penting</value></data>
+<data name="ReasonResolutionSpeed" xml:space="preserve"><value>Resolusi langsung memengaruhi kualitas, jadi tidak diubah. Jika masih lambat, menurunkan resolusi di pengaturan proyek mempercepat rendering dan encoding YMM4</value></data>
+<data name="ReasonResolutionStandardIsProjectFormat" xml:space="preserve"><value>Resolusi standar terdekat dengan file video (hingga {0}x{1}) adalah resolusi proyek, jadi dipertahankan</value></data>
+<data name="ReasonSampleRateKeep" xml:space="preserve"><value>YMM4 mencampur audio pada sample rate proyek, jadi output juga tetap (konversi menambah satu kali resampling)</value></data>
+<data name="ReasonSampleRatePlatformFormat" xml:space="preserve"><value>{0} merekomendasikan {1}Hz</value></data>
+<data name="ReasonSampleRateSourceHintFormat" xml:space="preserve"><value>. Semua file audio {0}Hz, jadi mengatur proyek ke {0}Hz menghilangkan resampling file sama sekali</value></data>
+<data name="ReasonSampleRateUnusualFormat" xml:space="preserve"><value>{0}Hz proyek tidak umum untuk video, jadi dikonversi ke 48000Hz standar</value></data>
+<data name="ReasonSpeedGpuFormat" xml:space="preserve"><value>PC ini bisa memakai encoder GPU ({0}) yang jauh lebih cepat daripada CPU{1}. Biarkan -c:v h264 di opsi video dan YMM4 otomatis beralih ke encoder GPU</value></data>
+<data name="ReasonSpeedGpuQualityFormat" xml:space="preserve"><value>Kualitas video {0} di YMM4 setara 24 pada skala kualitas encoder GPU (cq/QP). Encoding GPU cenderung menghasilkan file lebih besar pada kualitas sama, jadi kualitas diatur sedikit tinggi</value></data>
+<data name="ReasonSpeedOpenH264" xml:space="preserve"><value>Tidak ditemukan encoder GPU, jadi gunakan libopenh264, encoder H.264 software paling ringan</value></data>
+<data name="ReasonSpeedOpenH264QualityFormat" xml:space="preserve"><value>libopenh264 tidak menerima pengaturan kualitas, jadi atur bitrate yang menjaga kualitas pada {0}x{1}, {2}fps</value></data>
+<data name="ReasonSpeedSvtAv1" xml:space="preserve"><value>Tidak ditemukan encoder GPU maupun encoder H.264 software, jadi gunakan SVT-AV1 dengan preset cepat</value></data>
+<data name="ReasonSpeedSvtAv1Crf" xml:space="preserve"><value>Nilai yang memberi kualitas cukup meski dengan preset cepat</value></data>
+<data name="ReasonSpeedSvtAv1Preset" xml:space="preserve"><value>Preset SVT-AV1 berkisar 0 (paling lambat) sampai 13 (paling cepat). 10 mengutamakan kecepatan</value></data>
+<data name="ReasonSpeedX264" xml:space="preserve"><value>Tidak ditemukan encoder GPU, jadi gunakan libx264, encoder software yang cepat</value></data>
+<data name="ReasonSpeedX264Crf" xml:space="preserve"><value>Preset cepat menghasilkan file lebih besar pada CRF sama, jadi CRF dibiarkan di nilai standar</value></data>
+<data name="ReasonSpeedX264Preset" xml:space="preserve"><value>Beberapa kali lebih cepat dari slow. Kualitas sama, file sedikit lebih besar</value></data>
+<data name="ReasonSvtAv1CrfFormat" xml:space="preserve"><value>CRF SVT-AV1 yang lebih rendah berarti kualitas lebih tinggi dan file lebih besar. Pada {0}p, sekitar {1} menekan ukuran hampir tanpa penurunan visual{2}</value></data>
+<data name="ReasonSvtAv1PresetFormat" xml:space="preserve"><value>Preset SVT-AV1 berkisar 0 (paling lambat) sampai 13 (paling cepat); makin kecil, file makin kecil pada kualitas sama tetapi lebih lama. {0}, jadi {1} menyeimbangkan waktu ekspor</value></data>
+<data name="ReasonSvtAv1Size" xml:space="preserve"><value>Gunakan AV1 yang jauh lebih kecil dari H.264 pada kualitas sama. Ini encoder software paling efisien di FFmpeg YMM4 yang menerima pengaturan kualitas (CRF)</value></data>
+<data name="ReasonVp9CpuUsedFormat" xml:space="preserve"><value>Untuk VP9, -cpu-used yang lebih kecil lebih efisien tetapi lebih lambat. {0}, jadi {1} menyeimbangkan waktu ekspor</value></data>
+<data name="ReasonVp9CrfFormat" xml:space="preserve"><value>Nilai CRF VP9 yang direkomendasikan Google untuk resolusi ini{0}</value></data>
+<data name="ReasonVp9Size" xml:space="preserve"><value>FFmpeg ini tidak punya AV1 maupun x264, jadi gunakan VP9 yang menerima pengaturan kualitas CRF</value></data>
+<data name="ReasonX264CrfFormat" xml:space="preserve"><value>CRF x264 yang lebih rendah berarti kualitas lebih tinggi dan file lebih besar. Sekitar {0}, penurunan hampir tidak terasa{1}</value></data>
+<data name="ReasonX264PresetFormat" xml:space="preserve"><value>Preset yang lebih lambat menghasilkan file lebih kecil pada kualitas sama (hanya waktu yang berubah). {0}, jadi {1} menyeimbangkan waktu ekspor</value></data>
+<data name="ReasonX264Size" xml:space="preserve"><value>FFmpeg ini tidak punya encoder AV1, jadi gunakan libx264 yang menerima pengaturan kualitas CRF</value></data>
+<data name="ReasonYmm4BitRateCommand" xml:space="preserve"><value>Agar opsi video dipakai apa adanya (selain Jangan tentukan, YMM4 menambah atau menimpa bitrate)</value></data>
+<data name="ReasonYmm4BitRateHardware" xml:space="preserve"><value>Dengan encoding hardware, YMM4 menyusun kontrol rate encoder GPU dari pengaturan ini</value></data>
+<data name="Recommendations" xml:space="preserve"><value>Pengaturan yang disarankan</value></data>
+<data name="RecommendationsToolTip" xml:space="preserve"><value>Nilai Saat ini diperbarui otomatis saat pengaturan ekspor YMM4 diubah</value></data>
+<data name="RenderBoundNote" xml:space="preserve"><value> (untuk video dengan efek berat yang lama dirender, perbedaan keseluruhannya lebih kecil)</value></data>
+<data name="RenderPreview" xml:space="preserve"><value>Tampilkan video saat ekspor</value></data>
+<data name="RenderPreviewToolTip" xml:space="preserve"><value>Menampilkan bagian yang sedang diekspor di jendela progres sekitar setiap detik. Karena dirender terpisah untuk tampilan, ekspor bisa sedikit lebih lambat</value></data>
+<data name="ResolutionLimit" xml:space="preserve"><value>Resolusi maksimum</value></data>
+<data name="ResolutionLimitProject" xml:space="preserve"><value>Sama seperti proyek</value></data>
+<data name="ResolutionLimitToolTip" xml:space="preserve"><value>Resolusi yang lebih besar diperkecil agar sisi pendeknya sama dengan nilai ini</value></data>
+<data name="SampleRateSizeNote" xml:space="preserve"><value> (ukuran file AAC ditentukan bitrate, jadi menurunkan sample rate tidak memperkecilnya)</value></data>
+<data name="SentenceSeparator" xml:space="preserve"><value>.</value></data>
+<data name="SizeEstimateFormat" xml:space="preserve"><value>Perkiraan ukuran file: sekitar {0:0} MB</value></data>
+<data name="SpecNiconicoAudioNote" xml:space="preserve"><value>Di Niconico kualitas audio tayangan ditentukan bitrate audio unggahan (resmi): 128kbps ke atas menghasilkan 128kbps, 192kbps ke atas 192kbps, dan 256kbps ke atas 320kbps</value></data>
+<data name="SpecNiconicoBitRateSource" xml:space="preserve"><value>Niconico tidak punya bitrate rekomendasi resmi, jadi ini patokan yang menjaga kualitas untuk unggahan hingga 1080p</value></data>
+<data name="SpecNiconicoLoudnessReason" xml:space="preserve"><value>Niconico menyamakan kenyaringan ke -15 LUFS (ITU-R BS.1770-3) saat menayangkan (resmi), jadi menyamakan ke -15 LUFS mencegah volume diubah setelah unggah</value></data>
+<data name="SpecXAudioNote" xml:space="preserve"><value>X merekomendasikan AAC-LC 128kbps atau lebih</value></data>
+<data name="SpecXBitRateSource" xml:space="preserve"><value>Rekomendasi X (video 5.000kbps atau lebih)</value></data>
+<data name="SpecXLoudnessReason" xml:space="preserve"><value>X tidak punya standar resmi, jadi menyamakan ke -14 LUFS yang umum di situs video membuatnya terdengar sekeras video lain</value></data>
+<data name="SpecYouTubeAudioNote" xml:space="preserve"><value>YouTube merekomendasikan resmi 384kbps untuk stereo dan 128kbps untuk mono</value></data>
+<data name="SpecYouTubeBitRateSource" xml:space="preserve"><value>Bitrate yang direkomendasikan resmi oleh YouTube</value></data>
+<data name="SpecYouTubeLoudnessReason" xml:space="preserve"><value>YouTube mengecilkan video yang lebih keras dari sekitar -14 LUFS saat diputar, jadi menyamakan ke -14 LUFS membuatnya terdengar sekeras video lain</value></data>
+<data name="StatusAnalyzedFormat" xml:space="preserve"><value>{0} file dianalisis ({1})</value></data>
+<data name="StatusAnalyzingLoudness" xml:space="preserve"><value>Menganalisis kenyaringan timeline…</value></data>
+<data name="StatusAnalyzingLoudnessPercentFormat" xml:space="preserve"><value>Menganalisis kenyaringan timeline… {0}%</value></data>
+<data name="StatusAnalyzingMaterialsFormat" xml:space="preserve"><value>Menganalisis file… {0}/{1}</value></data>
+<data name="StatusCanceled" xml:space="preserve"><value>Analisis dibatalkan</value></data>
+<data name="StatusCheckingEncoders" xml:space="preserve"><value>Memeriksa encoder yang tersedia…</value></data>
+<data name="StatusFailedFormat" xml:space="preserve"><value>Analisis gagal: {0}</value></data>
+<data name="StatusInitial" xml:space="preserve"><value>Tekan Analisis untuk memeriksa file di timeline dan mendapatkan saran pengaturan ekspor.</value></data>
+<data name="StatusMeasuringSpeed" xml:space="preserve"><value>Mengukur kecepatan encoding PC ini…</value></data>
+<data name="Stereo" xml:space="preserve"><value>Stereo</value></data>
+<data name="SvtAv1MeasuredFormat" xml:space="preserve"><value>Diukur di PC ini, preset {0} meng-encode sekitar {1:0} frame per detik</value></data>
+<data name="TargetSize" xml:space="preserve"><value>Ukuran target</value></data>
+<data name="TargetSizeToolTip" xml:space="preserve"><value>Ukuran file yang dituju. Bitrate video dan audio dihitung dari durasi video</value></data>
+<data name="VideoBitRateConstantFormat" xml:space="preserve"><value>{0} / Bitrate konstan</value></data>
+<data name="VideoBitRateQualityFormat" xml:space="preserve"><value>{0} / Kualitas video {1}</value></data>
+<data name="VideoOptions" xml:space="preserve"><value>Opsi video</value></data>
+</root>

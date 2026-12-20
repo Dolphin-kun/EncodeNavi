@@ -1,5 +1,5 @@
 using System.ComponentModel;
-using EncodeNavi.Recommendation;
+using EncodeNavi.Commons;
 using YukkuriMovieMaker.Plugin;
 using YukkuriMovieMaker.Plugin.FileSource.FFmpeg;
 using YukkuriMovieMaker.VideoFileWriter;
@@ -31,7 +31,7 @@ namespace EncodeNavi.Settings
             Watch(SettingsBase<VideoFileWriterSettings>.Default.LoudnessNormalization);
             Watch(SettingsBase<VideoFileWriterSettings>.Default.Compressor);
             Watch(SettingsBase<FFmpegVideoFileWriterSettings>.Default);
-            Watch(CurrentOutputSettings.GetMediaFoundationSettings() as INotifyPropertyChanged);
+            Watch(Ymm4Internals.GetMediaFoundationSettings() as INotifyPropertyChanged);
             Watch(EncodeNaviSettings.Default);
         }
 

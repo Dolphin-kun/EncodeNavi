@@ -2,12 +2,10 @@ using System.Text.RegularExpressions;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
-using System.Windows.Media.Imaging;
 using EncodeNavi.Analysis;
 using EncodeNavi.Settings;
 using YukkuriMovieMaker.Plugin;
 using YukkuriMovieMaker.Project;
-using YukkuriMovieMaker.Resources.Localization;
 using YukkuriMovieMaker.VideoFileWriter;
 using YukkuriMovieMaker.Views;
 
@@ -37,7 +35,7 @@ namespace EncodeNavi.OutputDialog
             }
             catch (Exception ex)
             {
-                YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: 出力中の映像の表示に失敗しました: " + ex.Message);
+                YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: progress preview attach failed", ex);
             }
         }
     }
@@ -95,7 +93,7 @@ namespace EncodeNavi.OutputDialog
 
         private void Update(string message)
         {
-            if (isUnavailable || !message.StartsWith(Texts.VideoFileWriterProcessingMessage, StringComparison.Ordinal))
+            if (isUnavailable || !message.StartsWith(YukkuriMovieMaker.Resources.Localization.Texts.VideoFileWriterProcessingMessage, StringComparison.Ordinal))
                 return;
             var match = FrameRegex().Match(message);
             if (!match.Success || !int.TryParse(match.Groups[1].Value, out var index))
@@ -111,7 +109,7 @@ namespace EncodeNavi.OutputDialog
 
         private bool TryStartRenderer()
         {
-            if (AnalysisStore.FindOutputTarget() is not { } target || view.Content is not Grid grid)
+            if (AnalysisStore.FindOutputTarget(view) is not { } target || view.Content is not Grid grid)
                 return false;
 
             var timeline = target.Timeline;

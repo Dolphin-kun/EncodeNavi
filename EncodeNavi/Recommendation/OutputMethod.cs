@@ -6,10 +6,10 @@ namespace EncodeNavi.Recommendation
 {
     internal enum OutputMethod
     {
-        [Display(Name = "FFmpeg 出力")]
+        [Display(Name = nameof(Texts.OutputMethodFFmpeg), Description = nameof(Texts.OutputMethodFFmpeg), ResourceType = typeof(Texts))]
         FFmpeg,
 
-        [Display(Name = "MediaFoundation出力")]
+        [Display(Name = nameof(Texts.OutputMethodMediaFoundation), Description = nameof(Texts.OutputMethodMediaFoundation), ResourceType = typeof(Texts))]
         MediaFoundation,
     }
 

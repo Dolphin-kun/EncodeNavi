@@ -14,7 +14,7 @@ namespace EncodeNavi.Analysis
 
             var materials = new MaterialInfo[references.Count];
             var completed = 0;
-            progress.Report($"素材を解析中… 0/{references.Count}");
+            progress.Report(string.Format(Texts.StatusAnalyzingMaterialsFormat, 0, references.Count));
 
             var options = new ParallelOptions
             {
@@ -24,13 +24,13 @@ namespace EncodeNavi.Analysis
             await Parallel.ForEachAsync(Enumerable.Range(0, references.Count), options, (i, ct) =>
             {
                 materials[i] = Analyze(references[i], ct);
-                progress.Report($"素材を解析中… {Interlocked.Increment(ref completed)}/{references.Count}");
+                progress.Report(string.Format(Texts.StatusAnalyzingMaterialsFormat, Interlocked.Increment(ref completed), references.Count));
                 return ValueTask.CompletedTask;
             });
 
-            progress.Report("使用できるエンコーダを確認中…");
+            progress.Report(Texts.StatusCheckingEncoders);
             var detected = await encodersTask;
-            progress.Report("このPCのエンコード速度を測定中…");
+            progress.Report(Texts.StatusMeasuringSpeed);
             var encoders = await detected.MeasureSpeedAsync(project.Width, project.Height, token);
             return new AnalysisResult(materials, encoders);
         }
@@ -39,7 +39,7 @@ namespace EncodeNavi.Analysis
         {
             var file = new FileInfo(reference.FilePath);
             if (!file.Exists)
-                return new MaterialInfo(reference, null, null, "ファイルが見つかりません");
+                return new MaterialInfo(reference, null, null, Texts.FileNotFound);
 
             var key = (file.FullName.ToLowerInvariant(), reference.AudioTrackIndex, reference.UsesAudio, file.Length, file.LastWriteTimeUtc);
             if (cache.TryGetValue(key, out var cached))

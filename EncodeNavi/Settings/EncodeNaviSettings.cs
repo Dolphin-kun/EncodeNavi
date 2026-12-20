@@ -7,6 +7,9 @@ namespace EncodeNavi.Settings
     {
         private EncodeGoal goal = EncodeGoal.Size;
         private TargetPlatform platform = TargetPlatform.YouTube;
+        private double targetSize = 100;
+        private SizeUnit targetSizeUnit = SizeUnit.MB;
+        private ResolutionLimit resolutionLimit = ResolutionLimit.Project;
         private bool isAutoAnalyzeEnabled = true;
         private OutputHintTheme hintTheme = OutputHintTheme.Default;
         private bool isRenderPreviewEnabled = true;
@@ -27,6 +30,24 @@ namespace EncodeNavi.Settings
         {
             get => platform;
             set => Set(ref platform, value);
+        }
+
+        public double TargetSize
+        {
+            get => targetSize;
+            set => Set(ref targetSize, value);
+        }
+
+        public SizeUnit TargetSizeUnit
+        {
+            get => targetSizeUnit;
+            set => Set(ref targetSizeUnit, value);
+        }
+
+        public ResolutionLimit ResolutionLimit
+        {
+            get => resolutionLimit;
+            set => Set(ref resolutionLimit, value);
         }
 
         public bool IsAutoAnalyzeEnabled
@@ -52,6 +73,8 @@ namespace EncodeNavi.Settings
             get => isLoudnessCheckEnabled;
             set => Set(ref isLoudnessCheckEnabled, value);
         }
+
+        public CustomGoal CustomGoal => new(TargetSize, TargetSizeUnit, ResolutionLimit.ToShortEdge());
 
         public override void Initialize()
         {

@@ -34,7 +34,7 @@ namespace EncodeNavi.OutputDialog
             }
             catch (Exception ex)
             {
-                YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: 動画出力画面への表示に失敗しました: " + ex.Message);
+                YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: output dialog attach failed", ex);
             }
         }
     }
@@ -73,7 +73,7 @@ namespace EncodeNavi.OutputDialog
             AnalysisStore.Changed += OnChanged;
             SettingsWatcher.Changed += OnChanged;
 
-            if (AnalysisStore.FindOutputTarget() is { } project)
+            if (AnalysisStore.FindOutputTarget(view) is { } project)
             {
                 if (EncodeNaviSettings.Default.IsAutoAnalyzeEnabled)
                     _ = AnalysisStore.AnalyzeAsync(project.Timeline, project.Scenes);
@@ -125,7 +125,7 @@ namespace EncodeNavi.OutputDialog
                 return;
             }
 
-            detailsWindow = new DetailsWindow(Window.GetWindow(view), preferLeft: EncodeNaviSettings.Default.HintTheme is OutputHintTheme.Cyber or OutputHintTheme.Pop);
+            detailsWindow = new DetailsWindow(Window.GetWindow(view), preferLeft: EncodeNaviSettings.Default.HintTheme is OutputHintTheme.Cyber or OutputHintTheme.Pop or OutputHintTheme.Sketch);
             detailsWindow.Closing += (_, _) => (presenter as OverlayHintPresenter)?.KeepAbove(null);
             detailsWindow.Closed += (_, _) => detailsWindow = null;
             detailsWindow.Show();
@@ -146,7 +146,7 @@ namespace EncodeNavi.OutputDialog
                 }
                 catch (Exception ex)
                 {
-                    YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: 動画出力画面の推奨表示の更新に失敗しました: " + ex.Message);
+                    YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: output dialog hint refresh failed", ex);
                 }
             });
         }
@@ -175,7 +175,7 @@ namespace EncodeNavi.OutputDialog
             foreach (var (expander, count) in hiddenCounts)
             {
                 if (expander.IsVisible)
-                    placed.Add(new(expander, new OutputHint("", OutputHintKind.Warning, $"この中に推奨と違う設定が {count} 件")));
+                    placed.Add(new(expander, new OutputHint("", OutputHintKind.Warning, string.Format(Texts.HintGroupMisconfiguredFormat, count))));
             }
 
             GetPresenter(window).Show(placed);
@@ -189,9 +189,14 @@ namespace EncodeNavi.OutputDialog
 
             presenter?.Dispose();
             presenterTheme = theme;
-            if (theme is OutputHintTheme.Cyber or OutputHintTheme.Pop)
+            if (theme is OutputHintTheme.Cyber or OutputHintTheme.Pop or OutputHintTheme.Sketch)
             {
-                OverlayHintPresenter overlay = theme == OutputHintTheme.Cyber ? new CyberHintPresenter(window) : new PopHintPresenter(window);
+                OverlayHintPresenter overlay = theme switch
+                {
+                    OutputHintTheme.Cyber => new CyberHintPresenter(window),
+                    OutputHintTheme.Pop => new PopHintPresenter(window),
+                    _ => new SketchHintPresenter(window),
+                };
                 if (detailsWindow is { IsLoaded: true })
                     overlay.KeepAbove(detailsWindow);
                 presenter = overlay;
