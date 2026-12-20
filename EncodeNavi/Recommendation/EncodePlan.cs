@@ -8,7 +8,7 @@ namespace EncodeNavi.Recommendation
 
         public bool IsMisconfigured => IsChangeNeeded && !IsHandledByCommand;
 
-        public string ChangeText => IsChangeNeeded ? ChangeHint ?? "（要変更）" : "";
+        public string ChangeText => IsChangeNeeded ? ChangeHint ?? Texts.ChangeNeeded : "";
     }
 
     internal record EncodePlan(

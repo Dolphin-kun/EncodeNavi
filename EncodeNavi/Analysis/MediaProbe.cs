@@ -20,12 +20,12 @@ namespace EncodeNavi.Analysis
 
             AVFormatContext* context = null;
             if (ffmpeg.avformat_open_input(&context, filePath, null, null) < 0)
-                throw new InvalidOperationException("ファイルを開けませんでした");
+                throw new InvalidOperationException(Texts.CannotOpenFile);
 
             try
             {
                 if (ffmpeg.avformat_find_stream_info(context, null) < 0)
-                    throw new InvalidOperationException("ストリーム情報を読み取れませんでした");
+                    throw new InvalidOperationException(Texts.CannotReadStreams);
 
                 var targetAudioNumber = Math.Max(audioTrackIndex, 1);
                 var audioNumber = 0;

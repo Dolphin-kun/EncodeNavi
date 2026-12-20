@@ -25,7 +25,15 @@ namespace EncodeNavi.ViewModel
             set => SaveSetting(Settings.Platform != value, () => Settings.Platform = value);
         }
 
+        public ResolutionLimit ResolutionLimit
+        {
+            get => Settings.ResolutionLimit;
+            set => SaveSetting(Settings.ResolutionLimit != value, () => Settings.ResolutionLimit = value);
+        }
+
         public bool IsPlatformSelectable => Goal == EncodeGoal.Platform;
+
+        public bool IsCustomSelectable => Goal == EncodeGoal.Custom;
 
         public void Dispose() => SettingsWatcher.Changed -= SettingsWatcher_Changed;
 
@@ -42,6 +50,8 @@ namespace EncodeNavi.ViewModel
             OnPropertyChanged(nameof(Goal));
             OnPropertyChanged(nameof(Platform));
             OnPropertyChanged(nameof(IsPlatformSelectable));
+            OnPropertyChanged(nameof(ResolutionLimit));
+            OnPropertyChanged(nameof(IsCustomSelectable));
         }
     }
 }

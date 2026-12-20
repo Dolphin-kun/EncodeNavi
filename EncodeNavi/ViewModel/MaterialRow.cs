@@ -14,12 +14,12 @@ namespace EncodeNavi.ViewModel
 
             var video = !reference.UsesVideo ? ""
                 : probe?.Video is { } v ? FormatVideo(v)
-                : probe != null ? "映像: なし"
+                : probe != null ? Texts.MaterialNoVideo
                 : "";
 
-            var audio = !reference.UsesAudio ? (reference.UsesVideo ? "音声: 音量0のため対象外" : "")
+            var audio = !reference.UsesAudio ? (reference.UsesVideo ? Texts.MaterialAudioMuted : "")
                 : probe?.Audio is { } a ? FormatAudio(a, material.AudioContent)
-                : probe != null ? "音声: なし"
+                : probe != null ? Texts.MaterialNoAudio
                 : "";
 
             return new MaterialRow(Path.GetFileName(reference.FilePath), reference.FilePath, video, audio, material.Error);
@@ -28,26 +28,26 @@ namespace EncodeNavi.ViewModel
         private static string FormatVideo(VideoStreamInfo video)
         {
             if (video.IsStillImage)
-                return $"映像: {video.Codec} 静止画 {video.Width}x{video.Height}";
+                return string.Format(Texts.MaterialStillImageFormat, video.Codec, video.Width, video.Height);
 
             var bitRate = video.BitRate > 0 ? $" {video.BitRate / 1000:N0} kbps" : "";
-            return $"映像: {video.Codec} {video.Width}x{video.Height} {video.Fps:0.##}fps {video.BitDepth}bit ({video.PixelFormat}){bitRate}";
+            return string.Format(Texts.MaterialVideoFormat, video.Codec, video.Width, video.Height, video.Fps.ToString("0.##"), video.BitDepth, video.PixelFormat, bitRate);
         }
 
         private static string FormatAudio(AudioStreamInfo audio, AudioContentInfo? content)
         {
-            var channels = audio.Channels switch { 1 => "モノラル", 2 => "ステレオ", var n => $"{n}ch" };
-            var bitRate = audio.IsLossless ? " ロスレス" : audio.BitRate > 0 ? $" {audio.BitRate / 1000:N0} kbps" : "";
-            var text = $"音声: {audio.Codec} {audio.SampleRate}Hz {channels}{bitRate}";
+            var channels = audio.Channels switch { 1 => Texts.Mono, 2 => Texts.Stereo, var n => string.Format(Texts.MaterialChannelsFormat, n) };
+            var bitRate = audio.IsLossless ? Texts.MaterialLossless : audio.BitRate > 0 ? $" {audio.BitRate / 1000:N0} kbps" : "";
+            var text = string.Format(Texts.MaterialAudioFormat, audio.Codec, audio.SampleRate, channels, bitRate);
 
             if (content is null)
-                return text + " / 中身は解析できませんでした";
+                return text + Texts.MaterialContentUnknown;
             if (content.IsSilent)
-                return text + " / 無音";
+                return text + Texts.MaterialSilent;
 
-            var monoNote = audio.Channels >= 2 && content.IsMono ? " / 中身はモノラル（左右同じ）" : "";
-            var cutNote = content.IsHighCut ? "（高域カット）" : "";
-            return text + $" / 帯域 {content.BandwidthHz / 1000:0.0}kHz{cutNote}{monoNote}";
+            var monoNote = audio.Channels >= 2 && content.IsMono ? Texts.MaterialContentMono : "";
+            var cutNote = content.IsHighCut ? Texts.MaterialHighCut : "";
+            return text + string.Format(Texts.MaterialBandwidthFormat, (content.BandwidthHz / 1000).ToString("0.0"), cutNote, monoNote);
         }
     }
 }

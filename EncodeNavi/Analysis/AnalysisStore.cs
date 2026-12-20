@@ -1,4 +1,4 @@
-using System.Reflection;
+using EncodeNavi.Commons;
 using System.Windows;
 using EncodeNavi.Settings;
 using YukkuriMovieMaker.Commons;
@@ -6,6 +6,7 @@ using YukkuriMovieMaker.ItemEditor;
 using FrameTime = YukkuriMovieMaker.Player.Video.FrameTime;
 using YukkuriMovieMaker.Plugin;
 using YukkuriMovieMaker.Project;
+using YukkuriMovieMaker.ViewModels;
 
 namespace EncodeNavi.Analysis
 {
@@ -18,7 +19,7 @@ namespace EncodeNavi.Analysis
         public static Timeline? Timeline => timeline is not null && timeline.TryGetTarget(out var target) ? target : null;
         public static AnalysisResult? Result { get; private set; }
         public static bool IsAnalyzing { get; private set; }
-        public static string StatusText { get; private set; } = "「解析」を押すと、タイムライン上の素材を調べて出力設定を提案します。";
+        public static string StatusText { get; private set; } = Texts.StatusInitial;
 
         public static event EventHandler? Changed;
 
@@ -69,7 +70,7 @@ namespace EncodeNavi.Analysis
                 if (EncodeNaviSettings.Default.IsLoudnessCheckEnabled)
                 {
                     Result = result with { Loudness = Result?.Loudness };
-                    StatusText = "タイムラインの音量を解析中…";
+                    StatusText = Texts.StatusAnalyzingLoudness;
                     Changed?.Invoke(null, EventArgs.Empty);
                     try
                     {
@@ -81,22 +82,22 @@ namespace EncodeNavi.Analysis
                     }
                     catch (Exception ex)
                     {
-                        YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: タイムラインの音量の解析に失敗しました: " + ex.Message);
+                        YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: timeline loudness analysis failed", ex);
                     }
                 }
 
                 Result = result with { Loudness = loudness };
-                StatusText = $"{result.Materials.Count} 件の素材を解析しました（{DateTime.Now:HH:mm:ss}）";
+                StatusText = string.Format(Texts.StatusAnalyzedFormat, result.Materials.Count, DateTime.Now.ToString("HH:mm:ss"));
             }
             catch (OperationCanceledException)
             {
                 if (cancellation == current)
-                    StatusText = "解析を中止しました";
+                    StatusText = Texts.StatusCanceled;
             }
             catch (Exception ex)
             {
                 if (cancellation == current)
-                    StatusText = "解析に失敗しました: " + ex.Message;
+                    StatusText = string.Format(Texts.StatusFailedFormat, ex.Message);
             }
             finally
             {
@@ -135,7 +136,7 @@ namespace EncodeNavi.Analysis
                 if (percent == lastPercent)
                     return;
                 lastPercent = percent;
-                progress.Report($"タイムラインの音量を解析中… {percent}%");
+                progress.Report(string.Format(Texts.StatusAnalyzingLoudnessPercentFormat, percent));
             });
             return LoudnessAnalyzer.Analyze(stream, totalSamples, loudnessProgress, token);
         }
@@ -151,22 +152,21 @@ namespace EncodeNavi.Analysis
         {
             if (toolInfo is not null && toolInfo.TryGetTarget(out var info) && info is { Timeline: { } target, Scenes: { } scenes })
                 return (target, scenes);
-            return FindMainProject();
+            return null;
         }
 
-        public static (Timeline Timeline, Scenes Scenes)? FindOutputTarget() => FindMainProject() ?? FindTarget();
+        public static (Timeline Timeline, Scenes Scenes)? FindOutputTarget(DependencyObject view) => FindOwnerProject(view) ?? FindTarget();
 
-        private static (Timeline Timeline, Scenes Scenes)? FindMainProject()
+        private static (Timeline Timeline, Scenes Scenes)? FindOwnerProject(DependencyObject view)
         {
             try
             {
-                var mainViewModel = Application.Current?.MainWindow?.DataContext;
-                var model = mainViewModel?.GetType().GetField("model", BindingFlags.NonPublic | BindingFlags.Instance)?.GetValue(mainViewModel);
-                if (model?.GetType().GetProperty("Timeline")?.GetValue(model) is Timeline timeline
-                    && model.GetType().GetProperty("Scenes")?.GetValue(model) is Scenes scenes)
-                {
-                    return (timeline, scenes);
-                }
+                var window = Window.GetWindow(view);
+                while (window is not null && window.DataContext is not IMainViewModel)
+                    window = window.Owner;
+                if (window?.DataContext is not IMainViewModel mainViewModel)
+                    return null;
+                return Ymm4Internals.GetProject(mainViewModel);
             }
             catch
             {

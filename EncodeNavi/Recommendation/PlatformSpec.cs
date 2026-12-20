@@ -27,28 +27,28 @@ namespace EncodeNavi.Recommendation
                 platform, "YouTube", 7680, 4320, 60,
                 StereoAudioKbps: 384, MonoAudioKbps: 128, MinAudioKbps: 0, SampleRate: 48000,
                 MaxDuration: null, MaxFileBytes: null,
-                VideoBitRateSource: "YouTube公式の推奨ビットレート",
-                AudioNote: "YouTube公式の推奨はステレオ384kbps・モノラル128kbps",
+                VideoBitRateSource: Texts.SpecYouTubeBitRateSource,
+                AudioNote: Texts.SpecYouTubeAudioNote,
                 TargetLufs: -14,
-                LoudnessReason: "YouTubeは約 -14 LUFS より大きい動画の音量を下げて再生するので、-14 LUFS に合わせると他の動画と同じくらいの大きさで聞こえる"),
+                LoudnessReason: Texts.SpecYouTubeLoudnessReason),
 
             TargetPlatform.Niconico => new PlatformSpec(
-                platform, "ニコニコ動画", 1920, 1080, 60,
+                platform, Texts.PlatformNiconico, 1920, 1080, 60,
                 StereoAudioKbps: 256, MonoAudioKbps: 256, MinAudioKbps: 0, SampleRate: 48000,
                 MaxDuration: null, MaxFileBytes: null,
-                VideoBitRateSource: "ニコニコ動画は公式の推奨ビットレートがないため、1080pまでの投稿で画質を保てる目安",
-                AudioNote: "ニコニコ動画は投稿した音声のビットレートで配信音質が決まる（公式）。128kbps以上で128kbps、192kbps以上で192kbps、256kbps以上で320kbpsの音声が作られる",
+                VideoBitRateSource: Texts.SpecNiconicoBitRateSource,
+                AudioNote: Texts.SpecNiconicoAudioNote,
                 TargetLufs: -15,
-                LoudnessReason: "ニコニコ動画は -15 LUFS（ITU-R BS.1770-3）を基準に音量を揃えて配信する（公式）ので、-15 LUFS に合わせておくと投稿後に音量を変えられない"),
+                LoudnessReason: Texts.SpecNiconicoLoudnessReason),
 
             TargetPlatform.X => new PlatformSpec(
                 platform, "X", 1920, 1200, 60,
                 StereoAudioKbps: 192, MonoAudioKbps: 128, MinAudioKbps: 128, SampleRate: 48000,
                 MaxDuration: TimeSpan.FromSeconds(140), MaxFileBytes: 512L * 1024 * 1024,
-                VideoBitRateSource: "Xの推奨（映像5,000kbps以上）",
-                AudioNote: "Xの推奨は AAC-LC 128kbps以上",
+                VideoBitRateSource: Texts.SpecXBitRateSource,
+                AudioNote: Texts.SpecXAudioNote,
                 TargetLufs: -14,
-                LoudnessReason: "Xには公式の基準がないため、動画サイトでよく使われる -14 LUFS に合わせると他の動画と同じくらいの大きさで聞こえる"),
+                LoudnessReason: Texts.SpecXLoudnessReason),
 
             _ => throw new ArgumentOutOfRangeException(nameof(platform)),
         };
@@ -66,7 +66,7 @@ namespace EncodeNavi.Recommendation
         }
 
         private static string GetCondition((int Tier, int Width, int Height) tier, bool isPortrait) =>
-            $"{(isPortrait ? "縦長" : "横長")}は幅{tier.Width}px以上か高さ{tier.Height}px以上";
+            string.Format(isPortrait ? Texts.NiconicoConditionPortraitFormat : Texts.NiconicoConditionLandscapeFormat, tier.Width, tier.Height);
 
         public int GetVideoKbps(int shortEdge, int fps)
         {

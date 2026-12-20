@@ -1,18 +1,14 @@
-using System.Reflection;
 using System.Text.RegularExpressions;
+using EncodeNavi.Commons;
+using YukkuriMovieMaker.Commons;
 using YukkuriMovieMaker.Plugin;
 using YukkuriMovieMaker.Plugin.FileSource.FFmpeg;
 using YukkuriMovieMaker.VideoFileWriter;
+using MFVideoBitRateControlMode = YukkuriMovieMaker.Plugin.FileWriter.MediaFoundation.VideoBitRateControlMode;
+using MFVideoBitRateMode = YukkuriMovieMaker.Plugin.FileWriter.MediaFoundation.VideoBitRateMode;
 
 namespace EncodeNavi.Recommendation
 {
-    internal enum MediaFoundationRateControl
-    {
-        ConstantBitRate = 0,
-        AverageBitRate = 2,
-        Quality = 3,
-    }
-
     internal partial record CurrentOutputSettings(
         string VideoEncoder,
         string VideoQuality,
@@ -25,9 +21,6 @@ namespace EncodeNavi.Recommendation
         string NoiseFix)
     {
         public const string Unknown = "—";
-
-        private const string MediaFoundationSettingsTypeName =
-            "YukkuriMovieMaker.Plugin.FileWriter.MediaFoundation.MFVideoFileWriterSettings, YukkuriMovieMaker.Plugin.FileSource.MediaFoundation";
 
         public static CurrentOutputSettings Empty { get; } = new(Unknown, Unknown, Unknown, Unknown, Unknown, Unknown, Unknown, Unknown, Unknown);
 
@@ -44,9 +37,9 @@ namespace EncodeNavi.Recommendation
                 var writer = SettingsBase<VideoFileWriterSettings>.Default;
                 return settings with
                 {
-                    LoudnessMode = EnumText.Get(writer.LoudnessNormalization.Mode),
+                    LoudnessMode = EnumEx.GetDisplayName(writer.LoudnessNormalization.Mode),
                     LoudnessTarget = FormatLufs(writer.LoudnessNormalization.Target),
-                    CompressorMode = EnumText.Get(writer.Compressor.RatioMode),
+                    CompressorMode = EnumEx.GetDisplayName(writer.Compressor.RatioMode),
                     PeakLimit = FormatDb(writer.Compressor.PeakLimit),
                 };
             }
@@ -68,7 +61,7 @@ namespace EncodeNavi.Recommendation
 
             var videoQuality = videoArgs.TryGetValue("crf:v", out var crf) ? $"CRF {crf}"
                 : videoArgs.TryGetValue("b:v", out var videoBitRate) ? FormatKbps(videoBitRate)
-                : "指定なし";
+                : Texts.NotSpecified;
 
             return Empty with
             {
@@ -76,60 +69,51 @@ namespace EncodeNavi.Recommendation
                 VideoQuality = videoQuality,
                 Preset = videoArgs.TryGetValue("preset", out var preset) ? preset
                     : videoArgs.TryGetValue("cpu-used", out var cpuUsed) ? $"cpu-used {cpuUsed}"
-                    : "指定なし",
+                    : Texts.NotSpecified,
                 VideoBitRateSetting = FormatVideoBitRateSetting(settings),
-                AudioBitRate = audioArgs.TryGetValue("b:a", out var audioBitRate) ? FormatKbps(audioBitRate) : "指定なし",
-                Channels = audioArgs.GetValueOrDefault("ac") == "1" ? "モノラル" : "ステレオ",
+                AudioBitRate = audioArgs.TryGetValue("b:a", out var audioBitRate) ? FormatKbps(audioBitRate) : Texts.NotSpecified,
+                Channels = audioArgs.GetValueOrDefault("ac") == "1" ? Texts.Mono : Texts.Stereo,
                 HardwareEncoder = settings.IsHardwareEncoderEnabled ? "ON" : "OFF",
             };
         }
 
-        public static object? GetMediaFoundationSettings() =>
-            Type.GetType(MediaFoundationSettingsTypeName)
-                ?.GetProperty("Default", BindingFlags.Public | BindingFlags.Static | BindingFlags.FlattenHierarchy)
-                ?.GetValue(null);
-
         private static CurrentOutputSettings ReadMediaFoundation()
         {
-            if (GetMediaFoundationSettings() is not { } settings)
+            if (Ymm4Internals.GetMediaFoundationSettings() is not { } settings)
                 return Empty;
-            var type = settings.GetType();
 
-            int GetInt(string name) => Convert.ToInt32(type.GetProperty(name)?.GetValue(settings));
-            bool GetBool(string name) => type.GetProperty(name)?.GetValue(settings) is true;
-
-            var videoBitRateSetting = GetInt("VideoBitRateMode") == 0
-                ? "自動"
-                : FormatMediaFoundationVideoBitRate((MediaFoundationRateControl)GetInt("VideoBitRateControlMode"), GetInt("VideoBitRate"), GetInt("VideoQuality"));
+            var videoBitRateSetting = Ymm4Internals.GetVideoBitRateMode(settings) == MFVideoBitRateMode.Auto
+                ? Texts.Auto
+                : FormatMediaFoundationVideoBitRate(Ymm4Internals.GetVideoBitRateControlMode(settings), Ymm4Internals.GetVideoBitRate(settings), Ymm4Internals.GetVideoQuality(settings));
 
             return Empty with
             {
                 VideoEncoder = "H.264",
                 VideoBitRateSetting = videoBitRateSetting,
-                AudioBitRate = $"{GetInt("AudioBitRate")} kbps",
-                Channels = "ステレオ",
-                HardwareEncoder = GetBool("IsHardwareAcceleration") ? "ON" : "OFF",
-                EncodeSpeed = GetInt("EncodeSpeed").ToString(),
-                NoiseFix = GetBool("IsFFmpegAACEncoderEnabled") ? "ON" : "OFF",
+                AudioBitRate = $"{(int)Ymm4Internals.GetAudioBitRate(settings)} kbps",
+                Channels = Texts.Stereo,
+                HardwareEncoder = Ymm4Internals.GetIsHardwareAcceleration(settings) ? "ON" : "OFF",
+                EncodeSpeed = Ymm4Internals.GetEncodeSpeed(settings).ToString(),
+                NoiseFix = Ymm4Internals.GetIsFFmpegAACEncoderEnabled(settings) ? "ON" : "OFF",
             };
         }
 
         public static string FormatVideoBitRateSetting(VideoBitRateMode mode, VideoBitRateControlMode controlMode, int? quality)
         {
             if (mode == VideoBitRateMode.None)
-                return "指定しない";
+                return Texts.DoNotSpecify;
 
-            var modeName = mode == VideoBitRateMode.Auto ? "自動" : "手動";
+            var modeName = mode == VideoBitRateMode.Auto ? Texts.Auto : Texts.Manual;
             return controlMode == VideoBitRateControlMode.Quality
-                ? $"{modeName} / 映像品質 {quality}"
-                : $"{modeName} / 固定ビットレート";
+                ? string.Format(Texts.VideoBitRateQualityFormat, modeName, quality)
+                : string.Format(Texts.VideoBitRateConstantFormat, modeName);
         }
 
-        public static string FormatMediaFoundationVideoBitRate(MediaFoundationRateControl control, int kbps, int quality) => control switch
+        public static string FormatMediaFoundationVideoBitRate(MFVideoBitRateControlMode control, int kbps, int quality) => control switch
         {
-            MediaFoundationRateControl.Quality => $"手動 / 映像品質 {quality}",
-            MediaFoundationRateControl.AverageBitRate => $"手動 / 平均ビットレート {kbps} kbps",
-            _ => $"手動 / 固定ビットレート {kbps} kbps",
+            MFVideoBitRateControlMode.Quality => string.Format(Texts.MFVideoBitRateQualityFormat, quality),
+            MFVideoBitRateControlMode.UnconstrainedVBR => string.Format(Texts.MFVideoBitRateAverageFormat, kbps),
+            _ => string.Format(Texts.MFVideoBitRateConstantFormat, kbps),
         };
 
         private static string FormatVideoBitRateSetting(FFmpegVideoFileWriterSettings settings) =>

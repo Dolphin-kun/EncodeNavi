@@ -29,7 +29,7 @@ namespace EncodeNavi.OutputDialog
         private static readonly Color Ink = Color.FromRgb(0x3B, 0x2C, 0x4A);
         private static readonly FontFamily PopFont = new("Yu Gothic UI");
 
-        protected override string ThemeName => "ポップ";
+        protected override string ThemeName => Texts.HintThemePop;
 
         protected override string PrepareStyle() => ThemeName;
 
@@ -74,7 +74,6 @@ namespace EncodeNavi.OutputDialog
                 CornerRadius = new CornerRadius(14),
                 Padding = new Thickness(10, 3, 8, 3),
                 Child = content,
-                ToolTip = hint.ToolTip,
                 Effect = new DropShadowEffect { Color = Mix(accent, Colors.Black, 0.35), BlurRadius = 0, ShadowDepth = 3, Direction = 300, Opacity = 0.55 },
                 RenderTransformOrigin = new Point(0.5, 1),
                 RenderTransform = new ScaleTransform(1, 1),
@@ -150,7 +149,7 @@ namespace EncodeNavi.OutputDialog
 
         private static Border CreateButton(string copyText, Brush accent)
         {
-            var label = new TextBlock { Text = "コピー", Foreground = accent, FontFamily = PopFont, FontSize = 11, FontWeight = FontWeights.Bold };
+            var label = new TextBlock { Text = Texts.Copy, Foreground = accent, FontFamily = PopFont, FontSize = 11, FontWeight = FontWeights.Bold };
             var button = new Border
             {
                 Background = Brushes.White,
@@ -160,7 +159,6 @@ namespace EncodeNavi.OutputDialog
                 Padding = new Thickness(8, 0, 8, 1),
                 Margin = new Thickness(8, 1, 0, 1),
                 Cursor = Cursors.Hand,
-                ToolTip = copyText,
                 Child = label,
             };
             button.MouseEnter += (_, _) => button.Background = Frozen(Color.FromRgb(0xFF, 0xF4, 0xFA));
@@ -168,7 +166,7 @@ namespace EncodeNavi.OutputDialog
             button.MouseLeftButtonUp += (_, e) =>
             {
                 Clipboard.SetText(copyText);
-                label.Text = "コピーしました";
+                label.Text = Texts.Copied;
                 e.Handled = true;
             };
             return button;

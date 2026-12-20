@@ -2,7 +2,6 @@ using System.Windows.Media.Imaging;
 using YukkuriMovieMaker.ItemEditor;
 using YukkuriMovieMaker.Player.Video;
 using YukkuriMovieMaker.Project;
-using YukkuriMovieMaker.Plugin;
 
 namespace EncodeNavi.OutputDialog
 {
@@ -75,7 +74,7 @@ namespace EncodeNavi.OutputDialog
             }
             catch (Exception ex)
             {
-                YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: 出力中の映像の表示に失敗しました: " + ex.Message);
+                YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: frame preview rendering failed", ex);
             }
             finally
             {

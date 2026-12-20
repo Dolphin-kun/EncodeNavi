@@ -4,13 +4,13 @@ namespace EncodeNavi.Recommendation
 {
     internal enum TargetPlatform
     {
-        [Display(Name = "YouTube")]
+        [Display(Name = "YouTube", Description = "YouTube")]
         YouTube,
 
-        [Display(Name = "ニコニコ動画")]
+        [Display(Name = nameof(Texts.PlatformNiconico), Description = nameof(Texts.PlatformNiconico), ResourceType = typeof(Texts))]
         Niconico,
 
-        [Display(Name = "X (Twitter)")]
+        [Display(Name = "X (Twitter)", Description = "X (Twitter)")]
         X,
     }
 }

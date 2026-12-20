@@ -145,7 +145,7 @@ namespace EncodeNavi.OutputDialog
                 }
                 catch (Exception ex)
                 {
-                    YukkuriMovieMaker.Commons.Log.Default.Write($"EncodeNavi: {ThemeName}表示の描画に失敗しました: " + ex.Message);
+                    YukkuriMovieMaker.Commons.Log.Default.Write("EncodeNavi: hint layout failed", ex);
                 }
             });
         }
