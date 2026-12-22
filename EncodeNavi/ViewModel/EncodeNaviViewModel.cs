@@ -181,10 +181,10 @@ namespace EncodeNavi.ViewModel
                 _ => AnalysisStore.Cancel());
             CopyVideoOptionsCommand = new ActionCommand(
                 _ => !string.IsNullOrEmpty(VideoOptions),
-                _ => Clipboard.SetText(VideoOptions));
+                _ => Clipboard.SetText(CommandText.ForPaste(VideoOptions)));
             CopyAudioOptionsCommand = new ActionCommand(
                 _ => !string.IsNullOrEmpty(AudioOptions),
-                _ => Clipboard.SetText(AudioOptions));
+                _ => Clipboard.SetText(CommandText.ForPaste(AudioOptions)));
 
             AnalysisStore.Changed += AnalysisStore_Changed;
             SettingsWatcher.Changed += SettingsWatcher_Changed;

@@ -44,8 +44,8 @@ namespace EncodeNavi.OutputDialog
                 var toolTip = string.Join("\n\n", group.Select(x => $"{x.Name}: {x.Current} → {x.Value}\n{x.Reason}"));
                 var hint = group.Key switch
                 {
-                    OutputSettingTargets.VideoOptions => new OutputHint(group.Key, OutputHintKind.Warning, Texts.HintUseVideoOptions, toolTip, plan.VideoOptions),
-                    OutputSettingTargets.AudioOptions => new OutputHint(group.Key, OutputHintKind.Warning, Texts.HintUseAudioOptions, toolTip, plan.AudioOptions),
+                    OutputSettingTargets.VideoOptions => new OutputHint(group.Key, OutputHintKind.Warning, Texts.HintUseVideoOptions, toolTip, CommandText.ForPaste(plan.VideoOptions)),
+                    OutputSettingTargets.AudioOptions => new OutputHint(group.Key, OutputHintKind.Warning, Texts.HintUseAudioOptions, toolTip, CommandText.ForPaste(plan.AudioOptions)),
                     OutputSettingTargets.General => null,
                     _ => new OutputHint(group.Key, OutputHintKind.Warning, string.Format(Texts.HintRecommendedFormat, string.Join(" / ", group.Select(x => x.Value))), toolTip),
                 };
